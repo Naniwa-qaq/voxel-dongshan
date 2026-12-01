@@ -1,0 +1,77 @@
+{
+  "at": "2026-12-01T14:56:25.565Z",
+  "passed": true,
+  "checks": [
+    {
+      "name": "OSM XML snapshots remain byte identical",
+      "passed": true
+    },
+    {
+      "name": "island ponds and open waterways are present, including complete multipolygons",
+      "passed": true,
+      "detail": {
+        "areaFeatures": 245,
+        "linearFeatures": 50,
+        "assembledRelations": 3,
+        "chunks": 350,
+        "wetCells": 1189700,
+        "wetAreaSquareMetres": 4758800,
+        "sourceAreaSquareMetres": 4520182.18,
+        "sourceLineMetres": 40534.42
+      }
+    },
+    {
+      "name": "all reservoirs and source width/elevation policies retain their identity",
+      "passed": true
+    },
+    {
+      "name": "covered culverts are retained in the audit and have no exposed water surface",
+      "passed": true
+    },
+    {
+      "name": "sparse mask decodes into stable feature references and finite stages",
+      "passed": true,
+      "detail": 26208
+    },
+    {
+      "name": "small waters survive every terrain detail level",
+      "passed": true
+    },
+    {
+      "name": "adaptive land leaves and banks stay outside water with solid containment",
+      "passed": true,
+      "detail": {
+        "dryCells": 126,
+        "banks": 63,
+        "badBank": 0
+      }
+    },
+    {
+      "name": "water treads and stream drops use horizontal and vertical voxel faces",
+      "passed": true,
+      "detail": {
+        "chunks": 350,
+        "cells": 1189700,
+        "topFaces": 26909,
+        "dropFaces": 7159,
+        "sloped": 0,
+        "offGrid": 0
+      }
+    },
+    {
+      "name": "greedy water faces preserve wet area while reducing geometry",
+      "passed": true
+    },
+    {
+      "name": "GPU lake occlusion atlas agrees with CPU terrain subdivision",
+      "passed": true,
+      "detail": {
+        "mismatch": 0,
+        "atlas": [
+          3072,
+          2816
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "site": "西山岛东村古村",
+  "purpose": "建筑与街巷形制参考",
+  "sources": [
+    {
+      "publisher": "江苏省住房和城乡建设厅农房建设服务网",
+      "title": "苏州市吴中区金庭镇东村村东村",
+      "url": "https://www.c-dwellings.com/news_detail.php?id=379",
+      "date": "2020-08-21",
+      "observations": [
+        "东西主街组织两侧支巷，常见石板、弹石及青砖",
+        "栖贤巷门为四柱木构，柱高约3.3米，平面约2.15×1.84米",
+        "徐家祠堂位于村西，入口向东，进入后转向南北轴线",
+        "敬修堂位于祠堂以东，院落多进，个体轮廓待更多位置证据"
+      ],
+      "images": [
+        {
+          "url": "https://www.c-dwellings.com/images/article/379_content_1598003477628201.png",
+          "file": "site-form.png",
+          "subject": "聚落环境",
+          "local": "images/site-form.png",
+          "size": [
+            800,
+            318
+          ],
+          "sha256": "de37bee638d407458aa296bd9351e8d74552e3d3e4accccc03547d7c1134204c"
+        },
+        {
+          "url": "https://www.c-dwellings.com/images/article/379_content_1598003576688429.png",
+          "file": "street.png",
+          "subject": "街巷",
+          "local": "images/street.png",
+          "size": [
+            800,
+            318
+          ],
+          "sha256": "1114a1a3dc3b797626182805b4609a22d72258f58ee4ebb88e472b00f2352138"
+        },
+        {
+          "url": "https://www.c-dwellings.com/images/article/379_content_1598003594624482.png",
+          "file": "jingxiu.png",
+          "subject": "敬修堂",
+          "local": "images/jingxiu.png",
+          "size": [
+            800,
+            340
+          ],
+          "sha256": "c3a78b0fe75c23172b04b65d02170e4cd11577fa56bc67bcbd9336dd3f4c4a19"
+        },
+        {
+          "url": "https://www.c-dwellings.com/images/article/379_content_1598003610918918.png",
+          "file": "gate.png",
+          "subject": "栖贤巷门",
+          "local": "images/gate.png",
+          "size": [
+            800,
+            432
+          ],
+          "sha256": "2615c2fbcad7f5e906018b1a54371614a58d58d177d2eec43ea58a5da515c56a"
+        },
+        {
+          "url": "https://www.c-dwellings.com/images/article/379_content_1598003622410377.png",
+          "file": "hall.png",
+          "subject": "徐家祠堂",
+          "local": "images/hall.png",
+          "size": [
+            800,
+            354
+          ],
+          "sha256": "30348b028a8cacafe436571464b8e2512dcf30dc231c3751cb8839b674b8fdb2"
+        }
+      ]
+    },
+    {
+      "publisher": "苏州市地方志工作办公室",
+      "title": "吴中区《东村村志》出版发行",
+      "url": "https://dfzb.suzhou.gov.cn/dfzb/xszl/202407/2cdf7b44fd7940fca0eccc25de953b2c.shtml",
+      "date": "2024-07-25",
+      "images": [
+        {
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/xszl/202407/2cdf7b44fd7940fca0eccc25de953b2c/images/917e4627124c4f9bb2f8899f072e9a73.png",
+          "file": "hall-fangzhi.png",
+          "subject": "徐氏宗祠外观",
+          "local": "images/hall-fangzhi.png",
+          "size": [
+            447,
+            298
+          ],
+          "sha256": "3061104227da13ea4d2d3524e2a55053e24660d55207bfd669f7715978efa9a6"
+        }
+      ]
+    },
+    {
+      "publisher": "人民日报，照片由金庭镇政府提供",
+      "title": "连片古村续文脉 一湖烟波载乡愁",
+      "url": "https://paper.people.com.cn/rmrb/pad/content/202503/12/content_30061498.html",
+      "date": "2025-03-12",
+      "images": [
+        {
+          "url": "https://paper.people.com.cn/rmrb/pad/pic/202503/12/96c35493-5f73-47aa-a0b6-0cab62570bed.jpg.2",
+          "file": "street-people.jpg",
+          "subject": "东村及栖贤巷",
+          "local": "images/street-people.jpg",
+          "size": [
+            520,
+            379
+          ],
+          "sha256": "a58d779f0201c3b0088ed5bd2da07965d66ba7f1315ea9c07f8f12535f620212"
+        }
+      ]
+    },
+    {
+      "publisher": "苏州市人民政府",
+      "title": "第二批苏州市传统村落和苏州市村镇传统建筑（组群）名录",
+      "url": "https://www.suzhou.gov.cn/szsrmzf/zfwj/202303/7b4338c3980e406a8e6bcc9d3123acba.shtml"
+    }
+  ],
+  "usage": "原图供工作区内部核对形制，场景不加载照片。"
+}

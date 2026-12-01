@@ -1,0 +1,161 @@
+{
+  "acquiredUTC": "2026-11-30T18:05:07.154926+00:00",
+  "sources": [
+    {
+      "id": "mingyuewan-history",
+      "title": "说古道今｜明月湾古村",
+      "publisher": "苏州市地方志工作办公室",
+      "date": "2024-09-14",
+      "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202409/5089e3ed21ec48a28afcfe828d1202a2.shtml",
+      "archive": "mingyuewan-history.html",
+      "sha256": "a58d926ac2e6589ff862893d73ff599da8bdc67ab93ccde9ff82bfe1c5bc7b5d",
+      "images": [
+        {
+          "path": "images/mingyuewan-history-01.png",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202409/5089e3ed21ec48a28afcfe828d1202a2/images/526ca8fe280e426ea72c2dd98b1c12b5.png",
+          "size": [
+            830,
+            533
+          ],
+          "sha256": "071badafa042e0e89bbb9f5c6b0786f79fe3afba8d3f608217e7ae00b2d8d6e9",
+          "usage": "internal form reference; no runtime textures",
+          "captureDate": null,
+          "cameraDirection": null
+        },
+        {
+          "path": "images/mingyuewan-history-02.png",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202409/5089e3ed21ec48a28afcfe828d1202a2/images/5d04e1d7f75b4ca1a3398d2c8fd1190c.png",
+          "size": [
+            830,
+            546
+          ],
+          "sha256": "7755628001b0e069205efd22c4314ede060927143aec3fbcf6b54ed9adf97c1d",
+          "usage": "internal form reference; no runtime textures",
+          "captureDate": null,
+          "cameraDirection": null
+        },
+        {
+          "path": "images/mingyuewan-history-03.png",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202409/5089e3ed21ec48a28afcfe828d1202a2/images/d2bc31adc68e4b638670cbe7039405ee.png",
+          "size": [
+            831,
+            1245
+          ],
+          "sha256": "0f1482013eca4108ffcee6bc638396cac313b1ddc0b1608341f6588ec025cc9d",
+          "usage": "internal form reference; no runtime textures",
+          "captureDate": null,
+          "cameraDirection": null
+        },
+        {
+          "path": "images/mingyuewan-history-04.png",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202409/5089e3ed21ec48a28afcfe828d1202a2/images/e9952cca162f481999daf23a610dbb8c.png",
+          "size": [
+            831,
+            553
+          ],
+          "sha256": "ef41f245663c6f8d27b0d634470813c437f0738203b238885774506731e240de",
+          "usage": "internal form reference; no runtime textures",
+          "captureDate": null,
+          "cameraDirection": null
+        },
+        {
+          "path": "images/mingyuewan-history-05.png",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202409/5089e3ed21ec48a28afcfe828d1202a2/images/c7cd99a862664b589cbe65ea9f92a5b0.png",
+          "size": [
+            595,
+            1396
+          ],
+          "sha256": "70ad3892f9c2577c5c1d2896321932976d2fb1ea178b9e0a05cd9485047036bd",
+          "usage": "internal form reference; no runtime textures",
+          "captureDate": null,
+          "cameraDirection": null
+        },
+        {
+          "path": "images/mingyuewan-history-06.png",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202409/5089e3ed21ec48a28afcfe828d1202a2/images/18695a766159410ebb3af5d3bae13c91.png",
+          "size": [
+            831,
+            1106
+          ],
+          "sha256": "434df690cb46cb576a6f39dc1dff2ae83a0011b8f2e7eb580d532e1c043df0ad",
+          "usage": "internal form reference; no runtime textures",
+          "captureDate": null,
+          "cameraDirection": null
+        },
+        {
+          "path": "images/mingyuewan-history-07.png",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202409/5089e3ed21ec48a28afcfe828d1202a2/images/ea3863dba4fd41f3ac6035a06ce6df10.png",
+          "size": [
+            830,
+            588
+          ],
+          "sha256": "16dc859c3771fb5392b3776853c18f5ec6f4d775b9991c6ab74679689153fbfb",
+          "usage": "internal form reference; no runtime textures",
+          "captureDate": null,
+          "cameraDirection": null
+        },
+        {
+          "path": "images/mingyuewan-history-08.png",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202409/5089e3ed21ec48a28afcfe828d1202a2/images/bbe1a881c10a4f48a703f60fbe014d11.png",
+          "size": [
+            741,
+            492
+          ],
+          "sha256": "2b0a61590af97103831d05744a99512ef1943fd4f40d89338a74e6f0d030afcb",
+          "usage": "internal form reference; no runtime textures",
+          "captureDate": null,
+          "cameraDirection": null
+        }
+      ]
+    },
+    {
+      "id": "mingyuewan-visit",
+      "title": "千年古村明月湾",
+      "publisher": "上海市民政局网站 / 上海老年报",
+      "date": "2022-10-25",
+      "url": "https://mzj.sh.gov.cn/lnb-lyxx/20221025/a6519a19469e4662a0b1ac6c422945b0.html",
+      "archive": "mingyuewan-visit.html",
+      "sha256": "8ba69706ea0607bdc25e13eec06faef0c9dcfd44b41073c15a26bfe0798b41f6",
+      "images": [
+        {
+          "path": "images/mingyuewan-visit-01.jpg",
+          "url": "https://mzj.sh.gov.cn/cmsres/7e/7e58dc06fdd042aa95d8faa383bb8b0a/ce6e2814f207c9333f10785606c57df3.jpg",
+          "size": [
+            945,
+            791
+          ],
+          "sha256": "f796ad8120ee7f9e4836aeb2735f44a93a65bb6a8c331890153b17762a79342f",
+          "usage": "internal form reference; no runtime textures",
+          "captureDate": null,
+          "cameraDirection": null
+        },
+        {
+          "path": "images/mingyuewan-visit-02.jpg",
+          "url": "https://mzj.sh.gov.cn/cmsres/a5/a5fb0583d48a474da2ab89df50bc99cb/7f88dbbcaa77a1d28f1e88164d4f6dcd.jpg",
+          "size": [
+            945,
+            1671
+          ],
+          "sha256": "42497a551193cc4ece27e2708c9a6a3236a94accccc4aa732ea41b0981a6021a",
+          "usage": "internal form reference; no runtime textures",
+          "captureDate": null,
+          "cameraDirection": null
+        },
+        {
+          "path": "images/mingyuewan-visit-03.jpg",
+          "url": "https://mzj.sh.gov.cn/cmsres/32/32a35850b3784423a7e7a88aeee1e401/4e9a0ba2491dfdebf5689563327de8ce.jpg",
+          "size": [
+            510,
+            385
+          ],
+          "sha256": "620a8a7a5b6ee73bae9f95efd62d1f91682c6d4cfa2f3f0fdf09c67a427a1f44",
+          "usage": "internal form reference; no runtime textures",
+          "captureDate": null,
+          "cameraDirection": null
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "rights": "Original rights retained. The history article states that its pictures came from the internet. Internal reference only; no runtime image use."
+}

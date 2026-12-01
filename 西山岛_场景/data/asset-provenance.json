@@ -1,0 +1,272 @@
+{
+  "version": "xishan-assets-1",
+  "grid": 0.2,
+  "sources": [
+    {
+      "path": "东山镇_重制版/js/architecture.js",
+      "sha256": "7bccdb61a65d5badf865767d50bda5390d10e71d18a303994bbadeed4f0bc077"
+    },
+    {
+      "path": "东山镇_重制版/js/vegetation.js",
+      "sha256": "89465a7ffb9e6b937cb6a7923f216ff5b2f2bdcd0056dbce4c860e2d01f65684"
+    },
+    {
+      "path": "东山镇_重制版/js/meshing.js",
+      "sha256": "ee57650fe9946960b8bc691819bf640e9d9450bf8af50f84288d645f131e75db"
+    },
+    {
+      "path": "东山镇_重制版/js/day-night.js",
+      "sha256": "260ca3abe9ca58ba5e0c93a0130fa9b99abe2347580a4ac6536151ed670ab810"
+    }
+  ],
+  "assets": [
+    {
+      "id": "house",
+      "spec": {
+        "id": "house",
+        "family": "architecture",
+        "type": "house",
+        "width": 11.2,
+        "depth": 8.4,
+        "floors": 2,
+        "seed": 41
+      },
+      "boxes": 1122,
+      "faces": 4555,
+      "source": "Dongshan local reference forms and Yunshan voxel construction; typological dimensions, not surveyed reconstruction"
+    },
+    {
+      "id": "sideCourt",
+      "spec": {
+        "id": "sideCourt",
+        "family": "architecture",
+        "type": "sideCourt",
+        "width": 14.4,
+        "depth": 12,
+        "floors": 1,
+        "seed": 14
+      },
+      "boxes": 1134,
+      "faces": 4552,
+      "source": "Dongshan local reference forms and Yunshan voxel construction; typological dimensions, not surveyed reconstruction"
+    },
+    {
+      "id": "rowHouse",
+      "spec": {
+        "id": "rowHouse",
+        "family": "architecture",
+        "type": "rowHouse",
+        "width": 13.2,
+        "depth": 7.6,
+        "seed": 21
+      },
+      "boxes": 1283,
+      "faces": 4396,
+      "source": "Dongshan local reference forms and Yunshan voxel construction; typological dimensions, not surveyed reconstruction"
+    },
+    {
+      "id": "workshop",
+      "spec": {
+        "id": "workshop",
+        "family": "architecture",
+        "type": "workshop",
+        "width": 12,
+        "depth": 7.2,
+        "seed": 34
+      },
+      "boxes": 829,
+      "faces": 3306,
+      "source": "Dongshan local reference forms and Yunshan voxel construction; typological dimensions, not surveyed reconstruction"
+    },
+    {
+      "id": "villageHouse",
+      "spec": {
+        "id": "villageHouse",
+        "family": "architecture",
+        "type": "villageHouse",
+        "width": 11.2,
+        "depth": 9.6,
+        "seed": 27
+      },
+      "boxes": 910,
+      "faces": 3408,
+      "source": "Dongshan local reference forms and Yunshan voxel construction; typological dimensions, not surveyed reconstruction"
+    },
+    {
+      "id": "pavilion",
+      "spec": {
+        "id": "pavilion",
+        "family": "architecture",
+        "type": "pavilion",
+        "seed": 11
+      },
+      "boxes": 275,
+      "faces": 988,
+      "source": "Dongshan local reference forms and Yunshan voxel construction; typological dimensions, not surveyed reconstruction"
+    },
+    {
+      "id": "camphor",
+      "spec": {
+        "id": "camphor",
+        "family": "vegetation",
+        "type": "camphor",
+        "scale": 1,
+        "seed": 17
+      },
+      "boxes": 293,
+      "faces": 1341,
+      "source": "太湖东山地域植被的类型化体素资产；冠型与生态分配为美术推断，非逐株测绘或树种调查"
+    },
+    {
+      "id": "evergreen",
+      "spec": {
+        "id": "evergreen",
+        "family": "vegetation",
+        "type": "evergreen",
+        "scale": 1,
+        "seed": 28
+      },
+      "boxes": 280,
+      "faces": 1305,
+      "source": "太湖东山地域植被的类型化体素资产；冠型与生态分配为美术推断，非逐株测绘或树种调查"
+    },
+    {
+      "id": "deciduous",
+      "spec": {
+        "id": "deciduous",
+        "family": "vegetation",
+        "type": "deciduous",
+        "scale": 1,
+        "seed": 39
+      },
+      "boxes": 409,
+      "faces": 1886,
+      "source": "太湖东山地域植被的类型化体素资产；冠型与生态分配为美术推断，非逐株测绘或树种调查"
+    },
+    {
+      "id": "loquat",
+      "spec": {
+        "id": "loquat",
+        "family": "vegetation",
+        "type": "loquat",
+        "scale": 1,
+        "seed": 50
+      },
+      "boxes": 229,
+      "faces": 992,
+      "source": "太湖东山地域植被的类型化体素资产；冠型与生态分配为美术推断，非逐株测绘或树种调查"
+    },
+    {
+      "id": "waxberry",
+      "spec": {
+        "id": "waxberry",
+        "family": "vegetation",
+        "type": "waxberry",
+        "scale": 1,
+        "seed": 61
+      },
+      "boxes": 217,
+      "faces": 979,
+      "source": "太湖东山地域植被的类型化体素资产；冠型与生态分配为美术推断，非逐株测绘或树种调查"
+    },
+    {
+      "id": "willow",
+      "spec": {
+        "id": "willow",
+        "family": "vegetation",
+        "type": "willow",
+        "scale": 1,
+        "seed": 72
+      },
+      "boxes": 1359,
+      "faces": 4063,
+      "source": "太湖东山地域植被的类型化体素资产；冠型与生态分配为美术推断，非逐株测绘或树种调查"
+    },
+    {
+      "id": "pine",
+      "spec": {
+        "id": "pine",
+        "family": "vegetation",
+        "type": "pine",
+        "scale": 1,
+        "seed": 83
+      },
+      "boxes": 680,
+      "faces": 2412,
+      "source": "太湖东山地域植被的类型化体素资产；冠型与生态分配为美术推断，非逐株测绘或树种调查"
+    },
+    {
+      "id": "bamboo",
+      "spec": {
+        "id": "bamboo",
+        "family": "vegetation",
+        "type": "bamboo",
+        "scale": 1,
+        "seed": 94
+      },
+      "boxes": 608,
+      "faces": 1850,
+      "source": "太湖东山地域植被的类型化体素资产；冠型与生态分配为美术推断，非逐株测绘或树种调查"
+    },
+    {
+      "id": "grass",
+      "spec": {
+        "id": "grass",
+        "family": "ground",
+        "kind": "grass",
+        "seed": 73
+      },
+      "boxes": 5,
+      "faces": 23,
+      "source": "受遮罩约束的生态美术地被，不表示实测群落或逐株植物分布"
+    },
+    {
+      "id": "fern",
+      "spec": {
+        "id": "fern",
+        "family": "ground",
+        "kind": "fern",
+        "seed": 82
+      },
+      "boxes": 9,
+      "faces": 45,
+      "source": "受遮罩约束的生态美术地被，不表示实测群落或逐株植物分布"
+    },
+    {
+      "id": "sedge",
+      "spec": {
+        "id": "sedge",
+        "family": "ground",
+        "kind": "sedge",
+        "seed": 91
+      },
+      "boxes": 7,
+      "faces": 29,
+      "source": "受遮罩约束的生态美术地被，不表示实测群落或逐株植物分布"
+    },
+    {
+      "id": "shrub",
+      "spec": {
+        "id": "shrub",
+        "family": "ground",
+        "kind": "shrub",
+        "seed": 100
+      },
+      "boxes": 8,
+      "faces": 56,
+      "source": "受遮罩约束的生态美术地被，不表示实测群落或逐株植物分布"
+    },
+    {
+      "id": "litter",
+      "spec": {
+        "id": "litter",
+        "family": "ground",
+        "kind": "litter",
+        "seed": 109
+      },
+      "boxes": 4,
+      "faces": 22,
+      "source": "受遮罩约束的生态美术地被，不表示实测群落或逐株植物分布"
+    }
+  ]
+}

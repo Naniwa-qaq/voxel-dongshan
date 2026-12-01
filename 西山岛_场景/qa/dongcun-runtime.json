@@ -1,0 +1,162 @@
+{
+  "at": "2026-12-01T15:06:29.075Z",
+  "passed": true,
+  "checks": [
+    {
+      "name": "geography, sources and cover agree with the build receipts",
+      "passed": true
+    },
+    {
+      "name": "original local photographs match their receipts",
+      "passed": true,
+      "detail": 7
+    },
+    {
+      "name": "the footprint export preserves every source identity",
+      "passed": true,
+      "detail": 529
+    },
+    {
+      "name": "the second village keeps its data in a separate compact file",
+      "passed": true,
+      "detail": 1271964
+    },
+    {
+      "name": "the environment laboratory starts before island files load",
+      "passed": true
+    },
+    {
+      "name": "the top switch still has two maps",
+      "passed": true
+    },
+    {
+      "name": "the Dongcun scene opens inside the selected island",
+      "passed": true
+    },
+    {
+      "name": "all houses have renderable volumes and the nearby terrain uses two-metre cells",
+      "passed": true,
+      "detail": {
+        "sourceFootprints": 529,
+        "doors": 528,
+        "connectedEntrances": 528,
+        "accessPaths": 513,
+        "trees": 6289,
+        "groundClumps": 458,
+        "stoneLanes": 10,
+        "courts": 10,
+        "padChunks": 11,
+        "padCells": 12348,
+        "lamps": 57,
+        "drains": 137,
+        "coverageAreaSquareKm": 1.636992,
+        "sourceVolumes": 529,
+        "visibleDetailedHouses": 0,
+        "visibleTrees": 5845,
+        "visibleGround": 17,
+        "stoneCourts": 10,
+        "houseTiles": 21,
+        "visibleWindows": 2677,
+        "visibleDoors": 528,
+        "installedLamps": 57,
+        "railPosts": 0,
+        "railBeams": 0,
+        "plantedWaterClumps": 0,
+        "visibleWaterClumps": 0,
+        "skippedWaterClumps": 0,
+        "gatePosts": 4,
+        "gateClearOpening": 1.74,
+        "visibleDrains": 956,
+        "litLamps": 0,
+        "active": true,
+        "focused": true
+      }
+    },
+    {
+      "name": "source streets, forecourts and lamp fixtures are present",
+      "passed": true
+    },
+    {
+      "name": "drawn doors use the dry landings recorded by the terrain build",
+      "passed": true,
+      "detail": {
+        "bad": [],
+        "doorMismatch": 0
+      }
+    },
+    {
+      "name": "drawn facades vary in form and number of windows",
+      "passed": true,
+      "detail": {
+        "forms": 6,
+        "layouts": 20
+      }
+    },
+    {
+      "name": "dry approaches avoid house interiors and keep manageable steps",
+      "passed": true,
+      "detail": {
+        "samples": 72663,
+        "highestRise": 0.40000000000000036,
+        "faults": []
+      }
+    },
+    {
+      "name": "the timber gate stands at grade and its path bends between footprints",
+      "passed": true
+    },
+    {
+      "name": "the Xu ancestral hall uses its sourced block and an east-facing approach",
+      "passed": true
+    },
+    {
+      "name": "view village is reachable",
+      "passed": true
+    },
+    {
+      "name": "view street is reachable",
+      "passed": true
+    },
+    {
+      "name": "view gate is reachable",
+      "passed": true
+    },
+    {
+      "name": "view hall is reachable",
+      "passed": true
+    },
+    {
+      "name": "view court is reachable",
+      "passed": true
+    },
+    {
+      "name": "the gate is a named destination and village lighting follows the clock",
+      "passed": true,
+      "detail": {
+        "view": "dongcun:gate",
+        "windows": 702,
+        "lamps": 57
+      }
+    },
+    {
+      "name": "the two village menus switch within the same island",
+      "passed": true
+    },
+    {
+      "name": "the offline mobile link starts in Dongcun with room for five views",
+      "passed": true
+    },
+    {
+      "name": "the browser has no page, WebGL or resource errors",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "shots": [
+    "dongcun-village.png",
+    "dongcun-street.png",
+    "dongcun-gate.png",
+    "dongcun-hall.png",
+    "dongcun-court.png"
+  ]
+}

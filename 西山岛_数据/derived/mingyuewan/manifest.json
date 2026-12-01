@@ -1,0 +1,1863 @@
+{
+  "generatedUTC": "2026-12-01T09:08:46.337446+00:00",
+  "scope": "Mingyuewan core source footprints and a bounded vegetation and cover study area",
+  "stats": {
+    "sourceFootprints": 384,
+    "doors": 384,
+    "connectedEntrances": 384,
+    "accessPaths": 362,
+    "trees": 8169,
+    "groundClumps": 4067,
+    "stoneLanes": 18,
+    "courts": 3,
+    "padChunks": 8,
+    "padCells": 9948,
+    "lamps": 51,
+    "railSpans": 10,
+    "plantPatches": 4,
+    "coverageAreaSquareKm": 3.378
+  },
+  "bounds": [
+    -1252,
+    3780,
+    1000,
+    5280
+  ],
+  "core": [
+    -680,
+    4480,
+    240,
+    5060
+  ],
+  "shoreBounds": [
+    -768,
+    4352,
+    512,
+    5120
+  ],
+  "sources": [
+    {
+      "path": "西山岛_数据/overture/buildings_bbox_2026-11-18.0.geojson.gz",
+      "sha256": "4e41fea351954440df1c868807f285741285d7b06baa62411f64df147a4ceff0"
+    },
+    {
+      "path": "西山岛_数据/osm/raw/roads.json",
+      "sha256": "7e24ff68775e7ffe54f92e419b14b77cdd1e11ce96005e135da6d9cefd4b6936"
+    },
+    {
+      "path": "西山岛_数据/osm/raw/land_water.json",
+      "sha256": "fc8b221c70f6182aa8add6d94e5fcd00de9610873eb44ec4d50233bd8fef40fa"
+    },
+    {
+      "path": "西山岛_数据/osm/raw/places.json",
+      "sha256": "71308896ff3dbdb068043e54f4b421ea24aa5dd931d7683df86a710027d93fa0"
+    },
+    {
+      "path": "西山岛_数据/derived/cover_candidates_20m.tif",
+      "sha256": "060dd37b3e08234bb7607ceba1f534ad919fffdc3e93c53ac760b7003f15ec87"
+    },
+    {
+      "path": "西山岛_场景/data/geography.js",
+      "sha256": "cc2dcb5debd2c5a1914d10e69a7b7cebc75924af2447137b57a35de1687405bd"
+    },
+    {
+      "path": "西山岛_场景/data/hydrography.js",
+      "sha256": "48018057966b119b5374a30c186e516a1fae351b11f12fa10eec618207a0be94"
+    },
+    {
+      "path": "西山岛_资料储备/2026-12-01_明月湾/sources.json",
+      "sha256": "41872be8387cbaaed6ea54b7962a39a28449c63747c4847becf9928fa3f88324"
+    }
+  ],
+  "designPolicies": {
+    "buildings": "Source footprints and axes. OSM food POIs associated to a nearby unambiguous footprint; the religious precinct informs typological hall treatment. Residence and ancillary styles are design where use is unknown.",
+    "pads": "Dry cells under source volumes follow floors set near door landings. An adjacent band blends floor heights back into natural terrain and locally grades the lake and channel margins.",
+    "vegetation": "Regional tree types are placed inside cover candidates after applying water, road and footprint exclusions.",
+    "cover": "4m display sampling of 20m optical candidates with OSM wood, residential, road and water constraints. Crop identification requires parcel evidence.",
+    "courtyards": "Paired source footprints frame designed stone courts.",
+    "shore": "Existing island polygon sampled at 2m around the village and pier.",
+    "pier": "OSM jetty centreline with designed width, deck and shore connection",
+    "entry": "Each clear facade landing is routed around source footprints and wet cells to a mapped road or lane. Small stone or earth paths are designed links; shared walls and unresolved access are explicitly recorded.",
+    "banks": "Connected source-defined canal and water polygon share the model lake level; their source masks remain unchanged. Nearby dry cells receive graded shelves and short path-facing stone sections.",
+    "waterfront": "Plant patches, lamps and rails are selectively placed; photographs inform typology rather than individual positions. One plant form per patch."
+  },
+  "coverCandidateCells": {
+    "0": 0,
+    "1": 94191,
+    "2": 2871,
+    "3": 1950,
+    "4": 5072,
+    "5": 8103,
+    "6": 86709,
+    "7": 12229
+  },
+  "courts": [
+    {
+      "x": -192.88,
+      "z": 4767.23,
+      "angle": -0.0468502,
+      "width": 5.6,
+      "depth": 2.0,
+      "near": [
+        "1f73b053-98a6-4bb1-a3fa-504378c78bf4",
+        "337a30d9-2f6a-4b00-bd0a-fee7b9792cbf"
+      ],
+      "identity": "designed stone court between source footprints"
+    },
+    {
+      "x": -175.12,
+      "z": 4764.19,
+      "angle": 3.0271014,
+      "width": 5.8,
+      "depth": 5.4,
+      "near": [
+        "6952bbaa-74d0-4831-be25-0106d73ca4f5",
+        "a9fc7576-5aa4-4233-861d-937321b28c37"
+      ],
+      "identity": "designed stone court between source footprints"
+    },
+    {
+      "x": -176.63,
+      "z": 4732.52,
+      "angle": -0.1423865,
+      "width": 5.2,
+      "depth": 5.0,
+      "near": [
+        "3b3765f5-b898-4020-9237-e9cffb554969",
+        "f4fce813-c74a-41d7-9bcc-dd58375c9620"
+      ],
+      "identity": "designed stone court between source footprints"
+    }
+  ],
+  "lanes": [
+    {
+      "id": "way/747038798:mingyuewan:0",
+      "sourceId": "way/747038798",
+      "kind": "footway",
+      "points": [
+        [
+          -114.96,
+          4585.13
+        ],
+        [
+          -114.59,
+          4586.7
+        ],
+        [
+          -104.21,
+          4594.95
+        ],
+        [
+          -101.64,
+          4610.61
+        ],
+        [
+          -101.66,
+          4629.13
+        ],
+        [
+          -102.26,
+          4641.3
+        ],
+        [
+          -106.41,
+          4644.02
+        ],
+        [
+          -109.21,
+          4654.48
+        ],
+        [
+          -113.8,
+          4658.22
+        ],
+        [
+          -111.91,
+          4671.48
+        ],
+        [
+          -111.65,
+          4686.01
+        ],
+        [
+          -111.2,
+          4700.15
+        ],
+        [
+          -109.09,
+          4703.62
+        ],
+        [
+          -128.12,
+          4706.24
+        ],
+        [
+          -142.22,
+          4711.23
+        ],
+        [
+          -157.98,
+          4715.34
+        ],
+        [
+          -171.88,
+          4718.64
+        ],
+        [
+          -179.81,
+          4719.58
+        ],
+        [
+          -180.88,
+          4717.3
+        ],
+        [
+          -200.22,
+          4717.52
+        ],
+        [
+          -217.72,
+          4717.52
+        ],
+        [
+          -236.27,
+          4720.29
+        ],
+        [
+          -254.13,
+          4723.64
+        ],
+        [
+          -274.18,
+          4729.61
+        ],
+        [
+          -279.96,
+          4732.77
+        ],
+        [
+          -295.49,
+          4741.3
+        ],
+        [
+          -313.92,
+          4750.53
+        ],
+        [
+          -322.74,
+          4758.94
+        ],
+        [
+          -327.1,
+          4764.11
+        ],
+        [
+          -327.24,
+          4767.19
+        ]
+      ],
+      "width": 1.6,
+      "stone": true,
+      "walkway": true,
+      "bridge": false,
+      "deckHeight": null
+    },
+    {
+      "id": "way/747038799:mingyuewan:0",
+      "sourceId": "way/747038799",
+      "kind": "footway",
+      "points": [
+        [
+          -320.18,
+          4898.03
+        ],
+        [
+          -325.82,
+          4904.31
+        ],
+        [
+          -317.67,
+          4917.72
+        ],
+        [
+          -282.35,
+          4934.37
+        ],
+        [
+          -237.2,
+          4956.3
+        ],
+        [
+          -190.57,
+          4974.81
+        ],
+        [
+          -160.74,
+          4981.79
+        ],
+        [
+          -135.95,
+          4980.65
+        ],
+        [
+          -106.29,
+          4980.0
+        ],
+        [
+          -65.63,
+          4972.32
+        ],
+        [
+          -39.43,
+          4967.65
+        ],
+        [
+          -14.63,
+          4958.92
+        ],
+        [
+          -7.96,
+          4956.57
+        ],
+        [
+          -8.81,
+          4948.41
+        ]
+      ],
+      "width": 1.6,
+      "stone": true,
+      "walkway": true,
+      "bridge": false,
+      "deckHeight": null
+    },
+    {
+      "id": "way/748814223:mingyuewan:0",
+      "sourceId": "way/748814223",
+      "kind": "footway",
+      "points": [
+        [
+          -109.09,
+          4703.62
+        ],
+        [
+          -100.44,
+          4700.41
+        ],
+        [
+          -91.64,
+          4699.86
+        ],
+        [
+          -87.57,
+          4699.3
+        ],
+        [
+          -79.0,
+          4698.54
+        ],
+        [
+          -67.7,
+          4698.59
+        ],
+        [
+          -60.44,
+          4697.78
+        ],
+        [
+          -51.74,
+          4696.69
+        ],
+        [
+          -43.05,
+          4695.38
+        ],
+        [
+          -31.53,
+          4690.96
+        ],
+        [
+          -23.22,
+          4688.11
+        ]
+      ],
+      "width": 1.6,
+      "stone": true,
+      "walkway": true,
+      "bridge": false,
+      "deckHeight": null
+    },
+    {
+      "id": "way/805387776:mingyuewan:0",
+      "sourceId": "way/805387776",
+      "kind": "footway",
+      "points": [
+        [
+          -354.4,
+          4880.37
+        ],
+        [
+          -338.57,
+          4879.12
+        ]
+      ],
+      "width": 1.6,
+      "stone": true,
+      "walkway": true,
+      "bridge": false,
+      "deckHeight": null
+    },
+    {
+      "id": "way/805387777:mingyuewan:0",
+      "sourceId": "way/805387777",
+      "kind": "footway",
+      "points": [
+        [
+          -338.57,
+          4879.12
+        ],
+        [
+          -325.96,
+          4875.56
+        ]
+      ],
+      "width": 1.6,
+      "stone": true,
+      "walkway": true,
+      "bridge": false,
+      "deckHeight": null
+    },
+    {
+      "id": "way/805387778:mingyuewan:0",
+      "sourceId": "way/805387778",
+      "kind": "footway",
+      "points": [
+        [
+          -325.96,
+          4875.56
+        ],
+        [
+          -314.18,
+          4871.96
+        ],
+        [
+          -306.72,
+          4868.89
+        ],
+        [
+          -294.58,
+          4859.38
+        ],
+        [
+          -287.05,
+          4853.64
+        ],
+        [
+          -283.71,
+          4848.09
+        ],
+        [
+          -283.41,
+          4847.6
+        ],
+        [
+          -284.77,
+          4835.73
+        ],
+        [
+          -292.65,
+          4806.13
+        ],
+        [
+          -295.56,
+          4797.99
+        ],
+        [
+          -274.45,
+          4792.39
+        ],
+        [
+          -273.35,
+          4792.48
+        ],
+        [
+          -268.31,
+          4792.94
+        ],
+        [
+          -265.24,
+          4797.62
+        ],
+        [
+          -261.82,
+          4800.47
+        ],
+        [
+          -249.46,
+          4799.34
+        ],
+        [
+          -237.46,
+          4795.95
+        ],
+        [
+          -225.66,
+          4796.45
+        ],
+        [
+          -222.71,
+          4797.96
+        ],
+        [
+          -219.14,
+          4803.46
+        ],
+        [
+          -215.75,
+          4807.23
+        ],
+        [
+          -211.87,
+          4825.21
+        ],
+        [
+          -204.05,
+          4824.69
+        ],
+        [
+          -195.91,
+          4823.97
+        ],
+        [
+          -177.13,
+          4820.75
+        ],
+        [
+          -165.76,
+          4817.75
+        ],
+        [
+          -157.09,
+          4815.52
+        ],
+        [
+          -146.93,
+          4815.01
+        ]
+      ],
+      "width": 1.6,
+      "stone": true,
+      "walkway": true,
+      "bridge": false,
+      "deckHeight": null
+    },
+    {
+      "id": "way/805387779:mingyuewan:0",
+      "sourceId": "way/805387779",
+      "kind": "footway",
+      "points": [
+        [
+          -171.88,
+          4718.64
+        ],
+        [
+          -169.09,
+          4729.74
+        ],
+        [
+          -167.13,
+          4742.04
+        ],
+        [
+          -165.72,
+          4751.46
+        ],
+        [
+          -163.97,
+          4763.55
+        ],
+        [
+          -162.93,
+          4771.13
+        ],
+        [
+          -158.76,
+          4785.53
+        ],
+        [
+          -159.21,
+          4795.11
+        ],
+        [
+          -159.02,
+          4804.1
+        ],
+        [
+          -158.54,
+          4810.02
+        ],
+        [
+          -157.09,
+          4815.52
+        ],
+        [
+          -151.82,
+          4835.58
+        ],
+        [
+          -150.23,
+          4841.6
+        ]
+      ],
+      "width": 1.6,
+      "stone": true,
+      "walkway": true,
+      "bridge": false,
+      "deckHeight": null
+    },
+    {
+      "id": "way/805387780:mingyuewan:0",
+      "sourceId": "way/805387780",
+      "kind": "footway",
+      "points": [
+        [
+          -151.82,
+          4835.58
+        ],
+        [
+          -148.94,
+          4827.14
+        ],
+        [
+          -147.84,
+          4820.66
+        ],
+        [
+          -146.93,
+          4815.01
+        ],
+        [
+          -146.58,
+          4812.84
+        ],
+        [
+          -141.82,
+          4803.78
+        ],
+        [
+          -134.0,
+          4801.31
+        ],
+        [
+          -118.52,
+          4801.56
+        ],
+        [
+          -107.32,
+          4803.03
+        ],
+        [
+          -97.43,
+          4802.88
+        ],
+        [
+          -80.87,
+          4805.02
+        ],
+        [
+          -79.59,
+          4805.18
+        ],
+        [
+          -70.0,
+          4806.75
+        ],
+        [
+          -59.78,
+          4809.13
+        ]
+      ],
+      "width": 1.6,
+      "stone": true,
+      "walkway": true,
+      "bridge": false,
+      "deckHeight": null
+    },
+    {
+      "id": "way/805387781:mingyuewan:0",
+      "sourceId": "way/805387781",
+      "kind": "footway",
+      "points": [
+        [
+          -80.87,
+          4805.02
+        ],
+        [
+          -81.5,
+          4817.89
+        ],
+        [
+          -79.98,
+          4821.13
+        ],
+        [
+          -79.18,
+          4826.46
+        ],
+        [
+          -79.45,
+          4842.81
+        ],
+        [
+          -77.31,
+          4853.77
+        ],
+        [
+          -72.35,
+          4864.25
+        ],
+        [
+          -71.37,
+          4873.05
+        ],
+        [
+          -69.49,
+          4883.21
+        ],
+        [
+          -65.17,
+          4892.49
+        ],
+        [
+          -59.75,
+          4905.78
+        ],
+        [
+          -52.95,
+          4911.8
+        ],
+        [
+          -48.97,
+          4918.68
+        ],
+        [
+          -42.5,
+          4932.27
+        ],
+        [
+          -38.5,
+          4943.66
+        ],
+        [
+          -36.87,
+          4952.75
+        ]
+      ],
+      "width": 1.6,
+      "stone": true,
+      "walkway": true,
+      "bridge": false,
+      "deckHeight": null
+    },
+    {
+      "id": "way/805401067:mingyuewan:0",
+      "sourceId": "way/805401067",
+      "kind": "footway",
+      "points": [
+        [
+          -327.42,
+          4772.05
+        ],
+        [
+          -321.73,
+          4790.25
+        ],
+        [
+          -322.53,
+          4802.77
+        ],
+        [
+          -325.42,
+          4805.02
+        ],
+        [
+          -330.04,
+          4808.61
+        ],
+        [
+          -343.74,
+          4813.47
+        ],
+        [
+          -354.75,
+          4815.64
+        ],
+        [
+          -364.68,
+          4817.57
+        ]
+      ],
+      "width": 1.6,
+      "stone": true,
+      "walkway": true,
+      "bridge": false,
+      "deckHeight": null
+    },
+    {
+      "id": "way/805401068:mingyuewan:0",
+      "sourceId": "way/805401068",
+      "kind": "footway",
+      "points": [
+        [
+          -327.24,
+          4767.19
+        ],
+        [
+          -327.42,
+          4772.05
+        ]
+      ],
+      "width": 1.6,
+      "stone": true,
+      "walkway": true,
+      "bridge": true,
+      "deckHeight": 1.6
+    },
+    {
+      "id": "way/805406764:mingyuewan:0",
+      "sourceId": "way/805406764",
+      "kind": "footway",
+      "points": [
+        [
+          -295.56,
+          4797.99
+        ],
+        [
+          -301.27,
+          4800.25
+        ]
+      ],
+      "width": 1.6,
+      "stone": true,
+      "walkway": true,
+      "bridge": false,
+      "deckHeight": null
+    },
+    {
+      "id": "way/805406765:mingyuewan:0",
+      "sourceId": "way/805406765",
+      "kind": "footway",
+      "points": [
+        [
+          -301.27,
+          4800.25
+        ],
+        [
+          -309.66,
+          4802.85
+        ]
+      ],
+      "width": 1.6,
+      "stone": true,
+      "walkway": true,
+      "bridge": true,
+      "deckHeight": 1.8
+    },
+    {
+      "id": "way/805406766:mingyuewan:0",
+      "sourceId": "way/805406766",
+      "kind": "footway",
+      "points": [
+        [
+          -309.66,
+          4802.85
+        ],
+        [
+          -312.44,
+          4803.72
+        ],
+        [
+          -325.42,
+          4805.02
+        ]
+      ],
+      "width": 1.6,
+      "stone": true,
+      "walkway": true,
+      "bridge": false,
+      "deckHeight": null
+    },
+    {
+      "id": "way/805406767:mingyuewan:0",
+      "sourceId": "way/805406767",
+      "kind": "footway",
+      "points": [
+        [
+          -273.35,
+          4792.48
+        ],
+        [
+          -276.46,
+          4777.58
+        ],
+        [
+          -277.29,
+          4765.03
+        ],
+        [
+          -277.03,
+          4750.33
+        ],
+        [
+          -279.96,
+          4732.77
+        ]
+      ],
+      "width": 1.6,
+      "stone": true,
+      "walkway": true,
+      "bridge": false,
+      "deckHeight": null
+    },
+    {
+      "id": "way/805406768:mingyuewan:0",
+      "sourceId": "way/805406768",
+      "kind": "footway",
+      "points": [
+        [
+          -283.71,
+          4848.09
+        ],
+        [
+          -274.96,
+          4847.39
+        ],
+        [
+          -265.07,
+          4844.87
+        ],
+        [
+          -259.45,
+          4842.38
+        ],
+        [
+          -250.61,
+          4839.12
+        ],
+        [
+          -240.98,
+          4836.1
+        ],
+        [
+          -229.43,
+          4831.31
+        ],
+        [
+          -220.67,
+          4827.97
+        ],
+        [
+          -215.05,
+          4825.94
+        ],
+        [
+          -211.87,
+          4825.21
+        ]
+      ],
+      "width": 1.6,
+      "stone": true,
+      "walkway": true,
+      "bridge": false,
+      "deckHeight": null
+    },
+    {
+      "id": "way/805406769:mingyuewan:0",
+      "sourceId": "way/805406769",
+      "kind": "footway",
+      "points": [
+        [
+          -171.88,
+          4718.64
+        ],
+        [
+          -171.8,
+          4708.43
+        ],
+        [
+          -171.75,
+          4700.05
+        ],
+        [
+          -171.7,
+          4693.23
+        ],
+        [
+          -172.25,
+          4686.5
+        ],
+        [
+          -173.07,
+          4681.45
+        ],
+        [
+          -173.16,
+          4673.65
+        ],
+        [
+          -172.24,
+          4672.06
+        ],
+        [
+          -158.56,
+          4672.39
+        ],
+        [
+          -149.44,
+          4671.37
+        ],
+        [
+          -139.48,
+          4671.0
+        ],
+        [
+          -130.63,
+          4670.85
+        ],
+        [
+          -123.04,
+          4665.95
+        ],
+        [
+          -113.8,
+          4658.22
+        ]
+      ],
+      "width": 1.6,
+      "stone": true,
+      "walkway": true,
+      "bridge": false,
+      "deckHeight": null
+    },
+    {
+      "id": "way/1151370384:mingyuewan:0",
+      "sourceId": "way/1151370384",
+      "kind": "footway",
+      "points": [
+        [
+          4.83,
+          4946.62
+        ],
+        [
+          9.62,
+          4934.68
+        ]
+      ],
+      "width": 1.6,
+      "stone": true,
+      "walkway": true,
+      "bridge": false,
+      "deckHeight": null
+    }
+  ],
+  "pier": {
+    "id": "way/805387775",
+    "kind": "pier",
+    "points": [
+      [
+        -389.56,
+        4883.18
+      ],
+      [
+        -382.58,
+        4883.14
+      ],
+      [
+        -373.76,
+        4882.96
+      ],
+      [
+        -359.73,
+        4880.24
+      ],
+      [
+        -354.4,
+        4880.37
+      ]
+    ],
+    "approach": [
+      [
+        -354.4,
+        4880.37
+      ],
+      [
+        -340.4,
+        4880.71
+      ]
+    ],
+    "width": 3.2,
+    "bridge": true,
+    "pier": true,
+    "stone": true,
+    "deckHeight": 1.2,
+    "identity": "OSM jetty centreline with designed width, deck and shore connection"
+  },
+  "excluded": [],
+  "referenceReview": [
+    {
+      "path": "images/mingyuewan-history-01.png",
+      "observations": [
+        "clustered roofs",
+        "continuous wooded hills",
+        "shore road and jetty"
+      ]
+    },
+    {
+      "path": "images/mingyuewan-history-06.png",
+      "observations": [
+        "granite paving",
+        "white walls",
+        "stone footings",
+        "fruit-tree enclosure"
+      ]
+    },
+    {
+      "path": "images/mingyuewan-history-07.png",
+      "observations": [
+        "narrow shaded lane",
+        "garden fruit trees",
+        "stone paving"
+      ]
+    },
+    {
+      "path": "images/mingyuewan-history-03.png",
+      "observations": [
+        "stone-faced water edge",
+        "timber lattice window",
+        "open walking edge with occasional rails"
+      ]
+    },
+    {
+      "url": "https://dfzb.suzhou.gov.cn/dfzb/fzxh/201001/bcdd235ed7c84dcfa413c2c2d239fffc.shtml",
+      "observations": [
+        "brick entrance gates",
+        "different hall entrances",
+        "granite jetty"
+      ]
+    },
+    {
+      "url": "https://www.suzhou.gov.cn/szsrmzf/zfwj/202303/7b4338c3980e406a8e6bcc9d3123acba.shtml",
+      "observations": [
+        "traditional building groups include halls and an ancestral shrine; individual outlines are not identified by this list"
+      ]
+    }
+  ],
+  "nextEvidence": "Individual heritage facades, measured heights, ancient-tree position and form, and named crop parcels.",
+  "entranceSummary": {
+    "connected to mapped lane": 384
+  },
+  "roleSummary": {
+    "home": 300,
+    "utility": 73,
+    "food": 8,
+    "worship": 3
+  },
+  "bankFacts": {
+    "channelIds": [
+      17,
+      257
+    ],
+    "gradedCells": 19238,
+    "bankCells": 162,
+    "maxBankFaceMetres": 1.57
+  },
+  "waterLevels": {
+    "way/805401063": 0.025,
+    "way/805401062": 0.025
+  },
+  "waterPlants": [
+    {
+      "id": "mouth",
+      "kind": "reeds",
+      "sourceId": "way/805401062",
+      "points": [
+        [
+          -309.5,
+          4845.35
+        ],
+        [
+          -301.42,
+          4855.29
+        ],
+        [
+          -314.83,
+          4862.88
+        ],
+        [
+          -313.42,
+          4857.29
+        ],
+        [
+          -310.92,
+          4850.94
+        ],
+        [
+          -298.92,
+          4848.94
+        ],
+        [
+          -300.67,
+          4852.76
+        ],
+        [
+          -303.5,
+          4857.35
+        ],
+        [
+          -308.83,
+          4848.88
+        ],
+        [
+          -323.42,
+          4863.29
+        ]
+      ],
+      "target": [
+        -311.0,
+        4851.0
+      ],
+      "context": "lower village waterway margin"
+    },
+    {
+      "id": "lake",
+      "kind": "reeds",
+      "sourceId": null,
+      "points": [
+        [
+          -363.17,
+          4869.12
+        ],
+        [
+          -371.0,
+          4867.0
+        ],
+        [
+          -353.25,
+          4869.18
+        ],
+        [
+          -378.5,
+          4866.65
+        ],
+        [
+          -357.33,
+          4867.24
+        ],
+        [
+          -364.83,
+          4866.88
+        ],
+        [
+          -373.08,
+          4869.06
+        ],
+        [
+          -366.92,
+          4868.94
+        ]
+      ],
+      "target": [
+        -365.0,
+        4869.0
+      ],
+      "context": "sheltered shore outside the landing"
+    },
+    {
+      "id": "west",
+      "kind": "lotus",
+      "sourceId": "way/805424861",
+      "points": [
+        [
+          -789.17,
+          4251.12
+        ],
+        [
+          -791.5,
+          4245.35
+        ],
+        [
+          -789.5,
+          4249.35
+        ],
+        [
+          -790.75,
+          4242.82
+        ],
+        [
+          -801.0,
+          4241.0
+        ],
+        [
+          -798.67,
+          4246.76
+        ],
+        [
+          -801.41,
+          4245.29
+        ],
+        [
+          -802.67,
+          4238.76
+        ],
+        [
+          -788.75,
+          4246.82
+        ],
+        [
+          -799.41,
+          4249.29
+        ],
+        [
+          -799.08,
+          4251.06
+        ],
+        [
+          -800.67,
+          4242.76
+        ],
+        [
+          -789.08,
+          4245.06
+        ],
+        [
+          -801.08,
+          4247.06
+        ]
+      ],
+      "target": [
+        -795.0,
+        4241.0
+      ],
+      "context": "separate west pond, emergent lotus"
+    },
+    {
+      "id": "far-west",
+      "kind": "lily",
+      "sourceId": "way/805424858",
+      "points": [
+        [
+          -857.5,
+          4555.35
+        ],
+        [
+          -850.83,
+          4544.88
+        ],
+        [
+          -863.0,
+          4559.0
+        ],
+        [
+          -848.5,
+          4550.65
+        ],
+        [
+          -855.5,
+          4559.35
+        ],
+        [
+          -850.5,
+          4546.65
+        ],
+        [
+          -849.25,
+          4553.18
+        ],
+        [
+          -856.75,
+          4552.82
+        ],
+        [
+          -863.33,
+          4557.24
+        ],
+        [
+          -851.25,
+          4549.18
+        ],
+        [
+          -854.75,
+          4556.82
+        ],
+        [
+          -857.08,
+          4551.06
+        ],
+        [
+          -856.5,
+          4560.65
+        ]
+      ],
+      "target": [
+        -857.0,
+        4549.0
+      ],
+      "context": "separate southwest pond, floating water lilies"
+    }
+  ],
+  "facilities": {
+    "lamps": [
+      {
+        "x": -111.65,
+        "z": 4590.85,
+        "style": "stone",
+        "sourceId": "way/747038798"
+      },
+      {
+        "x": -104.13,
+        "z": 4604.19,
+        "style": "lantern",
+        "sourceId": "way/747038798"
+      },
+      {
+        "x": -103.07,
+        "z": 4621.37,
+        "style": "lantern",
+        "sourceId": "way/747038798"
+      },
+      {
+        "x": -103.56,
+        "z": 4638.79,
+        "style": "lantern",
+        "sourceId": "way/747038798"
+      },
+      {
+        "x": -110.37,
+        "z": 4653.34,
+        "style": "stone",
+        "sourceId": "way/747038798"
+      },
+      {
+        "x": -110.86,
+        "z": 4668.75,
+        "style": "lantern",
+        "sourceId": "way/747038798"
+      },
+      {
+        "x": -110.22,
+        "z": 4686.38,
+        "style": "lantern",
+        "sourceId": "way/747038798"
+      },
+      {
+        "x": -110.2,
+        "z": 4702.32,
+        "style": "lantern",
+        "sourceId": "way/747038798"
+      },
+      {
+        "x": -126.33,
+        "z": 4704.56,
+        "style": "stone",
+        "sourceId": "way/747038798"
+      },
+      {
+        "x": -143.1,
+        "z": 4709.99,
+        "style": "lantern",
+        "sourceId": "way/747038798"
+      },
+      {
+        "x": -160.01,
+        "z": 4714.36,
+        "style": "lantern",
+        "sourceId": "way/747038798"
+      },
+      {
+        "x": -176.98,
+        "z": 4717.81,
+        "style": "lantern",
+        "sourceId": "way/747038798"
+      },
+      {
+        "x": -192.86,
+        "z": 4716.02,
+        "style": "stone",
+        "sourceId": "way/747038798"
+      },
+      {
+        "x": -210.34,
+        "z": 4716.1,
+        "style": "lantern",
+        "sourceId": "way/747038798"
+      },
+      {
+        "x": -227.94,
+        "z": 4717.61,
+        "style": "lantern",
+        "sourceId": "way/747038798"
+      },
+      {
+        "x": -245.25,
+        "z": 4720.53,
+        "style": "lantern",
+        "sourceId": "way/747038798"
+      },
+      {
+        "x": -261.58,
+        "z": 4727.34,
+        "style": "stone",
+        "sourceId": "way/747038798"
+      },
+      {
+        "x": -279.05,
+        "z": 4730.65,
+        "style": "lantern",
+        "sourceId": "way/747038798"
+      },
+      {
+        "x": -294.39,
+        "z": 4739.08,
+        "style": "lantern",
+        "sourceId": "way/747038798"
+      },
+      {
+        "x": -309.96,
+        "z": 4746.96,
+        "style": "lantern",
+        "sourceId": "way/747038798"
+      },
+      {
+        "x": -323.94,
+        "z": 4758.16,
+        "style": "stone",
+        "sourceId": "way/747038798"
+      },
+      {
+        "x": -319.33,
+        "z": 4875.02,
+        "style": "lantern",
+        "sourceId": "way/805387778"
+      },
+      {
+        "x": -303.0,
+        "z": 4867.78,
+        "style": "lantern",
+        "sourceId": "way/805387778"
+      },
+      {
+        "x": -289.19,
+        "z": 4857.06,
+        "style": "lantern",
+        "sourceId": "way/805387778"
+      },
+      {
+        "x": -282.76,
+        "z": 4840.81,
+        "style": "stone",
+        "sourceId": "way/805387778"
+      },
+      {
+        "x": -286.54,
+        "z": 4823.55,
+        "style": "lantern",
+        "sourceId": "way/805387778"
+      },
+      {
+        "x": -291.04,
+        "z": 4806.64,
+        "style": "lantern",
+        "sourceId": "way/805387778"
+      },
+      {
+        "x": -270.98,
+        "z": 4794.12,
+        "style": "lantern",
+        "sourceId": "way/805387778"
+      },
+      {
+        "x": -256.81,
+        "z": 4801.44,
+        "style": "stone",
+        "sourceId": "way/805387778"
+      },
+      {
+        "x": -239.46,
+        "z": 4797.99,
+        "style": "lantern",
+        "sourceId": "way/805387778"
+      },
+      {
+        "x": -223.94,
+        "z": 4798.76,
+        "style": "lantern",
+        "sourceId": "way/805387778"
+      },
+      {
+        "x": -213.15,
+        "z": 4812.56,
+        "style": "lantern",
+        "sourceId": "way/805387778"
+      },
+      {
+        "x": -207.11,
+        "z": 4823.47,
+        "style": "stone",
+        "sourceId": "way/805387778"
+      },
+      {
+        "x": -189.4,
+        "z": 4824.29,
+        "style": "lantern",
+        "sourceId": "way/805387778"
+      },
+      {
+        "x": -172.12,
+        "z": 4820.9,
+        "style": "lantern",
+        "sourceId": "way/805387778"
+      },
+      {
+        "x": -155.57,
+        "z": 4814.02,
+        "style": "lantern",
+        "sourceId": "way/805387778"
+      },
+      {
+        "x": -168.52,
+        "z": 4742.35,
+        "style": "stone",
+        "sourceId": "way/805387779"
+      },
+      {
+        "x": -165.97,
+        "z": 4759.65,
+        "style": "lantern",
+        "sourceId": "way/805387779"
+      },
+      {
+        "x": -162.71,
+        "z": 4777.01,
+        "style": "lantern",
+        "sourceId": "way/805387779"
+      },
+      {
+        "x": -157.73,
+        "z": 4793.8,
+        "style": "lantern",
+        "sourceId": "way/805387779"
+      },
+      {
+        "x": -152.41,
+        "z": 4827.74,
+        "style": "stone",
+        "sourceId": "way/805387779"
+      },
+      {
+        "x": -326.84,
+        "z": 4778.68,
+        "style": "lantern",
+        "sourceId": "way/805401067"
+      },
+      {
+        "x": -323.46,
+        "z": 4795.08,
+        "style": "lantern",
+        "sourceId": "way/805401067"
+      },
+      {
+        "x": -330.87,
+        "z": 4807.4,
+        "style": "lantern",
+        "sourceId": "way/805401067"
+      },
+      {
+        "x": -347.29,
+        "z": 4812.72,
+        "style": "stone",
+        "sourceId": "way/805401067"
+      },
+      {
+        "x": -275.42,
+        "z": 4771.72,
+        "style": "lantern",
+        "sourceId": "way/805406767"
+      },
+      {
+        "x": -275.68,
+        "z": 4754.36,
+        "style": "lantern",
+        "sourceId": "way/805406767"
+      },
+      {
+        "x": -170.29,
+        "z": 4694.65,
+        "style": "lantern",
+        "sourceId": "way/805406769"
+      },
+      {
+        "x": -160.19,
+        "z": 4673.77,
+        "style": "stone",
+        "sourceId": "way/805406769"
+      },
+      {
+        "x": -142.67,
+        "z": 4672.54,
+        "style": "lantern",
+        "sourceId": "way/805406769"
+      },
+      {
+        "x": -125.32,
+        "z": 4669.11,
+        "style": "lantern",
+        "sourceId": "way/805406769"
+      }
+    ],
+    "rails": [
+      {
+        "id": "way/805401068:mingyuewan:0",
+        "points": [
+          [
+            -327.24,
+            4767.19
+          ],
+          [
+            -327.42,
+            4772.05
+          ]
+        ],
+        "offset": 0.68,
+        "deckHeight": 1.6,
+        "kind": "bridge"
+      },
+      {
+        "id": "way/805406765:mingyuewan:0",
+        "points": [
+          [
+            -301.27,
+            4800.25
+          ],
+          [
+            -309.66,
+            4802.85
+          ]
+        ],
+        "offset": 0.68,
+        "deckHeight": 1.8,
+        "kind": "bridge"
+      },
+      {
+        "id": "mw-bank-1",
+        "points": [
+          [
+            -303.63,
+            4796.32
+          ],
+          [
+            -303.63,
+            4797.68
+          ]
+        ],
+        "kind": "bank"
+      },
+      {
+        "id": "mw-bank-2",
+        "points": [
+          [
+            -308.37,
+            4799.68
+          ],
+          [
+            -308.37,
+            4798.32
+          ]
+        ],
+        "kind": "bank"
+      },
+      {
+        "id": "mw-bank-3",
+        "points": [
+          [
+            -303.63,
+            4798.32
+          ],
+          [
+            -303.63,
+            4799.68
+          ]
+        ],
+        "kind": "bank"
+      },
+      {
+        "id": "mw-bank-4",
+        "points": [
+          [
+            -308.37,
+            4801.68
+          ],
+          [
+            -308.37,
+            4800.32
+          ]
+        ],
+        "kind": "bank"
+      },
+      {
+        "id": "mw-bank-5",
+        "points": [
+          [
+            -301.63,
+            4800.32
+          ],
+          [
+            -301.63,
+            4801.68
+          ]
+        ],
+        "kind": "bank"
+      },
+      {
+        "id": "mw-bank-6",
+        "points": [
+          [
+            -308.37,
+            4803.68
+          ],
+          [
+            -308.37,
+            4802.32
+          ]
+        ],
+        "kind": "bank"
+      },
+      {
+        "id": "mw-bank-7",
+        "points": [
+          [
+            -301.63,
+            4802.32
+          ],
+          [
+            -301.63,
+            4803.68
+          ]
+        ],
+        "kind": "bank"
+      },
+      {
+        "id": "mw-bank-8",
+        "points": [
+          [
+            -306.37,
+            4805.68
+          ],
+          [
+            -306.37,
+            4804.32
+          ]
+        ],
+        "kind": "bank"
+      }
+    ]
+  }
+}

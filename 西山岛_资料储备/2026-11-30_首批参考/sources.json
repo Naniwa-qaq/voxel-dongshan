@@ -1,0 +1,256 @@
+{
+  "acquiredUTC": "2026-11-30T09:33:52.810102+00:00",
+  "sources": [
+    {
+      "id": "jinting-local-history",
+      "title": "金庭镇：太湖之心的人文生态瑰宝",
+      "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202605/13a0ef4489e1446ba7276160b81e7fa0.shtml",
+      "publisher": "苏州市地方志工作办公室",
+      "publicationDate": "2026-05-13",
+      "archive": "jinting-local-history.html",
+      "sha256": "019e29e00c1a97bc67d049cdd287815b020c34860d2ff78e475bb789e5b3db55",
+      "images": [
+        {
+          "file": "images/jinting-local-history-01.png",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202605/13a0ef4489e1446ba7276160b81e7fa0/images/3a1ade0fa9dc46bb8203d1e82d21448a.png",
+          "width": 830,
+          "height": 554,
+          "sha256": "123cdfd45c36d393b3d35d5baf5be65e65b591b654d5ad2987e219f651737403",
+          "alt": "",
+          "captureDate": null,
+          "cameraDirection": null,
+          "identity": "official article illustration; subject, date and camera direction require visual review",
+          "usage": "internal modelling reference; not a runtime texture",
+          "visualReview": {
+            "date": "2026-11-30",
+            "selection": "selected baseline reference",
+            "description": "山林、远湖与云层；具体机位待核"
+          }
+        },
+        {
+          "file": "images/jinting-local-history-02.png",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202605/13a0ef4489e1446ba7276160b81e7fa0/images/62225c1b476b4b0386d4da5f0d7488c0.png",
+          "width": 830,
+          "height": 350,
+          "sha256": "b27a35d2471e8492d9bf67f154131358ce939d36efa609f87aa6e775dacd3467",
+          "alt": "",
+          "captureDate": null,
+          "cameraDirection": null,
+          "identity": "official article illustration; subject, date and camera direction require visual review",
+          "usage": "internal modelling reference; not a runtime texture"
+        },
+        {
+          "file": "images/jinting-local-history-03.jpg",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202605/13a0ef4489e1446ba7276160b81e7fa0/images/9bd7d3fb78c24ad693a219c3d85afc60.jpg",
+          "width": 830,
+          "height": 550,
+          "sha256": "8ea30bb69f02aac6852fcae0f2f3dc7c50c939587fa83b597cae989c9eb1ceda",
+          "alt": "",
+          "captureDate": null,
+          "cameraDirection": null,
+          "identity": "official article illustration; subject, date and camera direction require visual review",
+          "usage": "internal modelling reference; not a runtime texture"
+        },
+        {
+          "file": "images/jinting-local-history-04.png",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202605/13a0ef4489e1446ba7276160b81e7fa0/images/c69e66e2979a43b889bfb061b89aa37e.png",
+          "width": 830,
+          "height": 623,
+          "sha256": "49d4b011f3d1cd6f2d474f94271e02d8b0c3a4e2f109d670b8151e33e40b636e",
+          "alt": "",
+          "captureDate": null,
+          "cameraDirection": null,
+          "identity": "official article illustration; subject, date and camera direction require visual review",
+          "usage": "internal modelling reference; not a runtime texture"
+        },
+        {
+          "file": "images/jinting-local-history-05.png",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202605/13a0ef4489e1446ba7276160b81e7fa0/images/4e0e717a90184fa4b4e19625734c783f.png",
+          "width": 830,
+          "height": 553,
+          "sha256": "a7b53dfd1ed2510e586cce4650afa454b3485d5b050eabf064eff5eac189f53c",
+          "alt": "",
+          "captureDate": null,
+          "cameraDirection": null,
+          "identity": "official article illustration; subject, date and camera direction require visual review",
+          "usage": "internal modelling reference; not a runtime texture"
+        },
+        {
+          "file": "images/jinting-local-history-06.png",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202605/13a0ef4489e1446ba7276160b81e7fa0/images/be677a774b6d486cba1952002a23b183.png",
+          "width": 830,
+          "height": 1245,
+          "sha256": "7df94e15bc703d47581d14cc959b6159832d5ea09cc960960d98b6649820f9a0",
+          "alt": "",
+          "captureDate": null,
+          "cameraDirection": null,
+          "identity": "official article illustration; subject, date and camera direction require visual review",
+          "usage": "internal modelling reference; not a runtime texture"
+        },
+        {
+          "file": "images/jinting-local-history-07.png",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202605/13a0ef4489e1446ba7276160b81e7fa0/images/89ff2b033711421f811d1ea008a169fe.png",
+          "width": 830,
+          "height": 1245,
+          "sha256": "4375ae9970a4d35fd18149919be6ee65e6b76d45f5d0b21f77e9bb0ef05a4476",
+          "alt": "",
+          "captureDate": null,
+          "cameraDirection": null,
+          "identity": "official article illustration; subject, date and camera direction require visual review",
+          "usage": "internal modelling reference; not a runtime texture"
+        },
+        {
+          "file": "images/jinting-local-history-08.jpg",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202605/13a0ef4489e1446ba7276160b81e7fa0/images/80bf3518ebd347a4a34e5fe215c1b490.jpg",
+          "width": 831,
+          "height": 548,
+          "sha256": "e92ace841f051feec07245a48c9dddfd6c1d31fda9fe3aa4e5a7d444e11a2eb4",
+          "alt": "",
+          "captureDate": null,
+          "cameraDirection": null,
+          "identity": "official article illustration; subject, date and camera direction require visual review",
+          "usage": "internal modelling reference; not a runtime texture",
+          "visualReview": {
+            "date": "2026-11-30",
+            "selection": "selected baseline reference",
+            "description": "临湖村落、驳岸、埠头与水色；逐栋身份另核"
+          }
+        }
+      ]
+    },
+    {
+      "id": "xishan-scenic-plan",
+      "title": "西山景区详细规划公示",
+      "url": "https://www.taihufengjing.com/Scenic/ScenicPlan?Id=920d7b03-49ad-4265-9d8b-2aaa210b103b",
+      "publisher": "太湖风景名胜区",
+      "publicationDate": "2020-04-15",
+      "archive": "xishan-scenic-plan.html",
+      "sha256": "ae3e8004a7a9da28829f8d347d82d1373f194e143e38c5c0e278b66a8ab1703e",
+      "images": [
+        {
+          "file": "images/xishan-scenic-plan-01.jpg",
+          "url": "https://www.taihufengjing.com/Attachment/Download?Code=da123358-eed7-4fc8-864a-cd82fe469f7e",
+          "width": 1920,
+          "height": 518,
+          "sha256": "01414520b025e36cf9491b69befd9c1e018f20a512a2e27038c1b7572ffc7bb6",
+          "alt": "",
+          "captureDate": null,
+          "cameraDirection": null,
+          "identity": "official article illustration; subject, date and camera direction require visual review",
+          "usage": "internal modelling reference; not a runtime texture",
+          "visualReview": {
+            "selection": "page banner; excluded from baseline evidence"
+          }
+        },
+        {
+          "file": "images/xishan-scenic-plan-02.jpg",
+          "url": "https://www.taihufengjing.com/Attachment/Download?Code=d7cf7051-b2bc-49e8-a315-2e5fcfdd0d2c",
+          "width": 1920,
+          "height": 518,
+          "sha256": "a9405dc1c25a8b8ed9df495f8f7e9b866e822316597ea98e828178602a7ee4bb",
+          "alt": "",
+          "captureDate": null,
+          "cameraDirection": null,
+          "identity": "official article illustration; subject, date and camera direction require visual review",
+          "usage": "internal modelling reference; not a runtime texture",
+          "visualReview": {
+            "selection": "page banner; excluded from baseline evidence"
+          }
+        },
+        {
+          "file": "images/xishan-scenic-plan-03.jpg",
+          "url": "https://www.taihufengjing.com/Attachment/Download?Code=2048cad9-3b10-412c-9864-1e0633903a24",
+          "width": 1920,
+          "height": 518,
+          "sha256": "8b31b06305b23cf3116915f23dd638b03432ec9204f375d280cb9081114da971",
+          "alt": "",
+          "captureDate": null,
+          "cameraDirection": null,
+          "identity": "official article illustration; subject, date and camera direction require visual review",
+          "usage": "internal modelling reference; not a runtime texture",
+          "visualReview": {
+            "selection": "page banner; excluded from baseline evidence"
+          }
+        },
+        {
+          "file": "images/xishan-scenic-plan-04.jpg",
+          "url": "https://www.taihufengjing.com/Attachment/Download?Code=ab0e5192-9d48-4883-8ba0-de955bfce04e",
+          "width": 1920,
+          "height": 518,
+          "sha256": "195f0166937651db311771be08f80b3812afa3415b55513671cc68def8266153",
+          "alt": "",
+          "captureDate": null,
+          "cameraDirection": null,
+          "identity": "official article illustration; subject, date and camera direction require visual review",
+          "usage": "internal modelling reference; not a runtime texture",
+          "visualReview": {
+            "selection": "page banner; excluded from baseline evidence"
+          }
+        },
+        {
+          "file": "images/xishan-scenic-plan-05.jpg",
+          "url": "https://www.taihufengjing.com/Attachment/Download?Code=531295a8-da66-4f7a-90c1-c28b3b07ade1",
+          "width": 1920,
+          "height": 518,
+          "sha256": "38eccd0babd15236f306c86ec5266c423e579902b241b5c625dabec5f138b5d9",
+          "alt": "",
+          "captureDate": null,
+          "cameraDirection": null,
+          "identity": "official article illustration; subject, date and camera direction require visual review",
+          "usage": "internal modelling reference; not a runtime texture",
+          "visualReview": {
+            "selection": "page banner; excluded from baseline evidence"
+          }
+        },
+        {
+          "file": "images/xishan-scenic-plan-06.jpg",
+          "url": "https://www.taihufengjing.com/Attachment/Download?Code=69e9334c0d394acc98870c455320feed",
+          "width": 800,
+          "height": 565,
+          "sha256": "d5d9fcd147573602c1c2b6c94a4487bbceacbd900f4481a4d6592b446820d237",
+          "alt": "1.jpg",
+          "captureDate": null,
+          "cameraDirection": null,
+          "identity": "official article illustration; subject, date and camera direction require visual review",
+          "usage": "internal modelling reference; not a runtime texture",
+          "visualReview": {
+            "date": "2026-11-30",
+            "selection": "selected baseline reference",
+            "description": "西山景区核心景区定界图（2017—2030）"
+          }
+        },
+        {
+          "file": "images/xishan-scenic-plan-07.jpg",
+          "url": "https://www.taihufengjing.com/Attachment/Download?Code=26f829f5a8f0427ba2c0f2235e839bcb",
+          "width": 800,
+          "height": 565,
+          "sha256": "aea264abc6dc0a153647e02d6f81b0c497028581592fac11c48c62b77a33b38d",
+          "alt": "2.jpg",
+          "captureDate": null,
+          "cameraDirection": null,
+          "identity": "official article illustration; subject, date and camera direction require visual review",
+          "usage": "internal modelling reference; not a runtime texture",
+          "visualReview": {
+            "date": "2026-11-30",
+            "selection": "selected baseline reference",
+            "description": "西山景观功能分区图（2017—2030）"
+          }
+        },
+        {
+          "file": "images/xishan-scenic-plan-08.jpg",
+          "url": "https://www.taihufengjing.com/Attachment/Download?Code=8a67397f7f2f46d39914348c0fc6746f",
+          "width": 800,
+          "height": 565,
+          "sha256": "912a5f1520f2fc108e9eaa1cd32079b28344a1c27f8f737b3050529a2162a98c",
+          "alt": "3.jpg",
+          "captureDate": null,
+          "cameraDirection": null,
+          "identity": "official article illustration; subject, date and camera direction require visual review",
+          "usage": "internal modelling reference; not a runtime texture"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "rights": "Original publishers retain their rights. Archived for internal reference; review before redistribution."
+}

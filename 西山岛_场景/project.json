@@ -1,0 +1,19 @@
+{
+  "id": "xishan-island",
+  "title": "西山 · 湖岛初夏",
+  "season": "late-spring-early-summer",
+  "referenceDate": "2026-05-25",
+  "timezone": "Asia/Shanghai",
+  "latitude": 31.11,
+  "longitude": 120.27,
+  "sourceCRS": "EPSG:4326",
+  "workingCRS": "EPSG:32651",
+  "verticalDatum": "EGM2008 / metres; scene water level is a recorded design reference",
+  "collectionBBox": [120.16, 31.03, 120.44, 31.26],
+  "cartography": {"initialTransform": "identity", "preserveCoastline": true, "detailGridMetres": 0.2},
+  "scope": "Complete Xishan main island; Taihu Bridge and neighbouring islands provide entrance and context.",
+  "imagery": {"primaryWindow": ["2026-05-01", "2026-06-30"], "fallbackWindow": ["2025-05-01", "2025-06-30"], "collection": "sentinel-2-c1-l2a", "stac": "https://earth-search.aws.element84.com/v1"},
+  "render": {"chunkMetres": 256, "terrainStepsMetres": [2, 4, 16, 64], "fineTerrainScope": "nearby refined scene bounds only", "mainIslandShoreStepMetres": 2, "groundColour": "blended land cover, independent of height; categorical source layer remains inspectable", "roadStepsMetres": [0.4, 0.8, 2, 4], "roadThicknessMetres": 0.2, "cloudsEnabled": false, "defaultHour": 15.5, "defaultSoftness": 0.36, "defaultWind": 0.38, "defaultWindDirection": 115, "defaultVisibilityKm": 12},
+  "hydrography": {"shoreGridMetres": 2, "verticalGridMetres": 0.2, "levels": "source-DSM-supported design values; not measured stages", "sparseChunkMetres": 256},
+  "stages": ["environment", "terrain", "hydrography", "landcover", "sites", "details"]
+}

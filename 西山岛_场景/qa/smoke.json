@@ -1,0 +1,95 @@
+{
+  "at": "2026-11-30T09:04:35.864Z",
+  "url": "http://127.0.0.1:8877/",
+  "passed": true,
+  "viewport": {
+    "width": 1440,
+    "height": 1000,
+    "dpr": 1,
+    "fov": 45
+  },
+  "checks": [
+    {
+      "name": "sun rises to the east and crosses the southern sky at midday",
+      "passed": true
+    },
+    {
+      "name": "midnight is dark and noon is fully daylight",
+      "passed": true
+    },
+    {
+      "name": "holding daylight still advances water and cloud time",
+      "passed": true
+    },
+    {
+      "name": "animation pause freezes waves and cloud displacement",
+      "passed": true
+    },
+    {
+      "name": "daylight can advance independently of paused water",
+      "passed": true
+    },
+    {
+      "name": "public parameters wrap, clamp and reject non-finite values",
+      "passed": true
+    },
+    {
+      "name": "reused generators remain byte-identical after baking",
+      "passed": true
+    },
+    {
+      "name": "complete source outline and real DSM peak are available",
+      "passed": true
+    },
+    {
+      "name": "local entry returns HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "complete environment samples load with recessed windows",
+      "passed": true,
+      "detail": {
+        "ready": true,
+        "lab": {
+          "houses": 6,
+          "trees": 444,
+          "bridge": {
+            "x": -48.47572639822941,
+            "z": 48,
+            "top": 3.6
+          },
+          "identity": "typological environment samples; positions are designed, not surveyed Xishan places"
+        },
+        "stats": {
+          "litWindows": 0,
+          "reflectionFrames": 3,
+          "drawCalls": 28,
+          "triangles": 1994428,
+          "geometries": 30,
+          "textures": 2,
+          "lastFrameMs": 3684.3,
+          "frames": 4,
+          "assets": 18,
+          "windowCount": 47,
+          "sourceTerrainResolution": 30,
+          "displayDetailGrid": 0.2
+        },
+        "errors": []
+      }
+    },
+    {
+      "name": "no renderer or resource errors",
+      "passed": true,
+      "detail": {
+        "errors": [],
+        "requests": []
+      }
+    }
+  ],
+  "shots": [
+    "environment-day.png"
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "renderer": "Chrome headless / SwiftShader; frame times are software-rendering diagnostics, not user GPU benchmarks"
+}

@@ -1,0 +1,14 @@
+{
+  "release": "2026-11-18.0",
+  "bbox": [
+    120.18,
+    31.05,
+    120.37,
+    31.18
+  ],
+  "indexSha256": "1291c9621e79c3fa65a029621ce2474fb235dbcc10aa18e7a7f323dff3f10b1c",
+  "assets": [
+    "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=buildings/type=building/part-00482-eb78bcaf-f284-5534-be27-258a88f09205-c000.zstd.parquet",
+    "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=buildings/type=building/part-00483-ecf63e96-a2a2-54bc-978b-2793e3b25fc5-c000.zstd.parquet"
+  ]
+}

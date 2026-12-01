@@ -1,0 +1,60 @@
+{
+  "acquiredUTC": "2026-11-30T09:04:30.236090+00:00",
+  "source": "https://api.openstreetmap.org/api/0.6/map",
+  "status": "acquired",
+  "count": 813,
+  "tiles": [
+    {
+      "bbox": [
+        120.16,
+        31.03,
+        120.3,
+        31.145
+      ],
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=120.16,31.03,120.3,31.145",
+      "file": "map_0.osm",
+      "sha256": "2b31aafbceb3e573d34045a4b5b26e653859b6cbee9ca1abb866cc4d351753b4",
+      "bytes": 3971313
+    },
+    {
+      "bbox": [
+        120.3,
+        31.03,
+        120.44,
+        31.145
+      ],
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=120.3,31.03,120.44,31.145",
+      "file": "map_1.osm",
+      "sha256": "1ca233362ff61743cffc8b6c18b9df270cc4fd5349fe200740d2a3e31e95d8b4",
+      "bytes": 9795837
+    },
+    {
+      "bbox": [
+        120.16,
+        31.145,
+        120.3,
+        31.26
+      ],
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=120.16,31.145,120.3,31.26",
+      "file": "map_2.osm",
+      "sha256": "9dfcb16fa2ffca925d67afdfb8295148165abc7ec71205ff4d662459aed51c8b",
+      "bytes": 1522410
+    },
+    {
+      "bbox": [
+        120.3,
+        31.145,
+        120.44,
+        31.26
+      ],
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=120.3,31.145,120.44,31.26",
+      "file": "map_3.osm",
+      "sha256": "7fd120f1cc7f64e2913fe907695b9d650bebfe927e1cf30983919b1fea97e126",
+      "bytes": 3447067
+    }
+  ],
+  "failedTiles": [],
+  "missingWayNodes": 0,
+  "relations": "referenced relations returned by API; no recursive completeness claim",
+  "attribution": "© OpenStreetMap contributors / ODbL 1.0"
+}

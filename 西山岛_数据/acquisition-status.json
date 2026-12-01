@@ -1,0 +1,7 @@
+{
+  "atUTC": "2026-11-30T09:04:30.532285+00:00",
+  "status": "complete for first baseline acquisition",
+  "missingOSMThemes": [],
+  "failures": [],
+  "note": "Overpass was unavailable; bounded OSM API snapshots are retained independently."
+}

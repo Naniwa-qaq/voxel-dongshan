@@ -1,0 +1,72 @@
+{
+  "at": "2026-12-01T14:59:44.406Z",
+  "passed": true,
+  "checks": [
+    {
+      "name": "fine shoreline preserves the source rings and corrects coarse land on both sides",
+      "passed": true,
+      "detail": {
+        "tiles": 373,
+        "shoreStepMetres": 2,
+        "addedLandCells": 58388,
+        "removedLandCells": 58087
+      }
+    },
+    {
+      "name": "coast samples match the full polygon across all terrain levels",
+      "passed": true,
+      "detail": {
+        "samples": 500,
+        "wrongMask": 0,
+        "wrongQueries": 0
+      }
+    },
+    {
+      "name": "GPU shoreline flags and CPU surface sampling agree at every distance",
+      "passed": true,
+      "detail": {
+        "mismatches": 0,
+        "texture": [
+          4032,
+          3968
+        ],
+        "bytes": 15998976
+      }
+    },
+    {
+      "name": "rendered coastal cells and public surface queries stay in sync",
+      "passed": true,
+      "detail": {
+        "dry": 5282,
+        "mismatch": 0
+      }
+    },
+    {
+      "name": "two-metre terrain is limited to close views of the refined area",
+      "passed": true,
+      "detail": {
+        "near": 2,
+        "far": 64,
+        "outside": 4
+      }
+    },
+    {
+      "name": "display cover blends across source pixels and preserves the original classifications",
+      "passed": true,
+      "detail": {
+        "sourceStep": 7,
+        "displayStep": 3,
+        "tones": 4
+      }
+    },
+    {
+      "name": "source data used for the refined village remains unchanged",
+      "passed": true
+    },
+    {
+      "name": "coastal occlusion atlas fits a 4096 texture and a 16 MiB budget",
+      "passed": true,
+      "detail": 15998976
+    }
+  ]
+}

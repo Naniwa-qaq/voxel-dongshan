@@ -1,0 +1,153 @@
+{
+  "site": "东村古村",
+  "generatedUTC": "2026-12-01T15:05:42.721268+00:00",
+  "bounds": [
+    240,
+    -5464,
+    1864,
+    -4456
+  ],
+  "core": [
+    480,
+    -5184,
+    1584,
+    -4720
+  ],
+  "originUTM": [
+    239872,
+    3445248
+  ],
+  "stats": {
+    "sourceFootprints": 529,
+    "doors": 528,
+    "connectedEntrances": 528,
+    "accessPaths": 513,
+    "trees": 6289,
+    "groundClumps": 458,
+    "stoneLanes": 10,
+    "courts": 10,
+    "padChunks": 11,
+    "padCells": 12348,
+    "lamps": 57,
+    "drains": 137,
+    "coverageAreaSquareKm": 1.636992
+  },
+  "landmarks": {
+    "gate": {
+      "id": "node/9155261978",
+      "name": "栖贤巷门",
+      "point": [
+        962.21,
+        -4995.25
+      ],
+      "width": 2.15,
+      "depth": 1.84,
+      "postHeight": 3.3,
+      "base": 6.8,
+      "angle": 0,
+      "source": "OSM point; dimensions and visual form from published field account"
+    },
+    "hall": {
+      "id": "way/990856688",
+      "name": "徐家祠堂",
+      "building": "0f7995c4-790f-4881-8938-d41914b4a3e1",
+      "point": [
+        724.26,
+        -4999.13
+      ],
+      "entry": [
+        733.33,
+        -4970.16
+      ],
+      "source": "OSM building polygon; Overture coincident footprint; published photos"
+    }
+  },
+  "laneSources": [
+    "way/990856687",
+    "way/990856689",
+    "way/990856690",
+    "way/990857230",
+    "way/990859707",
+    "way/990859708",
+    "way/990859709",
+    "way/990859710",
+    "way/990860056",
+    "way/990860057"
+  ],
+  "roles": {
+    "home": 413,
+    "utility": 115,
+    "worship": 1
+  },
+  "excluded": [
+    {
+      "id": "a02a3b1e-0d3c-4a07-909b-d769e19b79fc",
+      "reason": "empty, invalid or under 12m²"
+    },
+    {
+      "id": "751ab834-212d-4789-8130-5111e229e117",
+      "reason": "empty, invalid or under 12m²"
+    },
+    {
+      "id": "1394b449-8bbc-4797-b1e1-de9c84ae7b92",
+      "reason": "empty, invalid or under 12m²"
+    },
+    {
+      "id": "33ee7d9b-429e-4cdb-96fd-3b2167152881",
+      "reason": "empty, invalid or under 12m²"
+    },
+    {
+      "id": "decdaee0-daa6-40c8-8e15-6ea02afc6e41",
+      "reason": "empty, invalid or under 12m²"
+    },
+    {
+      "id": "5205be56-0e19-4979-acff-dde42bc9c4e6",
+      "reason": "below the physical footprint display size"
+    },
+    {
+      "id": "45fc77aa-7fa7-4945-bdef-5fa0cbc4f10e",
+      "reason": "below the physical footprint display size"
+    },
+    {
+      "id": "90eb6e6a-013f-4994-b62f-89e246cfdc2e",
+      "reason": "empty, invalid or under 12m²"
+    }
+  ],
+  "modelBasis": {
+    "footprints": "Overture source outlines inside OSM residential way/813757010 and its 48m edge, clipped to the core window.",
+    "streets": "OSM centre lines. Widths without a source tag, gray brick pavements, drainage segments, small stone courtyards, and the gate approach are scene design.",
+    "terrain": "Local grades and entry approaches derived from the same two-metre foundation method as Mingyuewan.",
+    "landmarks": "Gate width, plan depth and post height follow the field account. Hall shell follows the mapped outline. Yard, divisions and ornament are photographic interpretation.",
+    "structures": "Individual elevations, entrances, planting and non-mapped uses are designed. Jingxiu Hall informs typology; the model does not assign it an unverified building."
+  },
+  "sources": [
+    {
+      "path": "西山岛_场景/data/geography.js",
+      "sha256": "cc2dcb5debd2c5a1914d10e69a7b7cebc75924af2447137b57a35de1687405bd"
+    },
+    {
+      "path": "西山岛_场景/data/hydrography.js",
+      "sha256": "48018057966b119b5374a30c186e516a1fae351b11f12fa10eec618207a0be94"
+    },
+    {
+      "path": "西山岛_数据/osm/raw/roads.json",
+      "sha256": "7e24ff68775e7ffe54f92e419b14b77cdd1e11ce96005e135da6d9cefd4b6936"
+    },
+    {
+      "path": "西山岛_数据/osm/raw/places.json",
+      "sha256": "71308896ff3dbdb068043e54f4b421ea24aa5dd931d7683df86a710027d93fa0"
+    },
+    {
+      "path": "西山岛_数据/overture/buildings_bbox_2026-11-18.0.geojson.gz",
+      "sha256": "4e41fea351954440df1c868807f285741285d7b06baa62411f64df147a4ceff0"
+    },
+    {
+      "path": "西山岛_数据/derived/cover_candidates_20m.tif",
+      "sha256": "060dd37b3e08234bb7607ceba1f534ad919fffdc3e93c53ac760b7003f15ec87"
+    },
+    {
+      "path": "西山岛_资料储备/2026-12-01_东村/sources.json",
+      "sha256": "7bbd5067381247edc017ee7bb3473b4658555fa40721ff591ab0468f691c52a5"
+    }
+  ]
+}

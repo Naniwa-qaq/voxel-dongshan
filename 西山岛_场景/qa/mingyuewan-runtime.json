@@ -1,0 +1,233 @@
+{
+  "at": "2026-12-01T15:01:15.904Z",
+  "passed": true,
+  "checks": [
+    {
+      "name": "source files match the Mingyuewan provenance",
+      "passed": true
+    },
+    {
+      "name": "the default scene has no island data requests",
+      "passed": true,
+      "detail": {
+        "htmlBytes": 8848,
+        "initialScriptBytes": 5479110,
+        "islandScriptBytes": 8399689
+      }
+    },
+    {
+      "name": "the header offers only the island and environment maps",
+      "passed": true
+    },
+    {
+      "name": "Mingyuewan remains part of the selected island map",
+      "passed": true
+    },
+    {
+      "name": "the village has local two-metre terrain and the island has a shared fine shoreline",
+      "passed": true,
+      "detail": {
+        "coast": {
+          "tiles": 373,
+          "shoreStepMetres": 2,
+          "addedLandCells": 58388,
+          "removedLandCells": 58087
+        },
+        "baseSteps": [
+          64,
+          16,
+          4,
+          2
+        ],
+        "groundColor": "soft surface cover; no altitude colours",
+        "renderedCells": 306779
+      }
+    },
+    {
+      "name": "the visible Mingyuewan entry opens prepared buildings and planting",
+      "passed": true,
+      "detail": {
+        "stats": {
+          "sourceFootprints": 384,
+          "doors": 384,
+          "connectedEntrances": 384,
+          "accessPaths": 362,
+          "trees": 8169,
+          "groundClumps": 4067,
+          "stoneLanes": 18,
+          "courts": 3,
+          "padChunks": 8,
+          "padCells": 9948,
+          "lamps": 51,
+          "railSpans": 10,
+          "plantPatches": 4,
+          "coverageAreaSquareKm": 3.378,
+          "sourceVolumes": 384,
+          "visibleDetailedHouses": 7,
+          "visibleTrees": 4206,
+          "visibleGround": 0,
+          "stoneCourts": 3,
+          "houseTiles": 16,
+          "visibleWindows": 1949,
+          "visibleDoors": 384,
+          "installedLamps": 51,
+          "railPosts": 36,
+          "railBeams": 24,
+          "plantedWaterClumps": 45,
+          "visibleWaterClumps": 18,
+          "skippedWaterClumps": 0,
+          "litLamps": 0,
+          "active": true,
+          "focused": true,
+          "pierCells": 1184
+        },
+        "view": "mingyuewan:village",
+        "lit": 0
+      }
+    },
+    {
+      "name": "rectangular source footprints have solid ground at the building floor",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "each footprint has a modelled doorway and a viable dry landing near its floor",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "approach paths avoid walls and water and their display rises stay bounded",
+      "passed": true,
+      "detail": {
+        "samples": 33174,
+        "maxRise": 0.40000000000000213,
+        "faults": []
+      }
+    },
+    {
+      "name": "the waterway edge uses low banks or retaining faces",
+      "passed": true,
+      "detail": 1.5750000000000002
+    },
+    {
+      "name": "facade proportions and layouts differ across the village",
+      "passed": true
+    },
+    {
+      "name": "the joined channel reaches share the lake level",
+      "passed": true,
+      "detail": [
+        [
+          287,
+          [
+            0.025
+          ]
+        ],
+        [
+          58,
+          [
+            0.025
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "water plants occupy only eligible patches and local fittings have been built",
+      "passed": true
+    },
+    {
+      "name": "each water body has only one of the designed plant forms",
+      "passed": true
+    },
+    {
+      "name": "the OSM pier sits over lake water and its designed approach reaches land",
+      "passed": true,
+      "detail": {
+        "wet": {
+          "x": -392,
+          "z": 4880,
+          "size": 4,
+          "h": 0.6,
+          "land": 0,
+          "water": false,
+          "cover": 6
+        },
+        "dry": {
+          "x": -342,
+          "z": 4880,
+          "size": 2,
+          "h": 0.8,
+          "land": 1,
+          "water": false,
+          "cover": 2,
+          "bank": 0
+        }
+      }
+    },
+    {
+      "name": "street camera is reachable from the village menu",
+      "passed": true
+    },
+    {
+      "name": "street viewpoint stays at pedestrian height",
+      "passed": true,
+      "detail": 1.9499999999999993
+    },
+    {
+      "name": "recessed windows and street lamps light up after dark",
+      "passed": true,
+      "detail": {
+        "windows": 529,
+        "lamps": 51
+      }
+    },
+    {
+      "name": "the cover comparison leaves the building volumes and hides foreground planting",
+      "passed": true
+    },
+    {
+      "name": "the village camera row hides when returning to the island overview",
+      "passed": true
+    },
+    {
+      "name": "returning to the lab hides the site navigation",
+      "passed": true
+    },
+    {
+      "name": "direct local-file entry works on a narrow viewport",
+      "passed": true
+    },
+    {
+      "name": "local direct entry keeps the island map selected on mobile",
+      "passed": true
+    },
+    {
+      "name": "the mobile panel starts collapsed in the village",
+      "passed": true
+    },
+    {
+      "name": "the mobile panel preserves the user setting when changing views",
+      "passed": true
+    },
+    {
+      "name": "the scene loads and renders without errors",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "shots": [
+    "mingyuewan-village-ui.png",
+    "mingyuewan-village.png",
+    "mingyuewan-street.png",
+    "mingyuewan-night.png",
+    "mingyuewan-court.png",
+    "mingyuewan-waterfront.png",
+    "mingyuewan-lotus.png",
+    "mingyuewan-lily.png",
+    "mingyuewan-shore.png",
+    "mingyuewan-hall.png",
+    "mingyuewan-cover.png",
+    "mingyuewan-mobile.png"
+  ],
+  "errors": []
+}

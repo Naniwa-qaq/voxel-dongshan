@@ -1,0 +1,6 @@
+'use strict';
+const http=require('node:http'),fs=require('node:fs'),path=require('node:path');
+const root=path.resolve(__dirname,'..'),port=Number(process.env.XISHAN_PORT||8877);
+const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.md':'text/plain; charset=utf-8','.png':'image/png','.jpg':'image/jpeg','.geojson':'application/geo+json; charset=utf-8'};
+const server=http.createServer((req,res)=>{let pathname;try{pathname=decodeURIComponent(new URL(req.url,'http://localhost').pathname)}catch{res.writeHead(400);res.end();return}if(pathname==='/'){res.writeHead(302,{Location:encodeURI('/西山岛_场景/')});res.end();return}let target=path.resolve(root,'.'+pathname);if(!target.startsWith(root+path.sep)){res.writeHead(403);res.end();return}try{if(fs.statSync(target).isDirectory())target=path.join(target,'index.html')}catch{}fs.readFile(target,(error,data)=>{if(error){res.writeHead(404);res.end('Not found');return}res.writeHead(200,{'Content-Type':types[path.extname(target)]||'application/octet-stream','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'});res.end(data)})});
+server.listen(port,'127.0.0.1',()=>console.log(`Local: http://127.0.0.1:${port}/`));

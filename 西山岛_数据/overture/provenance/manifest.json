@@ -1,0 +1,34 @@
+{
+  "status": "acquired",
+  "acquiredUTC": "2026-11-30T09:19:07.529475+00:00",
+  "release": "2026-11-18.0",
+  "bboxWGS84": [
+    120.18,
+    31.05,
+    120.37,
+    31.18
+  ],
+  "rawFeatureRows": 34780,
+  "features": 34779,
+  "missingHeight": 34779,
+  "missingFloors": 34779,
+  "sourceDatasetMentions": {
+    "doi:10.5281/zenodo.8174931": 34171,
+    "OpenStreetMap": 608
+  },
+  "files": [
+    {
+      "path": "raw/buildings_bbox_2026-11-18.0.parquet",
+      "bytes": 3351651,
+      "sha256": "a85d815e3d647f42f5f81890f07aa6997149792defc2bc8c6756a13ecdecd32f"
+    },
+    {
+      "path": "buildings_bbox_2026-11-18.0.geojson.gz",
+      "bytes": 3622874,
+      "sha256": "4e41fea351954440df1c868807f285741285d7b06baa62411f64df147a4ceff0"
+    }
+  ],
+  "attribution": "Overture Maps Foundation / buildings theme / ODbL 1.0; retain upstream per-feature sources",
+  "licenseURL": "https://docs.overturemaps.org/attribution/",
+  "relationshipToOSM": "Do not sum with OSM as unique buildings. Surface masks use union occupancy."
+}

@@ -1,0 +1,200 @@
+{
+  "atUTC": "2026-12-01T14:58:59.523929+00:00",
+  "passed": true,
+  "checks": [
+    {
+      "name": "complete western and eastern main-island bounds survive the old crop",
+      "passed": true
+    },
+    {
+      "name": "source checksum: 东山镇_数据/terrain/raw/Copernicus_DSM_COG_10_N31_00_E120_00_DEM/Copernicus_DSM_COG_10_N31_00_E120_00_DEM.tif",
+      "passed": true
+    },
+    {
+      "name": "source checksum: 东山镇_数据/osm/selected_features_full_geometry.geojson",
+      "passed": true
+    },
+    {
+      "name": "source checksum: 西山岛_数据/overture/buildings_bbox_2026-11-18.0.geojson.gz",
+      "passed": true
+    },
+    {
+      "name": "source checksum: 西山岛_数据/sentinel2/manifest.json",
+      "passed": true
+    },
+    {
+      "name": "source checksum: 西山岛_数据/landcover/worldcover2021_native.manifest.json",
+      "passed": true
+    },
+    {
+      "name": "source checksum: 西山岛_数据/osm/map-acquisition.json",
+      "passed": true
+    },
+    {
+      "name": "complete API-map source theme: roads",
+      "passed": true,
+      "detail": {
+        "elements": 1908,
+        "missingNodes": 0
+      }
+    },
+    {
+      "name": "complete API-map source theme: land_water",
+      "passed": true,
+      "detail": {
+        "elements": 2688,
+        "missingNodes": 0
+      }
+    },
+    {
+      "name": "complete API-map source theme: buildings",
+      "passed": true,
+      "detail": {
+        "elements": 813,
+        "missingNodes": 0
+      }
+    },
+    {
+      "name": "complete API-map source theme: places",
+      "passed": true,
+      "detail": {
+        "elements": 441,
+        "missingNodes": 0
+      }
+    },
+    {
+      "name": "raw OSM XML checksum: map_0.osm",
+      "passed": true
+    },
+    {
+      "name": "raw OSM XML checksum: map_1.osm",
+      "passed": true
+    },
+    {
+      "name": "raw OSM XML checksum: map_2.osm",
+      "passed": true
+    },
+    {
+      "name": "raw OSM XML checksum: map_3.osm",
+      "passed": true
+    },
+    {
+      "name": "seasonal imagery has two fixed source dates",
+      "passed": true
+    },
+    {
+      "name": "native sampling and checksum: S2B_T51RTQ_20260626T024728_L2A/red",
+      "passed": true
+    },
+    {
+      "name": "native sampling and checksum: S2B_T51RTQ_20260626T024728_L2A/green",
+      "passed": true
+    },
+    {
+      "name": "native sampling and checksum: S2B_T51RTQ_20260626T024728_L2A/blue",
+      "passed": true
+    },
+    {
+      "name": "native sampling and checksum: S2B_T51RTQ_20260626T024728_L2A/nir",
+      "passed": true
+    },
+    {
+      "name": "native sampling and checksum: S2B_T51RTQ_20260626T024728_L2A/swir16",
+      "passed": true
+    },
+    {
+      "name": "native sampling and checksum: S2B_T51RTQ_20260626T024728_L2A/swir22",
+      "passed": true
+    },
+    {
+      "name": "native sampling and checksum: S2B_T51RTQ_20260626T024728_L2A/scl",
+      "passed": true
+    },
+    {
+      "name": "native sampling and checksum: S2B_T51RTQ_20260517T024722_L2A/red",
+      "passed": true
+    },
+    {
+      "name": "native sampling and checksum: S2B_T51RTQ_20260517T024722_L2A/green",
+      "passed": true
+    },
+    {
+      "name": "native sampling and checksum: S2B_T51RTQ_20260517T024722_L2A/blue",
+      "passed": true
+    },
+    {
+      "name": "native sampling and checksum: S2B_T51RTQ_20260517T024722_L2A/nir",
+      "passed": true
+    },
+    {
+      "name": "native sampling and checksum: S2B_T51RTQ_20260517T024722_L2A/swir16",
+      "passed": true
+    },
+    {
+      "name": "native sampling and checksum: S2B_T51RTQ_20260517T024722_L2A/swir22",
+      "passed": true
+    },
+    {
+      "name": "native sampling and checksum: S2B_T51RTQ_20260517T024722_L2A/scl",
+      "passed": true
+    },
+    {
+      "name": "categorical labels preserve pending pixels without invented classes",
+      "passed": true
+    },
+    {
+      "name": "unobserved vegetation is not silently filled as forest",
+      "passed": true
+    },
+    {
+      "name": "candidate raster and per-pixel source index share a grid",
+      "passed": true
+    },
+    {
+      "name": "cloud-filtered island coverage exceeds 95 percent",
+      "passed": true,
+      "detail": 0.9941662638956017
+    },
+    {
+      "name": "historical WorldCover remains labelled as an auxiliary prior",
+      "passed": true
+    },
+    {
+      "name": "display and source precision remain distinct",
+      "passed": true
+    },
+    {
+      "name": "standard GIS package retains separate source layers",
+      "passed": true,
+      "detail": [
+        "main_island",
+        "lake_context",
+        "osm_roads",
+        "osm_buildings",
+        "osm_land_water",
+        "osm_named_places",
+        "overture_buildings",
+        "hydro_areas",
+        "hydro_waterways"
+      ]
+    },
+    {
+      "name": "new all-island Overture snapshot is pinned and retained",
+      "passed": true,
+      "detail": {
+        "features": 34779,
+        "missingHeight": 34779,
+        "missingFloors": 34779
+      }
+    },
+    {
+      "name": "Overture checksum: raw/buildings_bbox_2026-11-18.0.parquet",
+      "passed": true
+    },
+    {
+      "name": "Overture checksum: buildings_bbox_2026-11-18.0.geojson.gz",
+      "passed": true
+    }
+  ],
+  "interpretation": "These checks validate integrity, coverage and provenance. They do not establish land-cover classification accuracy or surveyed architecture."
+}

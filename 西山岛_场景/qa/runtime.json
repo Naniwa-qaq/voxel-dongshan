@@ -1,0 +1,1209 @@
+{
+  "at": "2026-12-01T15:03:48.278Z",
+  "url": "http://127.0.0.1:8877/",
+  "passed": true,
+  "viewport": {
+    "width": 1440,
+    "height": 1000,
+    "dpr": 1,
+    "fov": 45
+  },
+  "checks": [
+    {
+      "name": "sun rises to the east and crosses the southern sky at midday",
+      "passed": true
+    },
+    {
+      "name": "midnight is dark and noon is fully daylight",
+      "passed": true
+    },
+    {
+      "name": "holding daylight still advances lake animation time",
+      "passed": true
+    },
+    {
+      "name": "animation pause freezes lake animation",
+      "passed": true
+    },
+    {
+      "name": "daylight can advance independently of paused water",
+      "passed": true
+    },
+    {
+      "name": "public parameters wrap, clamp and reject non-finite values",
+      "passed": true
+    },
+    {
+      "name": "reused generators remain byte-identical after baking",
+      "passed": true
+    },
+    {
+      "name": "complete source outline and real DSM peak are available",
+      "passed": true
+    },
+    {
+      "name": "local entry returns HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "complete environment samples load with recessed windows",
+      "passed": true,
+      "detail": {
+        "ready": true,
+        "lab": {
+          "houses": 6,
+          "trees": 446,
+          "bridge": {
+            "x": -48.47572639822941,
+            "z": 48,
+            "top": 3.6
+          },
+          "identity": "typological environment samples; positions are designed, not surveyed Xishan places"
+        },
+        "stats": {
+          "litWindows": 0,
+          "reflectionFrames": 3,
+          "drawCalls": 23,
+          "triangles": 1962970,
+          "geometries": 24,
+          "textures": 3,
+          "lastFrameMs": 3527.4,
+          "frames": 6,
+          "assets": 18,
+          "windowCount": 47,
+          "sourceTerrainResolution": 30,
+          "displayDetailGrid": 0.2,
+          "cloudMeshes": 0,
+          "voxelRoads": {
+            "chunks": 0,
+            "cells": 0,
+            "topFaces": 0,
+            "sideFaces": 0,
+            "bottomFaces": 0,
+            "steps": [],
+            "sourceSegments": 0,
+            "style": "horizontal treads and vertical sides on the world voxel grid"
+          }
+        },
+        "errors": []
+      }
+    },
+    {
+      "name": "cloud geometry and cloud controls have been removed",
+      "passed": true
+    },
+    {
+      "name": "planar reflection is a populated scene render",
+      "passed": true
+    },
+    {
+      "name": "night lighting follows actual recessed facade openings",
+      "passed": true,
+      "detail": {
+        "day": 0,
+        "night": 11
+      }
+    },
+    {
+      "name": "night interface uses its light text palette",
+      "passed": true
+    },
+    {
+      "name": "time presets update accessible controls",
+      "passed": true
+    },
+    {
+      "name": "weather preset updates shared environment state",
+      "passed": true
+    },
+    {
+      "name": "lake animation continues at a fixed hour",
+      "passed": true,
+      "detail": {
+        "before": {
+          "hour": 15.5,
+          "clock": 0.23796999999999938,
+          "softness": 0.36,
+          "wind": 0.38,
+          "windDirection": 115,
+          "visibility": 12,
+          "timeRunning": false,
+          "animationPaused": false,
+          "quality": "balanced",
+          "latitude": 31.11,
+          "longitude": 120.27,
+          "solar": {
+            "direction": [
+              -0.7437860940078267,
+              0.6682808665274342,
+              -0.01352515411823274
+            ],
+            "altitude": 0.6682808665274342,
+            "day": 1,
+            "twilight": 0
+          },
+          "night": 0,
+          "windVector": [
+            -0.90630778703665,
+            -0.42261826174069933
+          ]
+        },
+        "after": {
+          "hour": 15.5,
+          "clock": 0.24626999999999866,
+          "softness": 0.36,
+          "wind": 0.38,
+          "windDirection": 115,
+          "visibility": 12,
+          "timeRunning": false,
+          "animationPaused": false,
+          "quality": "balanced",
+          "latitude": 31.11,
+          "longitude": 120.27,
+          "solar": {
+            "direction": [
+              -0.7437860940078267,
+              0.6682808665274342,
+              -0.01352515411823274
+            ],
+            "altitude": 0.6682808665274342,
+            "day": 1,
+            "twilight": 0
+          },
+          "night": 0,
+          "windVector": [
+            -0.90630778703665,
+            -0.42261826174069933
+          ]
+        }
+      }
+    },
+    {
+      "name": "independent daylight play works in the browser",
+      "passed": true,
+      "detail": {
+        "before": {
+          "hour": 15.5,
+          "clock": 0.24626999999999866,
+          "softness": 0.36,
+          "wind": 0.38,
+          "windDirection": 115,
+          "visibility": 12,
+          "timeRunning": true,
+          "animationPaused": true,
+          "quality": "balanced",
+          "latitude": 31.11,
+          "longitude": 120.27,
+          "solar": {
+            "direction": [
+              -0.7437860940078267,
+              0.6682808665274342,
+              -0.01352515411823274
+            ],
+            "altitude": 0.6682808665274342,
+            "day": 1,
+            "twilight": 0
+          },
+          "night": 0,
+          "windVector": [
+            -0.90630778703665,
+            -0.42261826174069933
+          ]
+        },
+        "after": {
+          "hour": 15.505000000000003,
+          "clock": 0.24626999999999866,
+          "softness": 0.36,
+          "wind": 0.38,
+          "windDirection": 115,
+          "visibility": 12,
+          "timeRunning": true,
+          "animationPaused": true,
+          "quality": "balanced",
+          "latitude": 31.11,
+          "longitude": 120.27,
+          "solar": {
+            "direction": [
+              -0.7445252734153623,
+              0.6674468666011458,
+              -0.01402845358876309
+            ],
+            "altitude": 0.6674468666011458,
+            "day": 1,
+            "twilight": 0
+          },
+          "night": 0,
+          "windVector": [
+            -0.90630778703665,
+            -0.42261826174069933
+          ]
+        }
+      }
+    },
+    {
+      "name": "source-geographic island has continuous resident terrain chunks",
+      "passed": true,
+      "detail": {
+        "litWindows": 0,
+        "reflectionFrames": 17,
+        "drawCalls": 4371,
+        "triangles": 2794388,
+        "geometries": 4399,
+        "textures": 11,
+        "lastFrameMs": 22.5,
+        "frames": 20,
+        "hydrography": {
+          "areaFeatures": 245,
+          "linearFeatures": 50,
+          "assembledRelations": 3,
+          "chunks": 350,
+          "wetCells": 1189700,
+          "wetAreaSquareMetres": 4758800,
+          "sourceAreaSquareMetres": 4520182.18,
+          "sourceLineMetres": 40534.42,
+          "cells": 1189700,
+          "topFaces": 26899,
+          "dropFaces": 7141,
+          "shoreStepMetres": 2,
+          "waterLevelsAreDesignValues": true
+        },
+        "mingyuewan": {
+          "sourceFootprints": 384,
+          "doors": 384,
+          "connectedEntrances": 384,
+          "accessPaths": 362,
+          "trees": 8169,
+          "groundClumps": 4067,
+          "stoneLanes": 18,
+          "courts": 3,
+          "padChunks": 8,
+          "padCells": 9948,
+          "lamps": 51,
+          "railSpans": 10,
+          "plantPatches": 4,
+          "coverageAreaSquareKm": 3.378,
+          "sourceVolumes": 384,
+          "visibleDetailedHouses": 0,
+          "visibleTrees": 0,
+          "visibleGround": 0,
+          "stoneCourts": 3,
+          "houseTiles": 16,
+          "visibleWindows": 0,
+          "visibleDoors": 0,
+          "installedLamps": 51,
+          "railPosts": 36,
+          "railBeams": 24,
+          "plantedWaterClumps": 45,
+          "visibleWaterClumps": 0,
+          "skippedWaterClumps": 0,
+          "litLamps": 0
+        },
+        "dongcun": {
+          "sourceFootprints": 529,
+          "doors": 528,
+          "connectedEntrances": 528,
+          "accessPaths": 513,
+          "trees": 6289,
+          "groundClumps": 458,
+          "stoneLanes": 10,
+          "courts": 10,
+          "padChunks": 11,
+          "padCells": 12348,
+          "lamps": 57,
+          "drains": 137,
+          "coverageAreaSquareKm": 1.636992,
+          "sourceVolumes": 529,
+          "visibleDetailedHouses": 0,
+          "visibleTrees": 0,
+          "visibleGround": 0,
+          "stoneCourts": 10,
+          "houseTiles": 21,
+          "visibleWindows": 0,
+          "visibleDoors": 0,
+          "installedLamps": 57,
+          "railPosts": 0,
+          "railBeams": 0,
+          "plantedWaterClumps": 0,
+          "visibleWaterClumps": 0,
+          "skippedWaterClumps": 0,
+          "gatePosts": 4,
+          "gateClearOpening": 1.74,
+          "visibleDrains": 0,
+          "litLamps": 0
+        },
+        "terrainChunks": 3484,
+        "terrainCells": 263150,
+        "voxelRoads": {
+          "chunks": 1891,
+          "cells": 416409,
+          "topFaces": 416259,
+          "sideFaces": 413596,
+          "bottomFaces": 12996,
+          "steps": [
+            4
+          ],
+          "sourceSegments": 20287,
+          "style": "horizontal treads and vertical sides on the world voxel grid"
+        },
+        "assets": 18,
+        "windowCount": 47,
+        "sourceTerrainResolution": 30,
+        "displayDetailGrid": 0.2,
+        "cloudMeshes": 0
+      }
+    },
+    {
+      "name": "water never overwrites exposed lowland and mountain pixels",
+      "passed": true,
+      "detail": {
+        "near": 372.62112,
+        "far": 46577.64,
+        "position": [
+          -5982.971149114297,
+          12627.695841667022,
+          12511.475599686462
+        ],
+        "target": [
+          1.4800000000000182,
+          65,
+          122.7199999999998
+        ],
+        "mainDepthBits": 24,
+        "reflectionDepthBits": 24,
+        "samples": [
+          {
+            "screen": [
+              600,
+              610
+            ],
+            "hits": [
+              {
+                "object": "terrain:-1280,2560,64,64,64,64,64",
+                "distance": 16609.601106076814,
+                "position": [
+                  -1259.7763476363598,
+                  1,
+                  2809.061884929264
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "ndc": [
+                  -0.16666666666666713,
+                  -0.22000000000000083,
+                  0.970551070469675
+                ]
+              },
+              {
+                "object": "Unified animated lake with planar reflections",
+                "distance": 16610.883655469108,
+                "position": [
+                  -1259.4116350473187,
+                  0.02499999999937643,
+                  2808.3126902475724
+                ],
+                "normal": [
+                  0,
+                  0,
+                  1
+                ],
+                "ndc": [
+                  -0.16666666666666716,
+                  -0.2200000000000006,
+                  0.9705545896073926
+                ]
+              }
+            ],
+            "withWater": [
+              162,
+              180,
+              165,
+              255
+            ],
+            "withoutWater": [
+              162,
+              180,
+              165,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "screen": [
+              865,
+              345
+            ],
+            "hits": [
+              {
+                "object": "terrain:5376,-768,64,64,64,64,64",
+                "distance": 21507.3407681141,
+                "position": [
+                  5487.568625961843,
+                  0.6000000238418579,
+                  -586.1911692513004
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "ndc": [
+                  0.20138888888888867,
+                  0.31000000000000005,
+                  0.9801977869011426
+                ]
+              },
+              {
+                "object": "Unified animated lake with planar reflections",
+                "distance": 21508.320147823386,
+                "position": [
+                  5488.090959895702,
+                  0.024999999998311304,
+                  -586.7875976619907
+                ],
+                "normal": [
+                  0,
+                  0,
+                  1
+                ],
+                "ndc": [
+                  0.20138888888888865,
+                  0.3100000000000003,
+                  0.9801994230276456
+                ]
+              }
+            ],
+            "withWater": [
+              163,
+              178,
+              161,
+              255
+            ],
+            "withoutWater": [
+              163,
+              178,
+              161,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "screen": [
+              480,
+              430
+            ],
+            "hits": [
+              {
+                "object": "terrain:-1536,-1536,64,64,64,64,64",
+                "distance": 19251.3647409218,
+                "position": [
+                  -1371.010446625256,
+                  63.400001525880725,
+                  -1326.2746837995
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "ndc": [
+                  -0.3333333333333333,
+                  0.1400000000000007,
+                  0.9769089618627037
+                ]
+              },
+              {
+                "object": "Unified animated lake with planar reflections",
+                "distance": 19348.469686981196,
+                "position": [
+                  -1347.7474623501048,
+                  0.025000000002128982,
+                  -1396.0730598078808
+                ],
+                "normal": [
+                  0,
+                  0,
+                  1
+                ],
+                "ndc": [
+                  -0.33333333333333337,
+                  0.14000000000000112,
+                  0.9771057972136022
+                ]
+              }
+            ],
+            "withWater": [
+              153,
+              172,
+              152,
+              255
+            ],
+            "withoutWater": [
+              153,
+              172,
+              152,
+              255
+            ],
+            "maxChannelDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "the full island coast uses fine cells beyond the refined village",
+      "passed": true,
+      "detail": {
+        "stats": {
+          "coast": {
+            "tiles": 373,
+            "shoreStepMetres": 2,
+            "addedLandCells": 58388,
+            "removedLandCells": 58087
+          },
+          "baseSteps": [
+            64,
+            16,
+            4
+          ],
+          "groundColor": "soft surface cover; no altitude colours",
+          "renderedCells": 273454
+        },
+        "edgeSizes": [
+          2
+        ]
+      }
+    },
+    {
+      "name": "OSM inland surfaces and open waterways are connected to the scene",
+      "passed": true,
+      "detail": {
+        "areaFeatures": 245,
+        "linearFeatures": 50,
+        "assembledRelations": 3,
+        "chunks": 350,
+        "wetCells": 1189700,
+        "wetAreaSquareMetres": 4758800,
+        "sourceAreaSquareMetres": 4520182.18,
+        "sourceLineMetres": 40534.42,
+        "cells": 1189700,
+        "topFaces": 26899,
+        "dropFaces": 7141,
+        "shoreStepMetres": 2,
+        "waterLevelsAreDesignValues": true
+      }
+    },
+    {
+      "name": "inland water is visible inside its carved bank: reservoir",
+      "passed": true,
+      "detail": {
+        "anchor": {
+          "key": "reservoir",
+          "label": "水库",
+          "feature": "way/813539408",
+          "point": [
+            993.82,
+            -2071.55
+          ],
+          "level": 44.4,
+          "bounds": [
+            936,
+            -2128,
+            1058,
+            -1988
+          ]
+        },
+        "water": {
+          "id": 166,
+          "feature": "way/813539408",
+          "level": 44.4,
+          "x": 992,
+          "z": -2072,
+          "size": 2
+        },
+        "surface": {
+          "id": 166,
+          "feature": "way/813539408",
+          "level": 44.4,
+          "x": 992,
+          "z": -2072,
+          "size": 2,
+          "h": 43.6,
+          "land": 0,
+          "water": true
+        },
+        "inspection": {
+          "near": 4.48,
+          "far": 45000,
+          "position": [
+            1129.7686032153977,
+            177.55187596035634,
+            -2193.017964779947
+          ],
+          "target": [
+            993.82,
+            47.4,
+            -2071.55
+          ],
+          "mainDepthBits": 24,
+          "reflectionDepthBits": 24,
+          "samples": [
+            {
+              "screen": [
+                597.5999999999993,
+                473.0560559358346
+              ],
+              "hits": [
+                {
+                  "object": "inland-water:voxel-surfaces",
+                  "distance": 225.7563068613032,
+                  "position": [
+                    993.8200015579292,
+                    44.40000152587888,
+                    -2071.550001391986
+                  ],
+                  "normal": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "ndc": [
+                    -0.16999999999999926,
+                    0.053887888128323416,
+                    0.9605040439466072
+                  ]
+                },
+                {
+                  "object": "Unified animated lake with planar reflections",
+                  "distance": 300.993223382345,
+                  "position": [
+                    948.5129457495648,
+                    0.025000000000450988,
+                    -2031.068850949462
+                  ],
+                  "normal": [
+                    0,
+                    0,
+                    1
+                  ],
+                  "ndc": [
+                    -0.16999999999999882,
+                    0.053887888128323215,
+                    0.97042631366595
+                  ]
+                }
+              ],
+              "withWater": [
+                124,
+                174,
+                177,
+                255
+              ],
+              "withoutWater": [
+                188,
+                206,
+                209,
+                255
+              ],
+              "maxChannelDelta": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "inland water is visible inside its carved bank: ponds",
+      "passed": true,
+      "detail": {
+        "anchor": {
+          "key": "ponds",
+          "label": "南部塘群",
+          "feature": "way/805424863",
+          "point": [
+            -988.51,
+            4304.76
+          ],
+          "level": 0.2,
+          "bounds": [
+            -1110,
+            4028,
+            -868,
+            4578
+          ]
+        },
+        "water": {
+          "id": 59,
+          "feature": "way/805424863",
+          "level": 0.2,
+          "x": -990,
+          "z": 4304,
+          "size": 2
+        },
+        "surface": {
+          "id": 59,
+          "feature": "way/805424863",
+          "level": 0.2,
+          "x": -990,
+          "z": 4304,
+          "size": 2,
+          "h": -0.6000000000000001,
+          "land": 0,
+          "water": true
+        },
+        "inspection": {
+          "near": 17,
+          "far": 45000,
+          "position": [
+            -472.633603870143,
+            497.0798864567093,
+            3843.832455076095
+          ],
+          "target": [
+            -988.51,
+            3.2,
+            4304.76
+          ],
+          "mainDepthBits": 24,
+          "reflectionDepthBits": 24,
+          "samples": [
+            {
+              "screen": [
+                597.5999999999992,
+                463.4603328084833
+              ],
+              "hits": [
+                {
+                  "object": "inland-water:voxel-surfaces",
+                  "distance": 851.746605106259,
+                  "position": [
+                    -988.5099999969053,
+                    0.20000000298023224,
+                    4304.759999997236
+                  ],
+                  "normal": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "ndc": [
+                    -0.17000000000000268,
+                    0.07307933438303311,
+                    0.9608226158308536
+                  ]
+                },
+                {
+                  "object": "Unified animated lake with planar reflections",
+                  "distance": 852.0465883869199,
+                  "position": [
+                    -988.6916905288052,
+                    0.024999999998987273,
+                    4304.922337664617
+                  ],
+                  "normal": [
+                    0,
+                    0,
+                    1
+                  ],
+                  "ndc": [
+                    -0.17000000000000273,
+                    0.07307933438303371,
+                    0.9608366752732429
+                  ]
+                }
+              ],
+              "withWater": [
+                131,
+                177,
+                179,
+                255
+              ],
+              "withoutWater": [
+                188,
+                206,
+                209,
+                255
+              ],
+              "maxChannelDelta": 57
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "inland water is visible inside its carved bank: canal",
+      "passed": true,
+      "detail": {
+        "anchor": {
+          "key": "canal",
+          "label": "河渠",
+          "feature": "way/805424935",
+          "point": [
+            -1297.43,
+            3956.36
+          ],
+          "level": null,
+          "bounds": [
+            -2254,
+            3778,
+            -514,
+            4100
+          ]
+        },
+        "water": {
+          "id": 20,
+          "feature": "way/805424935",
+          "level": 0.2,
+          "x": -1298,
+          "z": 3956,
+          "size": 2
+        },
+        "surface": {
+          "id": 20,
+          "feature": "way/805424935",
+          "level": 0.2,
+          "x": -1298,
+          "z": 3956,
+          "size": 2,
+          "h": -0.6000000000000001,
+          "land": 0,
+          "water": true
+        },
+        "inspection": {
+          "near": 17,
+          "far": 45000,
+          "position": [
+            -781.5536038701431,
+            497.0798864567093,
+            3495.432455076095
+          ],
+          "target": [
+            -1297.43,
+            3.2,
+            3956.36
+          ],
+          "mainDepthBits": 24,
+          "reflectionDepthBits": 24,
+          "samples": [
+            {
+              "screen": [
+                597.5999999999993,
+                463.4603328084833
+              ],
+              "hits": [
+                {
+                  "object": "inland-water:voxel-surfaces",
+                  "distance": 851.7466051062588,
+                  "position": [
+                    -1297.4299999969053,
+                    0.20000000298023224,
+                    3956.3599999972357
+                  ],
+                  "normal": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "ndc": [
+                    -0.17000000000000182,
+                    0.0730793343830331,
+                    0.9608226158308537
+                  ]
+                },
+                {
+                  "object": "Unified animated lake with planar reflections",
+                  "distance": 852.0465883869198,
+                  "position": [
+                    -1297.6116905288052,
+                    0.02499999999912148,
+                    3956.5223376646168
+                  ],
+                  "normal": [
+                    0,
+                    0,
+                    1
+                  ],
+                  "ndc": [
+                    -0.1700000000000027,
+                    0.07307933438303371,
+                    0.9608366752732429
+                  ]
+                }
+              ],
+              "withWater": [
+                128,
+                176,
+                178,
+                255
+              ],
+              "withoutWater": [
+                188,
+                206,
+                209,
+                255
+              ],
+              "maxChannelDelta": 60
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "inland water is visible inside its carved bank: hillpond",
+      "passed": true,
+      "detail": {
+        "anchor": {
+          "key": "hillpond",
+          "label": "山塘",
+          "feature": "way/538461741",
+          "point": [
+            1350.97,
+            3416.59
+          ],
+          "level": 15.6,
+          "bounds": [
+            1318,
+            3392,
+            1394,
+            3452
+          ]
+        },
+        "water": {
+          "id": 209,
+          "feature": "way/538461741",
+          "level": 15.6,
+          "x": 1350,
+          "z": 3416,
+          "size": 2
+        },
+        "surface": {
+          "id": 209,
+          "feature": "way/538461741",
+          "level": 15.6,
+          "x": 1350,
+          "z": 3416,
+          "size": 2,
+          "h": 14.799999999999999,
+          "land": 0,
+          "water": true
+        },
+        "inspection": {
+          "near": 3.6,
+          "far": 45000,
+          "position": [
+            1460.2144132980875,
+            123.18632889671491,
+            3318.981814016114
+          ],
+          "target": [
+            1350.97,
+            18.6,
+            3416.59
+          ],
+          "mainDepthBits": 24,
+          "reflectionDepthBits": 24,
+          "samples": [
+            {
+              "screen": [
+                597.599999999997,
+                476.2169266585748
+              ],
+              "hits": [
+                {
+                  "object": "inland-water:voxel-surfaces",
+                  "distance": 181.759505223536,
+                  "position": [
+                    1350.970000387349,
+                    15.600000381469727,
+                    3416.58999965391
+                  ],
+                  "normal": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "ndc": [
+                    -0.1700000000000042,
+                    0.04756614668285092,
+                    0.9605404847175042
+                  ]
+                },
+                {
+                  "object": "Unified animated lake with planar reflections",
+                  "distance": 208.07236859809856,
+                  "position": [
+                    1335.1549633260447,
+                    0.02499999999923823,
+                    3430.720489554659
+                  ],
+                  "normal": [
+                    0,
+                    0,
+                    1
+                  ],
+                  "ndc": [
+                    -0.17000000000000365,
+                    0.04756614668285077,
+                    0.9655507762639033
+                  ]
+                }
+              ],
+              "withWater": [
+                126,
+                175,
+                178,
+                255
+              ],
+              "withoutWater": [
+                188,
+                206,
+                209,
+                255
+              ],
+              "maxChannelDelta": 62
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "island roads render as raised treads with vertical sides",
+      "passed": true,
+      "detail": {
+        "chunks": 1891,
+        "cells": 460611,
+        "topFaces": 435165,
+        "sideFaces": 451239,
+        "bottomFaces": 13275,
+        "steps": [
+          4,
+          2,
+          0.8
+        ],
+        "sourceSegments": 20287,
+        "style": "horizontal treads and vertical sides on the world voxel grid"
+      }
+    },
+    {
+      "name": "actual road geometry stays axis aligned across all distance levels",
+      "passed": true,
+      "detail": {
+        "stats": {
+          "chunks": 1891,
+          "cells": 551653,
+          "topFaces": 458039,
+          "sideFaces": 486116,
+          "bottomFaces": 13483,
+          "steps": [
+            4,
+            2,
+            0.4
+          ],
+          "sourceSegments": 20287,
+          "style": "horizontal treads and vertical sides on the world voxel grid"
+        },
+        "geometry": {
+          "meshes": 1891,
+          "faces": 957638,
+          "slopedFaces": 0,
+          "offGridVertices": 0,
+          "cloudMeshes": 0
+        }
+      }
+    },
+    {
+      "name": "bridge decks retain voxel thickness and undersides over water",
+      "passed": true,
+      "detail": {
+        "road": "way/785333688",
+        "point": [
+          8811.87,
+          -9391.81
+        ],
+        "stats": {
+          "chunks": 1891,
+          "cells": 567967,
+          "topFaces": 439789,
+          "sideFaces": 447423,
+          "bottomFaces": 23582,
+          "steps": [
+            4,
+            2,
+            0.4
+          ],
+          "sourceSegments": 20287,
+          "style": "horizontal treads and vertical sides on the world voxel grid"
+        }
+      }
+    },
+    {
+      "name": "H hides the interface",
+      "passed": true
+    },
+    {
+      "name": "keyboard view shortcuts move the shared camera",
+      "passed": true
+    },
+    {
+      "name": "project explanation opens accessibly",
+      "passed": true
+    },
+    {
+      "name": "mobile layout fits viewport without horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "mobile controls can collapse",
+      "passed": true
+    },
+    {
+      "name": "data portal exposes the actual acquisition and coverage",
+      "passed": true
+    },
+    {
+      "name": "local data reference maps are present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "scene opens directly from local files without a server",
+      "passed": true
+    },
+    {
+      "name": "no renderer or resource errors",
+      "passed": true,
+      "detail": {
+        "errors": [],
+        "requests": []
+      }
+    }
+  ],
+  "shots": [
+    "environment-day.png",
+    "reflection-pass.png",
+    "environment-dawn.png",
+    "environment-noon.png",
+    "environment-dusk.png",
+    "environment-night.png",
+    "environment-mist.png",
+    "sample-house.png",
+    "sample-bridge.png",
+    "island-overview.png",
+    "island-coast-closeup.png",
+    "island-ground-hills.png",
+    "inland-water-reservoir.png",
+    "inland-water-ponds.png",
+    "inland-water-canal.png",
+    "inland-water-hillpond.png",
+    "island-cover.png",
+    "island-south-shore.png",
+    "voxel-road-closeup.png",
+    "voxel-road-turn.png",
+    "voxel-bridge-closeup.png",
+    "mobile.png",
+    "data-portal.png"
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "renderer": "Chrome headless / SwiftShader; frame times are software-rendering diagnostics, not user GPU benchmarks"
+}

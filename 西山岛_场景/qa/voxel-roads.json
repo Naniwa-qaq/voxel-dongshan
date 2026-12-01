@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-01T14:56:19.862Z",
+  "passed": true,
+  "checks": [
+    {
+      "name": "bent corridors and junctions rasterise into solid road cells",
+      "passed": true,
+      "detail": 932
+    },
+    {
+      "name": "source coordinates and attributes remain unchanged",
+      "passed": true
+    },
+    {
+      "name": "every pavement face is axis aligned on the 0.2m construction grid",
+      "passed": true
+    },
+    {
+      "name": "all treads follow displayed terrain cell heights with 0.2m thickness",
+      "passed": true
+    },
+    {
+      "name": "pavement risers do not overlap the soil below the pavement",
+      "passed": true
+    },
+    {
+      "name": "turns and intersections form one connected cell footprint",
+      "passed": true
+    },
+    {
+      "name": "overlapping road sources create one tread per cell at junctions",
+      "passed": true
+    },
+    {
+      "name": "junction geometry is independent of source ordering",
+      "passed": true
+    },
+    {
+      "name": "chunk halos suppress interior sidewalls at shared boundaries",
+      "passed": true
+    },
+    {
+      "name": "adjacent chunks meet without holes or overlapping treads",
+      "passed": true
+    },
+    {
+      "name": "bridges cross water with a horizontal deck and visible underside",
+      "passed": true
+    },
+    {
+      "name": "ordinary roads do not create floating corridors over the lake",
+      "passed": true
+    },
+    {
+      "name": "all four road detail levels use the same horizontal voxel construction",
+      "passed": true
+    },
+    {
+      "name": "coarser views reduce resident road cells",
+      "passed": true,
+      "detail": [
+        {
+          "step": 0.4,
+          "cells": 932
+        },
+        {
+          "step": 0.8,
+          "cells": 285
+        },
+        {
+          "step": 2,
+          "cells": 60
+        },
+        {
+          "step": 4,
+          "cells": 27
+        }
+      ]
+    }
+  ]
+}

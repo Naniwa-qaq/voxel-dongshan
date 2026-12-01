@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#314c43">
+  <meta name="description" content="西山岛的体素环境与地理制作研究：天光、湖水和晨昏。">
+  <title>西山 · 湖岛初夏</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="scene" aria-label="可交互的西山岛体素场景，拖动旋转，滚轮缩放" tabindex="0"></canvas>
+  <div id="loading" role="status"><div class="loading-mark">山</div><p>正在铺开一片湖光</p><span id="loadingDetail">读取本地构件与环境</span></div>
+  <header class="masthead ui">
+    <a class="brand" href="./" aria-label="西山岛首页"><span class="brand-mark">西<span>山</span></span><span class="brand-copy"><span class="eyebrow">TAIHU LAKE · XISHAN ISLAND</span><h1>湖岛初夏</h1><span class="subtitle" id="modeSubtitle">天光 · 湖水 · 晨昏</span></span></a>
+    <nav class="mode-switch" aria-label="场景位置"><button class="selected" data-mode="lab" aria-pressed="true">环境试验场</button><button data-mode="island" aria-pressed="false">全岛地形</button></nav>
+    <div class="header-actions"><button class="icon-button" id="infoButton" aria-label="查看制作说明">i</button><button class="icon-button" id="hideUI" aria-label="隐藏界面，H 键恢复">↗</button></div>
+  </header>
+  <aside class="environment-panel ui" aria-labelledby="panelTitle">
+    <div class="panel-heading"><span class="eyebrow">ATMOSPHERE STUDY</span><button id="collapsePanel" class="text-button" aria-expanded="true" aria-controls="panelBody">收起 −</button></div>
+    <h2 id="panelTitle">此刻的湖光</h2>
+    <div id="panelBody">
+      <div class="weather-presets" role="group" aria-label="天气预设"><button class="selected" data-weather="clear" aria-pressed="true">晴日</button><button data-weather="soft" aria-pressed="false">柔光</button><button data-weather="mist" aria-pressed="false">薄雾</button></div>
+      <label class="slider-label" for="softness">天光柔和度 <output id="softnessValue">36%</output></label><input id="softness" type="range" min="0" max="100" value="36">
+      <label class="slider-label" for="wind">湖风 <output id="windValue">微风</output></label><input id="wind" type="range" min="0" max="100" value="38">
+      <label class="slider-label" for="windDirection">风向 <output id="windDirectionValue">东南 · 115°</output></label><input id="windDirection" type="range" min="0" max="359" value="115" step="1">
+      <label class="slider-label" for="visibility">远景能见度 <output id="visibilityValue">12 km</output></label><input id="visibility" type="range" min="1" max="24" value="12" step="0.5">
+      <div class="panel-divider"></div>
+      <div class="control-row"><label for="quality">画面效果</label><select id="quality"><option value="balanced">均衡</option><option value="fine">细致</option></select></div>
+      <button id="animationToggle" class="animation-button" aria-pressed="false"><span class="live-dot"></span><span id="animationLabel">湖面正在流动</span><span id="animationAction">暂停 Ⅱ</span></button>
+      <p class="panel-note">固定晨昏时刻，仍可看风过湖面。</p>
+      <div class="layer-controls" id="islandLayers" hidden><div class="panel-divider"></div><div class="control-row"><label for="placeFocus">走近场所</label><select id="placeFocus"><option value="">选择一处</option></select></div><p class="eyebrow">地理图层</p><label><input type="checkbox" id="showCover">地表覆盖候选分区</label><label><input type="checkbox" id="showRoads" checked>道路与场所</label><div class="control-row"><label for="waterFocus">查看水体</label><select id="waterFocus"><option value="">选择一处</option></select></div><p id="hydroNote"></p><p id="coverageNote"></p></div>
+    </div>
+  </aside>
+  <section class="view-strip ui" aria-label="固定观察机位">
+    <span class="view-label">走近一处风景</span>
+    <div id="viewButtons"><button data-view="shore" class="selected" aria-pressed="true"><span>01</span> 湖岸</button><button data-view="house" aria-pressed="false"><span>02</span> 屋舍</button><button data-view="bridge" aria-pressed="false"><span>03</span> 临水桥</button><button data-view="overview" aria-pressed="false"><span>04</span> 总览</button></div>
+    <div id="villageViews" role="group" aria-label="明月湾机位" hidden><button data-village-view="village" aria-pressed="false">村落</button><button data-village-view="street" aria-pressed="false">石板街</button><button data-village-view="court" aria-pressed="false">房院</button><button data-village-view="water" aria-pressed="false">水岸</button><button data-village-view="shore" aria-pressed="false">古码头</button></div>
+    <div id="dongcunViews" role="group" aria-label="东村古村机位" hidden><button data-dongcun-view="village" aria-pressed="false">村落</button><button data-dongcun-view="street" aria-pressed="false">老街</button><button data-dongcun-view="gate" aria-pressed="false">巷门</button><button data-dongcun-view="hall" aria-pressed="false">祠堂</button><button data-dongcun-view="court" aria-pressed="false">天井</button></div>
+  </section>
+  <footer class="timeline ui">
+    <div class="time-heading"><div class="time-display"><output id="timeValue">15:30</output><span id="timeLabel">午后</span></div><div class="time-actions"><span class="season-label">晚春至初夏 · 北京时间</span><button id="timePlay" aria-pressed="false" aria-label="播放昼夜变化">▶ 时光流逝</button></div></div>
+    <div class="time-rail"><span aria-hidden="true">☾</span><input id="hour" type="range" min="0" max="23.9833333" step="0.0166667" value="15.5" aria-label="一天中的时刻"><span aria-hidden="true">☾</span></div>
+    <div class="time-ticks"><button data-hour="5.5">05:30 拂晓</button><button data-hour="12.5">12:30 正午</button><button data-hour="18.5">18:30 黄昏</button><button data-hour="21">21:00 灯火</button></div>
+  </footer>
+  <div class="scene-caption ui"><span class="caption-rule"></span><span id="sceneCaption">环境样件 · 用一段岸线校准一座岛的光</span></div>
+  <div class="navigation-hint ui">拖动环视 · 右键平移 · 滚轮走近 <span>H 隐藏界面</span></div>
+  <div id="toast" role="status" hidden></div>
+  <dialog id="infoDialog" aria-labelledby="infoTitle"><button class="close-button" id="closeInfo" aria-label="关闭说明">×</button><p class="eyebrow">XISHAN · MAKING AN ISLAND</p><h2 id="infoTitle">从湖光开始，逐层走近西山</h2><p>环境试验场使用完整的民房、树木与桥梁样件，研究昼夜、湖水和雾的共同变化。样件的布置是环境测试设计。</p><p>全岛模式读取真实岛界、Copernicus 地形与 OSM 岛内水系。“走近场所”可前往明月湾的石板街、水岸和古码头，也可前往东村的老街、栖贤巷门与徐家祠堂。“查看水体”可定位水库、塘群、河渠和明月湾的水生植物样区。入夜后，部分窗户与路灯会亮起。</p><ol class="stage-list"><li><span>01</span> 环境基底：天光、湖水、雾与灯火</li><li><span>02</span> 整岛地形：真实岛形、山势与湖岸</li><li><span>03</span> 覆盖分区：影像与道路、建筑、场地叠合</li><li><span>04</span> 地方场所：村落、园区、港口与特色建筑</li><li><span>05</span> 小地物：古树、石碑、井与埠头</li></ol><div class="info-links"><a href="../西山岛_数据/index.html" target="_blank" rel="noopener">资料与数据依据 ↗</a><a href="README.md" target="_blank" rel="noopener">制作说明 ↗</a><a href="data/asset-provenance.json" target="_blank" rel="noopener">构件复用记录 ↗</a></div><p class="attribution">地理：© OpenStreetMap contributors · Copernicus DEM · Sentinel-2 / ESA WorldCover（实际使用见清单）。渲染：Three.js / MIT。地方资料保留原始出处。</p></dialog>
+  <div id="error" role="alert" hidden></div>
+  <script src="vendor/three.min.js"></script><script src="vendor/day-night.js"></script><script src="data/assets.js"></script><script src="js/environment.js"></script><script src="js/island-terrain.js"></script><script src="js/voxel-roads.js"></script><script src="js/hydrography.js"></script><script src="js/mingyuewan-facades.js"></script><script src="js/mingyuewan.js"></script><script src="js/mingyuewan-waterfront.js"></script><script src="js/mingyuewan-scene.js"></script><script src="js/dongcun-landmarks.js"></script><script src="js/scene.js"></script>
+</body>
+</html>

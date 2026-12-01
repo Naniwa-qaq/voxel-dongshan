@@ -1,0 +1,231 @@
+{
+  "at": "2026-11-30T16:32:30.839Z",
+  "url": "http://127.0.0.1:8877/",
+  "passed": true,
+  "viewport": {
+    "width": 1440,
+    "height": 1000,
+    "dpr": 1,
+    "fov": 45
+  },
+  "checks": [
+    {
+      "name": "sun rises to the east and crosses the southern sky at midday",
+      "passed": true
+    },
+    {
+      "name": "midnight is dark and noon is fully daylight",
+      "passed": true
+    },
+    {
+      "name": "holding daylight still advances lake animation time",
+      "passed": true
+    },
+    {
+      "name": "animation pause freezes lake animation",
+      "passed": true
+    },
+    {
+      "name": "daylight can advance independently of paused water",
+      "passed": true
+    },
+    {
+      "name": "public parameters wrap, clamp and reject non-finite values",
+      "passed": true
+    },
+    {
+      "name": "reused generators remain byte-identical after baking",
+      "passed": true
+    },
+    {
+      "name": "complete source outline and real DSM peak are available",
+      "passed": true
+    },
+    {
+      "name": "local entry returns HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "complete environment samples load with recessed windows",
+      "passed": true,
+      "detail": {
+        "ready": true,
+        "lab": {
+          "houses": 6,
+          "trees": 446,
+          "bridge": {
+            "x": -48.47572639822941,
+            "z": 48,
+            "top": 3.6
+          },
+          "identity": "typological environment samples; positions are designed, not surveyed Xishan places"
+        },
+        "stats": {
+          "hydrography": {
+            "areaFeatures": 245,
+            "linearFeatures": 50,
+            "assembledRelations": 3,
+            "chunks": 350,
+            "wetCells": 1189700,
+            "wetAreaSquareMetres": 4758800,
+            "sourceAreaSquareMetres": 4520182.18,
+            "sourceLineMetres": 40534.42,
+            "cells": 1189700,
+            "topFaces": 26909,
+            "dropFaces": 7159,
+            "shoreStepMetres": 2,
+            "waterLevelsAreDesignValues": true
+          },
+          "litWindows": 0,
+          "reflectionFrames": 4,
+          "drawCalls": 23,
+          "triangles": 1962970,
+          "geometries": 24,
+          "textures": 5,
+          "lastFrameMs": 6792.5,
+          "frames": 4,
+          "assets": 18,
+          "windowCount": 47,
+          "sourceTerrainResolution": 30,
+          "displayDetailGrid": 0.2,
+          "cloudMeshes": 0,
+          "voxelRoads": {
+            "chunks": 0,
+            "cells": 0,
+            "topFaces": 0,
+            "sideFaces": 0,
+            "bottomFaces": 0,
+            "steps": [],
+            "sourceSegments": 14022,
+            "style": "horizontal treads and vertical sides on the world voxel grid"
+          }
+        },
+        "errors": []
+      }
+    },
+    {
+      "name": "cloud geometry and cloud controls have been removed",
+      "passed": true
+    },
+    {
+      "name": "public land and ground queries honour carved inland waters",
+      "passed": true,
+      "detail": [
+        {
+          "key": "reservoir",
+          "land": false,
+          "height": 43.6,
+          "water": {
+            "id": 166,
+            "feature": "way/813539408",
+            "level": 44.4,
+            "x": 992,
+            "z": -2072,
+            "size": 2
+          },
+          "display": {
+            "id": 166,
+            "feature": "way/813539408",
+            "level": 44.4,
+            "x": 992,
+            "z": -2072,
+            "size": 2,
+            "h": 43.6,
+            "land": 0,
+            "water": true
+          },
+          "sourceHeight": 44.4
+        },
+        {
+          "key": "ponds",
+          "land": false,
+          "height": -0.6000000000000001,
+          "water": {
+            "id": 59,
+            "feature": "way/805424863",
+            "level": 0.2,
+            "x": -990,
+            "z": 4304,
+            "size": 2
+          },
+          "display": {
+            "id": 59,
+            "feature": "way/805424863",
+            "level": 0.2,
+            "x": -990,
+            "z": 4304,
+            "size": 2,
+            "h": -0.6000000000000001,
+            "land": 0,
+            "water": true
+          },
+          "sourceHeight": 0.6
+        },
+        {
+          "key": "canal",
+          "land": false,
+          "height": -0.6000000000000001,
+          "water": {
+            "id": 20,
+            "feature": "way/805424935",
+            "level": 0.2,
+            "x": -1298,
+            "z": 3956,
+            "size": 2
+          },
+          "display": {
+            "id": 20,
+            "feature": "way/805424935",
+            "level": 0.2,
+            "x": -1298,
+            "z": 3956,
+            "size": 2,
+            "h": -0.6000000000000001,
+            "land": 0,
+            "water": true
+          },
+          "sourceHeight": 0.6
+        },
+        {
+          "key": "hillpond",
+          "land": false,
+          "height": 14.799999999999999,
+          "water": {
+            "id": 209,
+            "feature": "way/538461741",
+            "level": 15.6,
+            "x": 1350,
+            "z": 3416,
+            "size": 2
+          },
+          "display": {
+            "id": 209,
+            "feature": "way/538461741",
+            "level": 15.6,
+            "x": 1350,
+            "z": 3416,
+            "size": 2,
+            "h": 14.799999999999999,
+            "land": 0,
+            "water": true
+          },
+          "sourceHeight": 16.4
+        }
+      ]
+    },
+    {
+      "name": "no renderer or resource errors",
+      "passed": true,
+      "detail": {
+        "errors": [],
+        "requests": []
+      }
+    }
+  ],
+  "shots": [
+    "environment-day.png"
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "renderer": "Chrome headless / SwiftShader; frame times are software-rendering diagnostics, not user GPU benchmarks"
+}

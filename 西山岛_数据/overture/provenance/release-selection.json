@@ -1,0 +1,7 @@
+{
+  "release": "2026-11-18.0",
+  "indexURL": "https://stac.overturemaps.org/2026-11-18.0/collections.parquet",
+  "selectionDate": "2026-11-30",
+  "selectionSource": "https://docs.overturemaps.org/release-calendar/",
+  "reason": "September source release has left the public two-month retention window. November release is pinned for this acquisition."
+}

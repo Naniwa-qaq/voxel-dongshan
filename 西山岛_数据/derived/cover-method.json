@@ -1,0 +1,41 @@
+{
+  "status": "spectral candidates requiring manual map review",
+  "method": "SCL cloud/shadow exclusion with 40m edge erosion; first clear source pixel; NDVI/MNDWI/NDBI candidates; 2021 WorldCover vegetation prior when available; separate OSM surface constraints",
+  "nativeSpectralResolutionMetres": {
+    "RGBNIR": 10,
+    "SWIR_SCL": 20
+  },
+  "analysisGridMetres": 20,
+  "mainIslandClearFraction": 0.9941662638956017,
+  "sourceIndex": {
+    "1": {
+      "id": "S2B_T51RTQ_20260626T024728_L2A",
+      "datetime": "2026-06-26T02:49:06.714000Z"
+    },
+    "2": {
+      "id": "S2B_T51RTQ_20260517T024722_L2A",
+      "datetime": "2026-05-17T02:49:05.126000Z"
+    }
+  },
+  "classCounts": {
+    "0": 1206,
+    "1": 140445,
+    "2": 15730,
+    "3": 15985,
+    "4": 6005,
+    "5": 22260,
+    "6": 5269
+  },
+  "scalePolicy": "GDAL scale/offset if present, otherwise STAC raster:bands; applied exactly once",
+  "worldcoverPriorAvailable": true,
+  "individualOrchardAndTeaSpecies": "not inferred",
+  "labels": {
+    "0": "待核/缺有效影像",
+    "1": "林木覆盖候选",
+    "2": "开阔植被候选",
+    "3": "农地候选",
+    "4": "裸地候选",
+    "5": "不透水/建设地表候选",
+    "6": "水体候选"
+  }
+}
