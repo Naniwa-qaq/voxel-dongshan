@@ -9,10 +9,11 @@
   const coords = p => p.wgs84.map(n => n.toFixed(7)).join(', ');
   const link = (url, label) => '<a href="' + escape(url) + '" target="_blank" rel="noopener noreferrer">' + escape(label) + ' ↗</a>';
   const status = p => escape(p.status) + (p.sourceBoundaryCrossesFrame ? ' · 源边界跨图界' : '');
-  let showOmitted = true;
+  let showAdditions = true;
   function svg(mode) {
     const source = mode === 'source', points = data.anchors.map(p => ({...p, point:source ? p.sourceLocal : p.design}));
-    const extra = source && showOmitted ? data.priorityOmissions.map((p,i) => ({...p, point:p.sourceLocal, number:i+1})) : [];
+    const additions = data.priorityAdditions || data.priorityOmissions;
+    const extra = showAdditions ? additions.map((p,i) => ({...p, point:source ? p.sourceLocal : p.design || p.designMapped, number:i+1})).filter(p=>Array.isArray(p.point)) : [];
     const all = points.concat(extra), width=540, height=330, left=45, top=38, right=65, bottom=47;
     const xs=all.map(p=>p.point[0]), zs=all.map(p=>p.point[1]);
     const minX=Math.min(...xs), maxX=Math.max(...xs), minZ=Math.min(...zs), maxZ=Math.max(...zs);
@@ -22,7 +23,7 @@
     const pos = p => project(p.point);
     let out='<svg viewBox="0 0 '+width+' '+height+'" role="img" aria-labelledby="audit-'+mode+'-title audit-'+mode+'-desc">';
     out+='<title id="audit-'+mode+'-title">'+(source?'现实源锚点相对位置':'当前场景锚点相对位置')+'</title>';
-    out+='<desc id="audit-'+mode+'-desc">北向上，东西和南北等比例。'+(source?'实心点为4个已表示锚点，空心编号为5处尚未具名复原的场所。':'使用当前场景的中心坐标。两幅图比例尺分别标注。')+'</desc>';
+    out+='<desc id="audit-'+mode+'-desc">北向上，东西和南北等比例。'+(source?'实心点为4个原锚点，空心编号为5处新增场所的源点位；法海寺位置和观景亭身份仍待核。':'实心点为4个原场景锚点，空心编号为5处新增场所的实际场景中心。三处无可靠坐标的文献示意不加入源位置对比。')+'</desc>';
     const grid=source?1000:250;
     for(let x=Math.ceil(minX/grid)*grid;x<=maxX;x+=grid){const p=project([x,minZ]);out+='<path class="audit-gridline" d="M '+p[0]+' 25 V '+(height-32)+'"/>';}
     for(let z=Math.ceil(minZ/grid)*grid;z<=maxZ;z+=grid){const p=project([minX,z]);out+='<path class="audit-gridline" d="M 25 '+p[1]+' H '+(width-25)+'"/>';}
@@ -51,23 +52,24 @@
     document.getElementById('auditSummary').textContent=data.summary;
     document.getElementById('auditDistances').innerHTML=data.pairs.map(p=>'<tr><th scope="row">'+escape(p.label)+'</th><td>'+fmt(p.sourceMetres)+' m</td><td>'+fmt(p.designMetres)+'</td><td>'+Math.round(p.designToSourceRatio*100)+'%</td><td>'+(p.bearingDifferenceDegrees>0?'+':'')+p.bearingDifferenceDegrees.toFixed(1)+'°</td></tr>').join('');
     document.getElementById('auditCoordinates').innerHTML=data.anchors.map(p=>'<tr><th scope="row">'+escape(p.label)+'</th><td class="audit-coordinate">'+coords(p)+'</td><td>'+escape(p.role)+'<br>'+link(p.osmUrl,p.sourceId)+'</td></tr>').join('');
-    document.getElementById('auditOmissions').innerHTML=data.priorityOmissions.map((p,i)=>'<li><span class="audit-item-number">'+(i+1)+'</span><div><strong>'+escape(p.label)+'</strong><span class="audit-place-status">'+status(p)+'</span><p>'+escape(p.detail)+'</p><small>WGS84 '+coords(p)+' · '+link(p.osmUrl,p.coordinateMethod)+(p.referenceUrl?' · '+link(p.referenceUrl,'交叉资料'):'')+'</small></div></li>').join('');
+    const additions = data.addedPlaces || data.priorityOmissions;
+    document.getElementById('auditOmissions').innerHTML=additions.map((p,i)=>'<li><span class="audit-item-number">'+(i+1)+'</span><div><strong>'+escape(p.label)+'</strong><span class="audit-place-status">'+status(p)+'</span><p>'+escape(p.detail)+'</p>'+(p.locationNote?'<small>位置：'+escape(p.locationNote)+'</small>':'')+(p.scaleNote?'<small>尺度：'+escape(p.scaleNote)+'</small>':'')+'<small>'+(p.wgs84?'WGS84 '+coords(p)+' · '+link(p.osmUrl,p.coordinateMethod):'文献相对位置示意 · 未填可靠WGS84坐标')+(p.archiveUrl?' · '+link(p.archiveUrl,'资料档案'):'')+(p.referenceUrl?' · '+link(p.referenceUrl,'交叉资料'):'')+'</small></div></li>').join('');
     const others=data.omittedPlaces.filter(p=>!p.priority);
-    document.getElementById('auditOtherCount').textContent='其他 '+others.length+' 个命名场所 / 聚落';
+    document.getElementById('auditOtherCount').textContent='仍待补充的其他 '+others.length+' 个命名场所 / 聚落';
     document.getElementById('auditOtherPlaces').innerHTML=others.map(p=>'<li><strong>'+escape(p.label)+'</strong><span>'+status(p)+'</span><small>'+link(p.osmUrl,p.sourceId)+' · WGS84 '+coords(p)+'</small></li>').join('');
-    document.getElementById('auditUnlocated').innerHTML=data.unlocatedPlaces.map(p=>link(p.referenceUrls[0],p.label)).join('、');
+    document.getElementById('auditUnlocated').innerHTML=data.unlocatedPlaces.map(p=>link(p.archiveUrl || p.referenceUrls[0],p.label)+'：'+escape(p.status)).join('；');
     document.getElementById('auditOutside').innerHTML=data.outsideFramePlaces.map(p=>link(p.osmUrl,p.label)+'：'+escape(p.status)).join('；');
     document.getElementById('auditMethod').textContent=data.methods.distance+' '+data.methods.bearing+' '+data.methods.precision;
     document.getElementById('auditInventoryMethod').textContent=data.methods.inventory;
     renderPlots();
   }
-  function open() { if(!dialog.open) dialog.showModal(); }
+  function open() {for(const p of data.addedPlaces||[]){const live=(window.DSUnifiedMap?.pois||[]).find(v=>v.id===p.id);if(live)Object.assign(p,{scaleNote:live.scaleNote,locationNote:live.locationNote,detail:live.description,design:live.center});}render();if(!dialog.open) dialog.showModal(); }
   document.getElementById('geographicToggle').addEventListener('click',open);
   document.getElementById('closeGeographicAudit').addEventListener('click',()=>dialog.close());
   dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
   // Stop map shortcuts and camera controls while reviewing the modal.
   dialog.addEventListener('keydown',e=>{if(e.code!=='Escape')e.stopPropagation();});
-  document.getElementById('auditShowOmitted').addEventListener('change',e=>{showOmitted=e.target.checked;renderPlots();});
+  document.getElementById('auditShowOmitted').addEventListener('change',e=>{showAdditions=e.target.checked;renderPlots();});
   window.DSGeographicAudit={data,open,close:()=>dialog.close()};
   render();
 })();

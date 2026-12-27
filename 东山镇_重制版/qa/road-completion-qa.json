@@ -1,0 +1,62 @@
+{
+  "date": "2026-10-25",
+  "passed": true,
+  "addedRoads": 14,
+  "addedLength": 2083.7099613823625,
+  "idempotent": true,
+  "oldCuts": [
+    {
+      "id": "way/1098579387:0",
+      "p": [
+        325.15,
+        -270
+      ],
+      "nearestCompletion": 0
+    },
+    {
+      "id": "way/1100869380:0",
+      "p": [
+        390,
+        -265.59
+      ],
+      "nearestCompletion": 0
+    },
+    {
+      "id": "way/1104698620:0",
+      "p": [
+        -86.15,
+        -270
+      ],
+      "nearestCompletion": 0
+    }
+  ],
+  "frameExits": [
+    {
+      "id": "road-completion::way/1104698632:0",
+      "point": [
+        80.63,
+        460
+      ]
+    },
+    {
+      "id": "road-completion::way/343437188:0",
+      "point": [
+        754.03,
+        -1120
+      ]
+    }
+  ],
+  "collisions": [],
+  "actualBuildingCount": 192,
+  "terminals": [
+    {
+      "sourceId": "way/1100869380",
+      "point": [
+        396.33,
+        -287.03
+      ],
+      "status": "完整源线真实终点，未找到相邻源道；以8m自然收窄处理，不虚构连接"
+    }
+  ],
+  "policy": "补回3处旧图框伪断头；沿真实源邻接补全南北主路与西村支路。原始GIS文件只读，未重新编造交通联系。"
+}

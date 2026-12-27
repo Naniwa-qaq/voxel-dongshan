@@ -1,0 +1,2883 @@
+{
+  "version": "2026-10-24-eight-poi-1",
+  "pois": [
+    {
+      "id": "moli-middle-school",
+      "name": "莫厘中学",
+      "center": [
+        1075.0,
+        -491.0
+      ],
+      "bounds": {
+        "minX": 1012.0,
+        "maxX": 1138.0,
+        "minZ": -538.0,
+        "maxZ": -444.0
+      },
+      "heightLevel": 10.2,
+      "description": "白墙灰瓦的三层教学楼围合庭院，校门面向南侧街道，东侧保留开敞的综合活动场。",
+      "sourceWgs84": [
+        120.397304905,
+        31.08426756
+      ],
+      "sourceId": "way/1101928343",
+      "sourceIds": [
+        "way/1101928343"
+      ],
+      "placementStatus": "source-parcel-representative",
+      "placementLabel": "源校园锚点 · 代表楼群",
+      "locationNote": "使用档案校园质心与既有设施共同的C坐标变换；代表楼群向北避开人民街展示道路，校园边界并非源地块原比例。",
+      "scaleNote": "教学楼42×12m、每层3.2m，三层；运动区36×58m为综合活动场，非标准400m跑道。",
+      "referenceIds": [
+        "moli-middle-home",
+        "moli-middle-intro",
+        "moli-middle-scenery",
+        "moli-middle-osm"
+      ],
+      "sourceUrl": "https://dsmlzx.wxedu.net/",
+      "archiveUrl": "../东山镇_资料储备/2026-10-23_待建场所/index.html#moli-middle-school",
+      "camera": {
+        "target": [
+          1075.0,
+          13.2,
+          -491.0
+        ],
+        "yaw": 0.65,
+        "pitch": 0.8,
+        "distance": 207.89999999999998
+      },
+      "componentScale": 1,
+      "sourceLocal": [
+        3916.52,
+        -794.38
+      ],
+      "baseMappedAnchor": [
+        1070.48,
+        -470.72
+      ],
+      "mappedSourceAnchor": [
+        1075.0,
+        -449.07
+      ],
+      "sharedCollarZone": "dongshan-school",
+      "displayDisplacement": [
+        0.0,
+        -41.93
+      ],
+      "displayDisplacementMetres": 41.93,
+      "buildingIds": [
+        "POI-moli-middle-teaching-1",
+        "POI-moli-middle-teaching-2",
+        "POI-moli-middle-gate"
+      ],
+      "groundIds": [
+        "POI-moli-middle-activity",
+        "POI-moli-middle-court"
+      ],
+      "geometryCount": 7
+    },
+    {
+      "id": "moli-primary-school",
+      "name": "莫厘实验小学（紫金路校区）",
+      "center": [
+        1330.0,
+        -239.0
+      ],
+      "bounds": {
+        "minX": 1279.0,
+        "maxX": 1381.0,
+        "minZ": -289.5,
+        "maxZ": -188.5
+      },
+      "heightLevel": 5.4,
+      "description": "紫金路校区以低层教学楼、带校名墙的入口和篮球场组织校园，教学庭院与活动草场相连。",
+      "sourceWgs84": [
+        120.4017323,
+        31.080852189
+      ],
+      "sourceId": "way/1327190550",
+      "sourceIds": [
+        "way/1327190550"
+      ],
+      "placementStatus": "source-parcel-representative",
+      "placementLabel": "源校园锚点 · 紫金路校区",
+      "locationNote": "采用紫金路校区源地块质心；只取本部校门、两栋代表楼与球场，未混入杨湾幼山校区外观。",
+      "scaleNote": "两层教学楼36×10m，层高3.2m；校门20×5.6m；28×15m篮球场与小型活动草场。",
+      "referenceIds": [
+        "moli-primary-intro",
+        "moli-primary-service-2022",
+        "moli-primary-osm"
+      ],
+      "sourceUrl": "https://dszxxx.wxedu.net/xxgk/xxjj",
+      "archiveUrl": "../东山镇_资料储备/2026-10-23_待建场所/index.html#moli-primary-school",
+      "camera": {
+        "target": [
+          1330.0,
+          8.4,
+          -239.0
+        ],
+        "yaw": 0.65,
+        "pitch": 0.8,
+        "distance": 168.29999999999998
+      },
+      "componentScale": 1,
+      "sourceLocal": [
+        4330.14,
+        -405.77
+      ],
+      "baseMappedAnchor": [
+        1197.79,
+        -248.77
+      ],
+      "mappedSourceAnchor": [
+        1326.32,
+        -236.49
+      ],
+      "sharedCollarZone": "chunzailou-garden",
+      "displayDisplacement": [
+        3.68,
+        -2.51
+      ],
+      "displayDisplacementMetres": 4.45,
+      "buildingIds": [
+        "POI-moli-primary-block-1",
+        "POI-moli-primary-block-2",
+        "POI-moli-primary-gate"
+      ],
+      "groundIds": [
+        "POI-moli-primary-ball",
+        "POI-moli-primary-activity",
+        "POI-moli-primary-court"
+      ],
+      "geometryCount": 8
+    },
+    {
+      "id": "dongshan-bus-terminal",
+      "name": "东山首末站",
+      "center": [
+        1294.0,
+        -509.0
+      ],
+      "bounds": {
+        "minX": 1268.5,
+        "maxX": 1319.5,
+        "minZ": -530.5,
+        "maxZ": -487.5
+      },
+      "heightLevel": 5.6,
+      "description": "小型站房、长条候车棚与三辆公交车围合停靠场，入口接入东山镇现有道路。",
+      "sourceWgs84": [
+        120.405613266,
+        31.084840747
+      ],
+      "sourceId": "way/1327188516",
+      "sourceIds": [
+        "way/1327188516"
+      ],
+      "placementStatus": "source-parcel-representative",
+      "placementLabel": "源公交场站锚点 · 类型综合",
+      "locationNote": "场站面质心进入C域后与既有道路转弯相挤；展示场地向东偏置以保留完整车辆与站房。站房立面尚无可靠照片，为现代公交类型综合。",
+      "scaleNote": "站房22×7.2m、车辆11.6×2.4m/高3.2m、候车棚16×2.8m，与两层民居同米制。",
+      "referenceIds": [
+        "bus-osm-way-1327188516",
+        "bus-official-624-20180404",
+        "bus-official-lotus-20250808",
+        "bus-gaode-stop-BV10131723",
+        "bus-mapcarta-way1327188516"
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/way/1327188516",
+      "archiveUrl": "../东山镇_资料储备/2026-10-23_待建场所/index.html#dongshan-bus-terminal",
+      "camera": {
+        "target": [
+          1294.0,
+          8.6,
+          -509.0
+        ],
+        "yaw": 0.65,
+        "pitch": 0.8,
+        "distance": 84.14999999999999
+      },
+      "componentScale": 1,
+      "sourceLocal": [
+        4710.85,
+        -839.36
+      ],
+      "baseMappedAnchor": [
+        1255.29,
+        -496.93
+      ],
+      "mappedSourceAnchor": [
+        1255.29,
+        -496.93
+      ],
+      "sharedCollarZone": null,
+      "displayDisplacement": [
+        38.71,
+        -12.07
+      ],
+      "displayDisplacementMetres": 40.55,
+      "buildingIds": [
+        "POI-bus-station",
+        "POI-bus-shelter",
+        "POI-bus-1",
+        "POI-bus-2",
+        "POI-bus-3"
+      ],
+      "groundIds": [
+        "POI-bus-yard"
+      ],
+      "geometryCount": 7
+    },
+    {
+      "id": "fahai-temple",
+      "name": "法海寺",
+      "center": [
+        958.0,
+        -862.0
+      ],
+      "bounds": {
+        "minX": 936.5,
+        "maxX": 979.5,
+        "minZ": -885.5,
+        "maxZ": -838.5
+      },
+      "heightLevel": 89.2,
+      "description": "灰瓦殿宇、红褐门柱与小前院组成山间寺庙形制，山门和围墙沿轴线收拢。",
+      "sourceWgs84": [
+        120.3918743,
+        31.0950032
+      ],
+      "sourceId": "node/13800863490",
+      "sourceIds": [
+        "node/13800863490"
+      ],
+      "placementStatus": "candidate-location-conflict",
+      "placementLabel": "候选点 · 寺址待核",
+      "locationNote": "按档案OSM候选节点进入C域；二手“西坡”记述与该点在峰顶东南的关系冲突，显示为候选寺庙形制，未把点位核定为文保本体。",
+      "scaleNote": "仅建20×12m单殿、12×3m山门与小前院；檐柱尺度参考当地一至两层传统建筑，未复原未经证实的大型寺院。",
+      "referenceIds": [
+        "fahai-osm-node-13800863490",
+        "fahai-context-moli-peak-13800809445",
+        "fahai-official-heritage-list",
+        "fahai-meet99-page",
+        "fahai-taihu-resource",
+        "fahai-xianghua-bridge-page"
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/node/13800863490",
+      "archiveUrl": "../东山镇_资料储备/2026-10-23_待建场所/index.html#fahai-temple",
+      "camera": {
+        "target": [
+          958,
+          94.2,
+          -866
+        ],
+        "yaw": -0.6,
+        "pitch": 0.64,
+        "distance": 72
+      },
+      "componentScale": 1,
+      "sourceLocal": [
+        3426.28,
+        -1996.93
+      ],
+      "baseMappedAnchor": [
+        957.75,
+        -862.18
+      ],
+      "mappedSourceAnchor": [
+        957.75,
+        -862.18
+      ],
+      "sharedCollarZone": null,
+      "displayDisplacement": [
+        0.25,
+        0.18
+      ],
+      "displayDisplacementMetres": 0.31,
+      "buildingIds": [
+        "POI-fahai-hall",
+        "POI-fahai-gate"
+      ],
+      "groundIds": [
+        "POI-fahai-court"
+      ],
+      "geometryCount": 4
+    },
+    {
+      "id": "moli-viewing-pavilion",
+      "name": "莫厘峰观景亭",
+      "center": [
+        866.68,
+        -921.16
+      ],
+      "bounds": {
+        "minX": 854.18,
+        "maxX": 879.18,
+        "minZ": -933.66,
+        "maxZ": -908.66
+      },
+      "heightLevel": 217.8,
+      "description": "八角亭立于近山顶的小台坪，开敞柱间朝向湖面，短步道穿过周边山林。",
+      "sourceWgs84": [
+        120.3872325,
+        31.0971525
+      ],
+      "sourceId": "node/13800809431",
+      "sourceIds": [
+        "node/13800809431"
+      ],
+      "placementStatus": "candidate-identity",
+      "placementLabel": "候选观景点 · 八角亭类型",
+      "locationNote": "保留档案OSM观景点锚点；八角亭类型有报道与林相项目文字支持，但没有证实该节点与报道八角亭同一，也没有完整亭体实景。",
+      "scaleNote": "八角亭7.2×7.2m、高约6m，11×11m台坪；亭柱和人体通行尺度保持米制。",
+      "referenceIds": [
+        "pavilion-osm-node-13800809431",
+        "pavilion-official-report-20251008",
+        "pavilion-report-mirror-20251008",
+        "pavilion-official-planting-20210330",
+        "pavilion-subao-sina-20260503",
+        "pavilion-subao-original-20260503",
+        "pavilion-youxiake-candidate"
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/node/13800809431",
+      "archiveUrl": "../东山镇_资料储备/2026-10-23_待建场所/index.html#moli-viewing-pavilion",
+      "camera": {
+        "target": [
+          866.68,
+          220.8,
+          -921.16
+        ],
+        "yaw": 0.65,
+        "pitch": 0.8,
+        "distance": 41.25
+      },
+      "componentScale": 1,
+      "sourceLocal": [
+        2988.99,
+        -2245.67
+      ],
+      "baseMappedAnchor": [
+        866.68,
+        -921.16
+      ],
+      "mappedSourceAnchor": [
+        866.68,
+        -921.16
+      ],
+      "sharedCollarZone": null,
+      "displayDisplacement": [
+        0.0,
+        0.0
+      ],
+      "displayDisplacementMetres": 0.0,
+      "buildingIds": [
+        "POI-moli-pavilion"
+      ],
+      "groundIds": [
+        "POI-moli-pavilion-platform"
+      ],
+      "geometryCount": 3
+    },
+    {
+      "id": "huihetang",
+      "name": "惠和堂",
+      "center": [
+        233.0,
+        21.0
+      ],
+      "bounds": {
+        "minX": 202.0,
+        "maxX": 264.0,
+        "minZ": -21.0,
+        "maxZ": 63.0
+      },
+      "heightLevel": 3.0,
+      "description": "三路五进的白墙灰瓦宅院坐北面南，天井逐进串联，西路静观楼形成高低层次。",
+      "sourceWgs84": null,
+      "sourceId": null,
+      "sourceIds": [],
+      "placementStatus": "literature-relative-schematic",
+      "placementLabel": "文献关系示意 · 坐标待核",
+      "locationNote": "依据文献置于紫石街东侧、文宁巷附近并坐北面南；展示框选址用于容纳三路五进。未配准无CRS分布图，sourceWgs84保持null。",
+      "scaleNote": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。",
+      "referenceIds": [
+        "huihetang-garden-register",
+        "wu-museum-courtyards-2021",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "sourceUrl": "https://ylj.suzhou.gov.cn/szsylj/ylml/201912/d3d1a3a77c9d40acaa97f641111d8481.shtml",
+      "archiveUrl": "../东山镇_资料储备/2026-10-23_待建场所/index.html#huihetang",
+      "camera": {
+        "target": [
+          233.0,
+          6.0,
+          21.0
+        ],
+        "yaw": 0.72,
+        "pitch": 0.8,
+        "distance": 125
+      },
+      "componentScale": 1,
+      "buildingIds": [
+        "POI-huihe-1-1",
+        "POI-huihe-1-2",
+        "POI-huihe-1-3",
+        "POI-huihe-1-4",
+        "POI-huihe-1-5",
+        "POI-huihe-2-1",
+        "POI-huihe-2-2",
+        "POI-huihe-2-3",
+        "POI-huihe-2-4",
+        "POI-huihe-2-5",
+        "POI-huihe-3-1",
+        "POI-huihe-3-2",
+        "POI-huihe-3-3",
+        "POI-huihe-3-4",
+        "POI-huihe-3-5",
+        "POI-huihe-gate"
+      ],
+      "groundIds": [
+        "POI-huihe-court-0-0",
+        "POI-huihe-court-0-1",
+        "POI-huihe-court-0-2",
+        "POI-huihe-court-0-3",
+        "POI-huihe-court-1-0",
+        "POI-huihe-court-1-1",
+        "POI-huihe-court-1-2",
+        "POI-huihe-court-1-3",
+        "POI-huihe-court-2-0",
+        "POI-huihe-court-2-1",
+        "POI-huihe-court-2-2",
+        "POI-huihe-court-2-3",
+        "POI-huihe-forecourt"
+      ],
+      "geometryCount": 32
+    },
+    {
+      "id": "zishi-street",
+      "name": "紫石街及三元牌坊组",
+      "center": [
+        187.0,
+        38.0
+      ],
+      "bounds": {
+        "minX": 168.5,
+        "maxX": 205.5,
+        "minZ": -42.5,
+        "maxZ": 118.5
+      },
+      "heightLevel": 3.0,
+      "description": "紫灰石板街沿村落南北展开，解元、会元、探花三座石牌坊分别跨在街上。",
+      "sourceWgs84": null,
+      "sourceId": null,
+      "sourceIds": [],
+      "placementStatus": "literature-relative-schematic",
+      "placementLabel": "街巷关系示意 · 三坊坐标待核",
+      "locationNote": "在既有源路网北南街段作紫石街示意对应。保留源路折线，不把源路ID等同于已核定街名；三坊具体次序、位置和间距为设计。",
+      "scaleNote": "街宽显示2.8m；三座石坊各4.4m宽、1.2m深、高约6.6m，保持至少2.8m净通道，与一至两层民居对照。",
+      "referenceIds": [
+        "luxiang-local-history-2026",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "sourceUrl": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202609/74f82b260f3045e79aeb1cb2c5d0d15d.shtml",
+      "archiveUrl": "../东山镇_资料储备/2026-10-23_待建场所/index.html#zishi-street",
+      "camera": {
+        "target": [
+          184.5,
+          6.2,
+          22
+        ],
+        "yaw": 0.12,
+        "pitch": 0.45,
+        "distance": 100
+      },
+      "componentScale": 1,
+      "buildingIds": [
+        "POI-zishi-arch-1",
+        "POI-zishi-arch-2",
+        "POI-zishi-arch-3"
+      ],
+      "groundIds": [],
+      "geometryCount": 3
+    },
+    {
+      "id": "hanshan-port",
+      "name": "寒山港",
+      "center": [
+        13.0,
+        -53.0
+      ],
+      "bounds": {
+        "minX": -4.0,
+        "maxX": 30.0,
+        "minZ": -82.5,
+        "maxZ": -23.5
+      },
+      "heightLevel": 3.6,
+      "description": "北部窄港穿过村落西侧，两岸石驳岸、沿水步道与下水石阶组成临水空间。",
+      "sourceWgs84": null,
+      "sourceId": null,
+      "sourceIds": [],
+      "placementStatus": "literature-relative-schematic",
+      "placementLabel": "北港道示意 · 全线与地名待核",
+      "locationNote": "依据论文北部港道与紫石街、湖岸的相对关系，复用既有源港way/1104698619的中段表现寒山港；这条源渠的地名及全线尚未核定，未新增伪造的水道坐标或改动入湖接口。",
+      "scaleNote": "保留既有2.4m显示水道；新增两侧18m石驳岸、4m临水台阶和2m步道，采用与现有水岸相同米制。",
+      "referenceIds": [
+        "luxiang-local-history-2026",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "sourceUrl": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202609/74f82b260f3045e79aeb1cb2c5d0d15d.shtml",
+      "archiveUrl": "../东山镇_资料储备/2026-10-23_待建场所/index.html#hanshan-port",
+      "camera": {
+        "target": [
+          13.0,
+          6.6,
+          -53.0
+        ],
+        "yaw": 0.65,
+        "pitch": 0.8,
+        "distance": 97.35
+      },
+      "componentScale": 1,
+      "buildingIds": [
+        "POI-hanshan-quay--1",
+        "POI-hanshan-quay-1",
+        "POI-hanshan-steps"
+      ],
+      "groundIds": [],
+      "geometryCount": 5
+    }
+  ],
+  "houses": [
+    {
+      "id": "POI-moli-middle-teaching-1",
+      "type": "moliSchoolBlock",
+      "poiId": "moli-middle-school",
+      "zoneId": "moli-middle-school",
+      "districtId": "moli-middle-school",
+      "x": 1044.0,
+      "z": -519.0,
+      "width": 42,
+      "depth": 12,
+      "rotation": 0,
+      "floors": 3,
+      "seed": 4080943076,
+      "sourceIds": [
+        "way/1101928343"
+      ],
+      "referenceIds": [
+        "moli-middle-home",
+        "moli-middle-intro",
+        "moli-middle-scenery",
+        "moli-middle-osm"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "教学楼42×12m、每层3.2m，三层；运动区36×58m为综合活动场，非标准400m跑道。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "莫厘中学教学楼"
+    },
+    {
+      "id": "POI-moli-middle-teaching-2",
+      "type": "moliSchoolBlock",
+      "poiId": "moli-middle-school",
+      "zoneId": "moli-middle-school",
+      "districtId": "moli-middle-school",
+      "x": 1044.0,
+      "z": -493.0,
+      "width": 42,
+      "depth": 12,
+      "rotation": 0,
+      "floors": 3,
+      "seed": 795393990,
+      "sourceIds": [
+        "way/1101928343"
+      ],
+      "referenceIds": [
+        "moli-middle-home",
+        "moli-middle-intro",
+        "moli-middle-scenery",
+        "moli-middle-osm"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "教学楼42×12m、每层3.2m，三层；运动区36×58m为综合活动场，非标准400m跑道。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "莫厘中学庭院教学楼"
+    },
+    {
+      "id": "POI-moli-middle-gate",
+      "type": "moliSchoolGate",
+      "poiId": "moli-middle-school",
+      "zoneId": "moli-middle-school",
+      "districtId": "moli-middle-school",
+      "x": 1066.0,
+      "z": -453.0,
+      "width": 14,
+      "depth": 3,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 1866125883,
+      "sourceIds": [
+        "way/1101928343"
+      ],
+      "referenceIds": [
+        "moli-middle-home",
+        "moli-middle-intro",
+        "moli-middle-scenery",
+        "moli-middle-osm"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "教学楼42×12m、每层3.2m，三层；运动区36×58m为综合活动场，非标准400m跑道。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "莫厘中学校门"
+    },
+    {
+      "id": "POI-moli-primary-block-1",
+      "type": "primarySchoolBlock",
+      "poiId": "moli-primary-school",
+      "zoneId": "moli-primary-school",
+      "districtId": "moli-primary-school",
+      "x": 1316.0,
+      "z": -268.0,
+      "width": 36,
+      "depth": 10,
+      "rotation": 0,
+      "floors": 2,
+      "seed": 4086265391,
+      "sourceIds": [
+        "way/1327190550"
+      ],
+      "referenceIds": [
+        "moli-primary-intro",
+        "moli-primary-service-2022",
+        "moli-primary-osm"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "两层教学楼36×10m，层高3.2m；校门20×5.6m；28×15m篮球场与小型活动草场。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "紫金路校区教学楼"
+    },
+    {
+      "id": "POI-moli-primary-block-2",
+      "type": "primarySchoolBlock",
+      "poiId": "moli-primary-school",
+      "zoneId": "moli-primary-school",
+      "districtId": "moli-primary-school",
+      "x": 1316.0,
+      "z": -247.0,
+      "width": 36,
+      "depth": 10,
+      "rotation": 0,
+      "floors": 2,
+      "seed": 3975718154,
+      "sourceIds": [
+        "way/1327190550"
+      ],
+      "referenceIds": [
+        "moli-primary-intro",
+        "moli-primary-service-2022",
+        "moli-primary-osm"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "两层教学楼36×10m，层高3.2m；校门20×5.6m；28×15m篮球场与小型活动草场。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "紫金路校区综合楼"
+    },
+    {
+      "id": "POI-moli-primary-gate",
+      "type": "primarySchoolGate",
+      "poiId": "moli-primary-school",
+      "zoneId": "moli-primary-school",
+      "districtId": "moli-primary-school",
+      "x": 1306.0,
+      "z": -203.0,
+      "width": 20,
+      "depth": 5.6,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 251351121,
+      "sourceIds": [
+        "way/1327190550"
+      ],
+      "referenceIds": [
+        "moli-primary-intro",
+        "moli-primary-service-2022",
+        "moli-primary-osm"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "两层教学楼36×10m，层高3.2m；校门20×5.6m；28×15m篮球场与小型活动草场。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "莫厘实验小学校门"
+    },
+    {
+      "id": "POI-bus-station",
+      "type": "busStationHall",
+      "poiId": "dongshan-bus-terminal",
+      "zoneId": "dongshan-bus-terminal",
+      "districtId": "dongshan-bus-terminal",
+      "x": 1295.0,
+      "z": -523.0,
+      "width": 22,
+      "depth": 7.2,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 68496828,
+      "sourceIds": [
+        "way/1327188516"
+      ],
+      "referenceIds": [
+        "bus-osm-way-1327188516",
+        "bus-official-624-20180404",
+        "bus-official-lotus-20250808",
+        "bus-gaode-stop-BV10131723",
+        "bus-mapcarta-way1327188516"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "站房22×7.2m、车辆11.6×2.4m/高3.2m、候车棚16×2.8m，与两层民居同米制。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "东山首末站站房"
+    },
+    {
+      "id": "POI-bus-shelter",
+      "type": "busShelter",
+      "poiId": "dongshan-bus-terminal",
+      "zoneId": "dongshan-bus-terminal",
+      "districtId": "dongshan-bus-terminal",
+      "x": 1313.0,
+      "z": -503.0,
+      "width": 16,
+      "depth": 2.8,
+      "rotation": 1.5707963267948966,
+      "floors": 1,
+      "seed": 1721432313,
+      "sourceIds": [
+        "way/1327188516"
+      ],
+      "referenceIds": [
+        "bus-osm-way-1327188516",
+        "bus-official-624-20180404",
+        "bus-official-lotus-20250808",
+        "bus-gaode-stop-BV10131723",
+        "bus-mapcarta-way1327188516"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "站房22×7.2m、车辆11.6×2.4m/高3.2m、候车棚16×2.8m，与两层民居同米制。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "候车棚"
+    },
+    {
+      "id": "POI-bus-1",
+      "type": "parkedBus",
+      "poiId": "dongshan-bus-terminal",
+      "zoneId": "dongshan-bus-terminal",
+      "districtId": "dongshan-bus-terminal",
+      "x": 1289.0,
+      "z": -509.0,
+      "width": 11.6,
+      "depth": 2.4,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 1098398102,
+      "sourceIds": [
+        "way/1327188516"
+      ],
+      "referenceIds": [
+        "bus-osm-way-1327188516",
+        "bus-official-624-20180404",
+        "bus-official-lotus-20250808",
+        "bus-gaode-stop-BV10131723",
+        "bus-mapcarta-way1327188516"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "站房22×7.2m、车辆11.6×2.4m/高3.2m、候车棚16×2.8m，与两层民居同米制。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "公交车",
+      "colorVariant": 0
+    },
+    {
+      "id": "POI-bus-2",
+      "type": "parkedBus",
+      "poiId": "dongshan-bus-terminal",
+      "zoneId": "dongshan-bus-terminal",
+      "districtId": "dongshan-bus-terminal",
+      "x": 1289.0,
+      "z": -502.0,
+      "width": 11.6,
+      "depth": 2.4,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 3181132535,
+      "sourceIds": [
+        "way/1327188516"
+      ],
+      "referenceIds": [
+        "bus-osm-way-1327188516",
+        "bus-official-624-20180404",
+        "bus-official-lotus-20250808",
+        "bus-gaode-stop-BV10131723",
+        "bus-mapcarta-way1327188516"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "站房22×7.2m、车辆11.6×2.4m/高3.2m、候车棚16×2.8m，与两层民居同米制。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "公交车",
+      "colorVariant": 1
+    },
+    {
+      "id": "POI-bus-3",
+      "type": "parkedBus",
+      "poiId": "dongshan-bus-terminal",
+      "zoneId": "dongshan-bus-terminal",
+      "districtId": "dongshan-bus-terminal",
+      "x": 1289.0,
+      "z": -495.0,
+      "width": 11.6,
+      "depth": 2.4,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 4070181302,
+      "sourceIds": [
+        "way/1327188516"
+      ],
+      "referenceIds": [
+        "bus-osm-way-1327188516",
+        "bus-official-624-20180404",
+        "bus-official-lotus-20250808",
+        "bus-gaode-stop-BV10131723",
+        "bus-mapcarta-way1327188516"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "站房22×7.2m、车辆11.6×2.4m/高3.2m、候车棚16×2.8m，与两层民居同米制。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "公交车",
+      "colorVariant": 2
+    },
+    {
+      "id": "POI-fahai-hall",
+      "type": "templeHall",
+      "poiId": "fahai-temple",
+      "zoneId": "fahai-temple",
+      "districtId": "fahai-temple",
+      "x": 958.0,
+      "z": -873.0,
+      "width": 20,
+      "depth": 12,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 4234525439,
+      "sourceIds": [
+        "node/13800863490"
+      ],
+      "referenceIds": [
+        "fahai-osm-node-13800863490",
+        "fahai-context-moli-peak-13800809445",
+        "fahai-official-heritage-list",
+        "fahai-meet99-page",
+        "fahai-taihu-resource",
+        "fahai-xianghua-bridge-page"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "仅建20×12m单殿、12×3m山门与小前院；檐柱尺度参考当地一至两层传统建筑，未复原未经证实的大型寺院。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "法海寺候选殿宇"
+    },
+    {
+      "id": "POI-fahai-gate",
+      "type": "templeGate",
+      "poiId": "fahai-temple",
+      "zoneId": "fahai-temple",
+      "districtId": "fahai-temple",
+      "x": 958.0,
+      "z": -850.0,
+      "width": 12,
+      "depth": 3,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 1854499840,
+      "sourceIds": [
+        "node/13800863490"
+      ],
+      "referenceIds": [
+        "fahai-osm-node-13800863490",
+        "fahai-context-moli-peak-13800809445",
+        "fahai-official-heritage-list",
+        "fahai-meet99-page",
+        "fahai-taihu-resource",
+        "fahai-xianghua-bridge-page"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "仅建20×12m单殿、12×3m山门与小前院；檐柱尺度参考当地一至两层传统建筑，未复原未经证实的大型寺院。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "法海寺候选山门"
+    },
+    {
+      "id": "POI-moli-pavilion",
+      "type": "viewingPavilion",
+      "poiId": "moli-viewing-pavilion",
+      "zoneId": "moli-viewing-pavilion",
+      "districtId": "moli-viewing-pavilion",
+      "x": 866.68,
+      "z": -921.16,
+      "width": 7.2,
+      "depth": 7.2,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 494703950,
+      "sourceIds": [
+        "node/13800809431"
+      ],
+      "referenceIds": [
+        "pavilion-osm-node-13800809431",
+        "pavilion-official-report-20251008",
+        "pavilion-report-mirror-20251008",
+        "pavilion-official-planting-20210330",
+        "pavilion-subao-sina-20260503",
+        "pavilion-subao-original-20260503",
+        "pavilion-youxiake-candidate"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "八角亭7.2×7.2m、高约6m，11×11m台坪；亭柱和人体通行尺度保持米制。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "莫厘峰八角观景亭（类型）"
+    },
+    {
+      "id": "POI-huihe-1-1",
+      "type": "huihetangHall",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "districtId": "huihetang",
+      "x": 213.0,
+      "z": -10.0,
+      "width": 14,
+      "depth": 8,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 845219847,
+      "sourceIds": [],
+      "referenceIds": [
+        "huihetang-garden-register",
+        "wu-museum-courtyards-2021",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "西路花厅",
+      "routeIndex": 1,
+      "courtyardSequence": 5,
+      "library": false
+    },
+    {
+      "id": "POI-huihe-1-2",
+      "type": "huihetangHall",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "districtId": "huihetang",
+      "x": 213.0,
+      "z": 4.0,
+      "width": 14,
+      "depth": 7.2,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 1471054385,
+      "sourceIds": [],
+      "referenceIds": [
+        "huihetang-garden-register",
+        "wu-museum-courtyards-2021",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "西路花厅",
+      "routeIndex": 1,
+      "courtyardSequence": 4,
+      "library": false
+    },
+    {
+      "id": "POI-huihe-1-3",
+      "type": "huihetangHall",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "districtId": "huihetang",
+      "x": 213.0,
+      "z": 18.0,
+      "width": 14,
+      "depth": 7.2,
+      "rotation": 0,
+      "floors": 2,
+      "seed": 686831902,
+      "sourceIds": [],
+      "referenceIds": [
+        "huihetang-garden-register",
+        "wu-museum-courtyards-2021",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "静观楼",
+      "routeIndex": 1,
+      "courtyardSequence": 3,
+      "library": true
+    },
+    {
+      "id": "POI-huihe-1-4",
+      "type": "huihetangHall",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "districtId": "huihetang",
+      "x": 213.0,
+      "z": 32.0,
+      "width": 14,
+      "depth": 7.2,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 2845521521,
+      "sourceIds": [],
+      "referenceIds": [
+        "huihetang-garden-register",
+        "wu-museum-courtyards-2021",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "西路花厅",
+      "routeIndex": 1,
+      "courtyardSequence": 2,
+      "library": false
+    },
+    {
+      "id": "POI-huihe-1-5",
+      "type": "huihetangHall",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "districtId": "huihetang",
+      "x": 213.0,
+      "z": 46.0,
+      "width": 14,
+      "depth": 7.2,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 2353488281,
+      "sourceIds": [],
+      "referenceIds": [
+        "huihetang-garden-register",
+        "wu-museum-courtyards-2021",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "西路花厅",
+      "routeIndex": 1,
+      "courtyardSequence": 1,
+      "library": false
+    },
+    {
+      "id": "POI-huihe-2-1",
+      "type": "huihetangHall",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "districtId": "huihetang",
+      "x": 233.0,
+      "z": -10.0,
+      "width": 16,
+      "depth": 8,
+      "rotation": 0,
+      "floors": 2,
+      "seed": 3369494441,
+      "sourceIds": [],
+      "referenceIds": [
+        "huihetang-garden-register",
+        "wu-museum-courtyards-2021",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "中路厅堂",
+      "routeIndex": 2,
+      "courtyardSequence": 5,
+      "library": false
+    },
+    {
+      "id": "POI-huihe-2-2",
+      "type": "huihetangHall",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "districtId": "huihetang",
+      "x": 233.0,
+      "z": 4.0,
+      "width": 16,
+      "depth": 7.2,
+      "rotation": 0,
+      "floors": 2,
+      "seed": 3957537373,
+      "sourceIds": [],
+      "referenceIds": [
+        "huihetang-garden-register",
+        "wu-museum-courtyards-2021",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "中路厅堂",
+      "routeIndex": 2,
+      "courtyardSequence": 4,
+      "library": false
+    },
+    {
+      "id": "POI-huihe-2-3",
+      "type": "huihetangHall",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "districtId": "huihetang",
+      "x": 233.0,
+      "z": 18.0,
+      "width": 16,
+      "depth": 7.2,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 2896622453,
+      "sourceIds": [],
+      "referenceIds": [
+        "huihetang-garden-register",
+        "wu-museum-courtyards-2021",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "中路厅堂",
+      "routeIndex": 2,
+      "courtyardSequence": 3,
+      "library": false
+    },
+    {
+      "id": "POI-huihe-2-4",
+      "type": "huihetangHall",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "districtId": "huihetang",
+      "x": 233.0,
+      "z": 32.0,
+      "width": 16,
+      "depth": 7.2,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 507087671,
+      "sourceIds": [],
+      "referenceIds": [
+        "huihetang-garden-register",
+        "wu-museum-courtyards-2021",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "中路厅堂",
+      "routeIndex": 2,
+      "courtyardSequence": 2,
+      "library": false
+    },
+    {
+      "id": "POI-huihe-2-5",
+      "type": "huihetangHall",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "districtId": "huihetang",
+      "x": 233.0,
+      "z": 46.0,
+      "width": 16,
+      "depth": 7.2,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 169323733,
+      "sourceIds": [],
+      "referenceIds": [
+        "huihetang-garden-register",
+        "wu-museum-courtyards-2021",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "中路厅堂",
+      "routeIndex": 2,
+      "courtyardSequence": 1,
+      "library": false
+    },
+    {
+      "id": "POI-huihe-3-1",
+      "type": "huihetangHall",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "districtId": "huihetang",
+      "x": 253.0,
+      "z": -10.0,
+      "width": 14,
+      "depth": 8,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 2593255914,
+      "sourceIds": [],
+      "referenceIds": [
+        "huihetang-garden-register",
+        "wu-museum-courtyards-2021",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "东路附房",
+      "routeIndex": 3,
+      "courtyardSequence": 5,
+      "library": false
+    },
+    {
+      "id": "POI-huihe-3-2",
+      "type": "huihetangHall",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "districtId": "huihetang",
+      "x": 253.0,
+      "z": 4.0,
+      "width": 14,
+      "depth": 7.2,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 2458750465,
+      "sourceIds": [],
+      "referenceIds": [
+        "huihetang-garden-register",
+        "wu-museum-courtyards-2021",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "东路附房",
+      "routeIndex": 3,
+      "courtyardSequence": 4,
+      "library": false
+    },
+    {
+      "id": "POI-huihe-3-3",
+      "type": "huihetangHall",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "districtId": "huihetang",
+      "x": 253.0,
+      "z": 18.0,
+      "width": 14,
+      "depth": 7.2,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 4009723361,
+      "sourceIds": [],
+      "referenceIds": [
+        "huihetang-garden-register",
+        "wu-museum-courtyards-2021",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "东路附房",
+      "routeIndex": 3,
+      "courtyardSequence": 3,
+      "library": false
+    },
+    {
+      "id": "POI-huihe-3-4",
+      "type": "huihetangHall",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "districtId": "huihetang",
+      "x": 253.0,
+      "z": 32.0,
+      "width": 14,
+      "depth": 7.2,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 1524019152,
+      "sourceIds": [],
+      "referenceIds": [
+        "huihetang-garden-register",
+        "wu-museum-courtyards-2021",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "东路附房",
+      "routeIndex": 3,
+      "courtyardSequence": 2,
+      "library": false
+    },
+    {
+      "id": "POI-huihe-3-5",
+      "type": "huihetangHall",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "districtId": "huihetang",
+      "x": 253.0,
+      "z": 46.0,
+      "width": 14,
+      "depth": 7.2,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 1880829284,
+      "sourceIds": [],
+      "referenceIds": [
+        "huihetang-garden-register",
+        "wu-museum-courtyards-2021",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "东路附房",
+      "routeIndex": 3,
+      "courtyardSequence": 1,
+      "library": false
+    },
+    {
+      "id": "POI-huihe-gate",
+      "type": "huihetangGate",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "districtId": "huihetang",
+      "x": 233.0,
+      "z": 59.0,
+      "width": 12,
+      "depth": 2.4,
+      "rotation": 0,
+      "floors": 1,
+      "seed": 4126212188,
+      "sourceIds": [],
+      "referenceIds": [
+        "huihetang-garden-register",
+        "wu-museum-courtyards-2021",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "惠和堂南门"
+    },
+    {
+      "id": "POI-zishi-arch-1",
+      "type": "stoneArchway",
+      "poiId": "zishi-street",
+      "zoneId": "zishi-street",
+      "districtId": "zishi-street",
+      "x": 175.21,
+      "z": -15.28,
+      "width": 4.4,
+      "depth": 1.2,
+      "rotation": 0.2731228788189782,
+      "floors": 1,
+      "seed": 3752429223,
+      "sourceIds": [],
+      "referenceIds": [
+        "luxiang-local-history-2026",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "街宽显示2.8m；三座石坊各4.4m宽、1.2m深、高约6.6m，保持至少2.8m净通道，与一至两层民居对照。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "解元",
+      "clearanceHeight": 3.4,
+      "clearanceWidth": 2.8,
+      "openPassage": true,
+      "skipTerrainPad": true
+    },
+    {
+      "id": "POI-zishi-arch-2",
+      "type": "stoneArchway",
+      "poiId": "zishi-street",
+      "zoneId": "zishi-street",
+      "districtId": "zishi-street",
+      "x": 184.46,
+      "z": 21.51,
+      "width": 4.4,
+      "depth": 1.2,
+      "rotation": 0.12346630051730426,
+      "floors": 1,
+      "seed": 2807645489,
+      "sourceIds": [],
+      "referenceIds": [
+        "luxiang-local-history-2026",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "街宽显示2.8m；三座石坊各4.4m宽、1.2m深、高约6.6m，保持至少2.8m净通道，与一至两层民居对照。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "会元",
+      "clearanceHeight": 3.4,
+      "clearanceWidth": 2.8,
+      "openPassage": true,
+      "skipTerrainPad": true
+    },
+    {
+      "id": "POI-zishi-arch-3",
+      "type": "stoneArchway",
+      "poiId": "zishi-street",
+      "zoneId": "zishi-street",
+      "districtId": "zishi-street",
+      "x": 189.27,
+      "z": 60.21,
+      "width": 4.4,
+      "depth": 1.2,
+      "rotation": 0.12346630051730426,
+      "floors": 1,
+      "seed": 2651615932,
+      "sourceIds": [],
+      "referenceIds": [
+        "luxiang-local-history-2026",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "街宽显示2.8m；三座石坊各4.4m宽、1.2m深、高约6.6m，保持至少2.8m净通道，与一至两层民居对照。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "探花",
+      "clearanceHeight": 3.4,
+      "clearanceWidth": 2.8,
+      "openPassage": true,
+      "skipTerrainPad": true
+    },
+    {
+      "id": "POI-hanshan-quay--1",
+      "type": "stoneQuay",
+      "poiId": "hanshan-port",
+      "zoneId": "hanshan-port",
+      "districtId": "hanshan-port",
+      "x": 15.15,
+      "z": -48.79,
+      "width": 18,
+      "depth": 1.0,
+      "rotation": -1.7053017525552139,
+      "floors": 1,
+      "seed": 3111603131,
+      "sourceIds": [],
+      "referenceIds": [
+        "luxiang-local-history-2026",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "保留既有2.4m显示水道；新增两侧18m石驳岸、4m临水台阶和2m步道，采用与现有水岸相同米制。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "寒山港示意石驳岸",
+      "waterfront": true,
+      "skipTerrainPad": true,
+      "baseOffset": -0.8
+    },
+    {
+      "id": "POI-hanshan-quay-1",
+      "type": "stoneQuay",
+      "poiId": "hanshan-port",
+      "zoneId": "hanshan-port",
+      "districtId": "hanshan-port",
+      "x": 11.18,
+      "z": -49.33,
+      "width": 18,
+      "depth": 1.0,
+      "rotation": -1.7053017525552139,
+      "floors": 1,
+      "seed": 1821276790,
+      "sourceIds": [],
+      "referenceIds": [
+        "luxiang-local-history-2026",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "保留既有2.4m显示水道；新增两侧18m石驳岸、4m临水台阶和2m步道，采用与现有水岸相同米制。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "寒山港示意石驳岸",
+      "waterfront": true,
+      "skipTerrainPad": true,
+      "baseOffset": -0.8
+    },
+    {
+      "id": "POI-hanshan-steps",
+      "type": "quayStairs",
+      "poiId": "hanshan-port",
+      "zoneId": "hanshan-port",
+      "districtId": "hanshan-port",
+      "x": 20.0,
+      "z": -48.5,
+      "width": 4,
+      "depth": 3,
+      "rotation": -1.5707963267948966,
+      "floors": 1,
+      "seed": 1826450084,
+      "sourceIds": [],
+      "referenceIds": [
+        "luxiang-local-history-2026",
+        "jiangsu-rural-housing-luxiang-2020",
+        "kong-wu-zhang-luxiang-2019"
+      ],
+      "componentScale": 1,
+      "scaleBasis": "保留既有2.4m显示水道；新增两侧18m石驳岸、4m临水台阶和2m步道，采用与现有水岸相同米制。",
+      "identity": "资料支持类型及相对关系；单体尺寸和细部为体素建模设计",
+      "name": "港边石阶",
+      "waterfront": true,
+      "skipTerrainPad": true,
+      "baseOffset": -0.4
+    }
+  ],
+  "grounds": [
+    {
+      "id": "POI-moli-middle-activity",
+      "poiId": "moli-middle-school",
+      "zoneId": "moli-middle-school",
+      "kind": "sportsField",
+      "x": 1110.0,
+      "z": -496.0,
+      "width": 36,
+      "depth": 58,
+      "rotation": 0,
+      "polygon": [
+        [
+          1092.0,
+          -525.0
+        ],
+        [
+          1128.0,
+          -525.0
+        ],
+        [
+          1128.0,
+          -467.0
+        ],
+        [
+          1092.0,
+          -467.0
+        ]
+      ],
+      "lanes": 3,
+      "trackColor": "#ad7c66",
+      "fieldColor": "#829364",
+      "geometryStatus": "小型综合活动场；非标准跑道测绘"
+    },
+    {
+      "id": "POI-moli-middle-court",
+      "poiId": "moli-middle-school",
+      "zoneId": "moli-middle-school",
+      "kind": "court",
+      "x": 1044.0,
+      "z": -470.0,
+      "width": 44,
+      "depth": 19,
+      "rotation": 0,
+      "polygon": [
+        [
+          1022.0,
+          -479.5
+        ],
+        [
+          1066.0,
+          -479.5
+        ],
+        [
+          1066.0,
+          -460.5
+        ],
+        [
+          1022.0,
+          -460.5
+        ]
+      ]
+    },
+    {
+      "id": "POI-moli-primary-ball",
+      "poiId": "moli-primary-school",
+      "zoneId": "moli-primary-school",
+      "kind": "basketball",
+      "x": 1357.0,
+      "z": -258.0,
+      "width": 28,
+      "depth": 15,
+      "rotation": 1.5707963267948966,
+      "polygon": [
+        [
+          1349.5,
+          -244.0
+        ],
+        [
+          1349.5,
+          -272.0
+        ],
+        [
+          1364.5,
+          -272.0
+        ],
+        [
+          1364.5,
+          -244.0
+        ]
+      ]
+    },
+    {
+      "id": "POI-moli-primary-activity",
+      "poiId": "moli-primary-school",
+      "zoneId": "moli-primary-school",
+      "kind": "garden",
+      "x": 1350.0,
+      "z": -222.0,
+      "width": 40,
+      "depth": 30,
+      "rotation": 0,
+      "polygon": [
+        [
+          1330.0,
+          -237.0
+        ],
+        [
+          1370.0,
+          -237.0
+        ],
+        [
+          1370.0,
+          -207.0
+        ],
+        [
+          1330.0,
+          -207.0
+        ]
+      ]
+    },
+    {
+      "id": "POI-moli-primary-court",
+      "poiId": "moli-primary-school",
+      "zoneId": "moli-primary-school",
+      "kind": "court",
+      "x": 1315.0,
+      "z": -224.0,
+      "width": 37,
+      "depth": 20,
+      "rotation": 0,
+      "polygon": [
+        [
+          1296.5,
+          -234.0
+        ],
+        [
+          1333.5,
+          -234.0
+        ],
+        [
+          1333.5,
+          -214.0
+        ],
+        [
+          1296.5,
+          -214.0
+        ]
+      ]
+    },
+    {
+      "id": "POI-bus-yard",
+      "poiId": "dongshan-bus-terminal",
+      "zoneId": "dongshan-bus-terminal",
+      "kind": "court",
+      "x": 1294.0,
+      "z": -509.0,
+      "width": 48,
+      "depth": 40,
+      "rotation": 0,
+      "polygon": [
+        [
+          1270.0,
+          -529.0
+        ],
+        [
+          1318.0,
+          -529.0
+        ],
+        [
+          1318.0,
+          -489.0
+        ],
+        [
+          1270.0,
+          -489.0
+        ]
+      ],
+      "surfaceColor": "#949b91",
+      "role": "小型公交停靠场地类型综合，不复原源场站车位总量"
+    },
+    {
+      "id": "POI-fahai-court",
+      "poiId": "fahai-temple",
+      "zoneId": "fahai-temple",
+      "kind": "court",
+      "x": 958.0,
+      "z": -857.7,
+      "width": 27,
+      "depth": 17,
+      "rotation": 0,
+      "polygon": [
+        [
+          944.5,
+          -866.2
+        ],
+        [
+          971.5,
+          -866.2
+        ],
+        [
+          971.5,
+          -849.2
+        ],
+        [
+          944.5,
+          -849.2
+        ]
+      ]
+    },
+    {
+      "id": "POI-moli-pavilion-platform",
+      "poiId": "moli-viewing-pavilion",
+      "zoneId": "moli-viewing-pavilion",
+      "kind": "court",
+      "x": 866.68,
+      "z": -921.16,
+      "width": 12,
+      "depth": 12,
+      "rotation": 0,
+      "polygon": [
+        [
+          860.68,
+          -927.16
+        ],
+        [
+          872.68,
+          -927.16
+        ],
+        [
+          872.68,
+          -915.16
+        ],
+        [
+          860.68,
+          -915.16
+        ]
+      ]
+    },
+    {
+      "id": "POI-huihe-court-0-0",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "kind": "court",
+      "x": 213.0,
+      "z": -3.0,
+      "width": 14,
+      "depth": 5.6,
+      "rotation": 0,
+      "polygon": [
+        [
+          206.0,
+          -5.8
+        ],
+        [
+          220.0,
+          -5.8
+        ],
+        [
+          220.0,
+          -0.2
+        ],
+        [
+          206.0,
+          -0.2
+        ]
+      ]
+    },
+    {
+      "id": "POI-huihe-court-0-1",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "kind": "court",
+      "x": 213.0,
+      "z": 11.0,
+      "width": 14,
+      "depth": 5.6,
+      "rotation": 0,
+      "polygon": [
+        [
+          206.0,
+          8.2
+        ],
+        [
+          220.0,
+          8.2
+        ],
+        [
+          220.0,
+          13.8
+        ],
+        [
+          206.0,
+          13.8
+        ]
+      ]
+    },
+    {
+      "id": "POI-huihe-court-0-2",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "kind": "court",
+      "x": 213.0,
+      "z": 25.0,
+      "width": 14,
+      "depth": 5.6,
+      "rotation": 0,
+      "polygon": [
+        [
+          206.0,
+          22.2
+        ],
+        [
+          220.0,
+          22.2
+        ],
+        [
+          220.0,
+          27.8
+        ],
+        [
+          206.0,
+          27.8
+        ]
+      ]
+    },
+    {
+      "id": "POI-huihe-court-0-3",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "kind": "court",
+      "x": 213.0,
+      "z": 39.0,
+      "width": 14,
+      "depth": 5.6,
+      "rotation": 0,
+      "polygon": [
+        [
+          206.0,
+          36.2
+        ],
+        [
+          220.0,
+          36.2
+        ],
+        [
+          220.0,
+          41.8
+        ],
+        [
+          206.0,
+          41.8
+        ]
+      ]
+    },
+    {
+      "id": "POI-huihe-court-1-0",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "kind": "court",
+      "x": 233.0,
+      "z": -3.0,
+      "width": 16,
+      "depth": 5.6,
+      "rotation": 0,
+      "polygon": [
+        [
+          225.0,
+          -5.8
+        ],
+        [
+          241.0,
+          -5.8
+        ],
+        [
+          241.0,
+          -0.2
+        ],
+        [
+          225.0,
+          -0.2
+        ]
+      ]
+    },
+    {
+      "id": "POI-huihe-court-1-1",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "kind": "court",
+      "x": 233.0,
+      "z": 11.0,
+      "width": 16,
+      "depth": 5.6,
+      "rotation": 0,
+      "polygon": [
+        [
+          225.0,
+          8.2
+        ],
+        [
+          241.0,
+          8.2
+        ],
+        [
+          241.0,
+          13.8
+        ],
+        [
+          225.0,
+          13.8
+        ]
+      ]
+    },
+    {
+      "id": "POI-huihe-court-1-2",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "kind": "court",
+      "x": 233.0,
+      "z": 25.0,
+      "width": 16,
+      "depth": 5.6,
+      "rotation": 0,
+      "polygon": [
+        [
+          225.0,
+          22.2
+        ],
+        [
+          241.0,
+          22.2
+        ],
+        [
+          241.0,
+          27.8
+        ],
+        [
+          225.0,
+          27.8
+        ]
+      ]
+    },
+    {
+      "id": "POI-huihe-court-1-3",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "kind": "court",
+      "x": 233.0,
+      "z": 39.0,
+      "width": 16,
+      "depth": 5.6,
+      "rotation": 0,
+      "polygon": [
+        [
+          225.0,
+          36.2
+        ],
+        [
+          241.0,
+          36.2
+        ],
+        [
+          241.0,
+          41.8
+        ],
+        [
+          225.0,
+          41.8
+        ]
+      ]
+    },
+    {
+      "id": "POI-huihe-court-2-0",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "kind": "court",
+      "x": 253.0,
+      "z": -3.0,
+      "width": 14,
+      "depth": 5.6,
+      "rotation": 0,
+      "polygon": [
+        [
+          246.0,
+          -5.8
+        ],
+        [
+          260.0,
+          -5.8
+        ],
+        [
+          260.0,
+          -0.2
+        ],
+        [
+          246.0,
+          -0.2
+        ]
+      ]
+    },
+    {
+      "id": "POI-huihe-court-2-1",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "kind": "court",
+      "x": 253.0,
+      "z": 11.0,
+      "width": 14,
+      "depth": 5.6,
+      "rotation": 0,
+      "polygon": [
+        [
+          246.0,
+          8.2
+        ],
+        [
+          260.0,
+          8.2
+        ],
+        [
+          260.0,
+          13.8
+        ],
+        [
+          246.0,
+          13.8
+        ]
+      ]
+    },
+    {
+      "id": "POI-huihe-court-2-2",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "kind": "court",
+      "x": 253.0,
+      "z": 25.0,
+      "width": 14,
+      "depth": 5.6,
+      "rotation": 0,
+      "polygon": [
+        [
+          246.0,
+          22.2
+        ],
+        [
+          260.0,
+          22.2
+        ],
+        [
+          260.0,
+          27.8
+        ],
+        [
+          246.0,
+          27.8
+        ]
+      ]
+    },
+    {
+      "id": "POI-huihe-court-2-3",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "kind": "court",
+      "x": 253.0,
+      "z": 39.0,
+      "width": 14,
+      "depth": 5.6,
+      "rotation": 0,
+      "polygon": [
+        [
+          246.0,
+          36.2
+        ],
+        [
+          260.0,
+          36.2
+        ],
+        [
+          260.0,
+          41.8
+        ],
+        [
+          246.0,
+          41.8
+        ]
+      ]
+    },
+    {
+      "id": "POI-huihe-forecourt",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "kind": "court",
+      "x": 233.0,
+      "z": 54.0,
+      "width": 20,
+      "depth": 7,
+      "rotation": 0,
+      "polygon": [
+        [
+          223.0,
+          50.5
+        ],
+        [
+          243.0,
+          50.5
+        ],
+        [
+          243.0,
+          57.5
+        ],
+        [
+          223.0,
+          57.5
+        ]
+      ]
+    }
+  ],
+  "walls": [
+    {
+      "id": "POI-moli-middle-north-west",
+      "poiId": "moli-middle-school",
+      "zoneId": "moli-middle-school",
+      "points": [
+        [
+          1015,
+          -444
+        ],
+        [
+          1015,
+          -527
+        ],
+        [
+          1023,
+          -527
+        ],
+        [
+          1035,
+          -536
+        ],
+        [
+          1137,
+          -536
+        ],
+        [
+          1137,
+          -445
+        ]
+      ],
+      "height": 1.5,
+      "width": 0.4,
+      "kind": "schoolFence"
+    },
+    {
+      "id": "POI-moli-primary-wall",
+      "poiId": "moli-primary-school",
+      "zoneId": "moli-primary-school",
+      "points": [
+        [
+          1281,
+          -193
+        ],
+        [
+          1281,
+          -289
+        ],
+        [
+          1379,
+          -289
+        ],
+        [
+          1379,
+          -193
+        ],
+        [
+          1320,
+          -193
+        ]
+      ],
+      "height": 1.4,
+      "width": 0.35,
+      "kind": "schoolFence"
+    },
+    {
+      "id": "POI-fahai-enclosure",
+      "poiId": "fahai-temple",
+      "zoneId": "fahai-temple",
+      "points": [
+        [
+          940,
+          -844
+        ],
+        [
+          940,
+          -883
+        ],
+        [
+          976,
+          -883
+        ],
+        [
+          976,
+          -844
+        ],
+        [
+          965,
+          -844
+        ]
+      ],
+      "height": 2,
+      "width": 0.4,
+      "kind": "gardenWall"
+    },
+    {
+      "id": "POI-huihe-enclosure",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "points": [
+        [
+          227,
+          62
+        ],
+        [
+          203,
+          62
+        ],
+        [
+          203,
+          -20
+        ],
+        [
+          263,
+          -20
+        ],
+        [
+          263,
+          62
+        ],
+        [
+          239,
+          62
+        ]
+      ],
+      "height": 2.8,
+      "width": 0.5,
+      "kind": "gardenWall"
+    }
+  ],
+  "roads": [
+    {
+      "id": "POI-moli-middle-axis",
+      "poiId": "moli-middle-school",
+      "zoneId": "moli-middle-school",
+      "points": [
+        [
+          1066.0,
+          -451.0
+        ],
+        [
+          1066.0,
+          -469.0
+        ],
+        [
+          1074.0,
+          -469.0
+        ],
+        [
+          1074.0,
+          -522.0
+        ]
+      ],
+      "width": 2,
+      "kind": "garden-path",
+      "surface": "weathered-stone",
+      "edgeStyle": "broken-soft",
+      "pavingJoints": true,
+      "sourceIds": [],
+      "identity": "连接展示单体的设计步道；非测绘线形"
+    },
+    {
+      "id": "POI-moli-middle-access",
+      "poiId": "moli-middle-school",
+      "zoneId": "moli-middle-school",
+      "points": [
+        [
+          1066.0,
+          -451.0
+        ],
+        [
+          1066.0,
+          -435.0
+        ],
+        [
+          1074.86,
+          -416.88
+        ]
+      ],
+      "width": 2.2,
+      "kind": "garden-path",
+      "surface": "weathered-stone",
+      "edgeStyle": "broken-soft",
+      "pavingJoints": true,
+      "sourceIds": [],
+      "identity": "连接展示单体的设计步道；非测绘线形"
+    },
+    {
+      "id": "POI-moli-primary-axis",
+      "poiId": "moli-primary-school",
+      "zoneId": "moli-primary-school",
+      "points": [
+        [
+          1319.0,
+          -203.0
+        ],
+        [
+          1319.0,
+          -224.0
+        ],
+        [
+          1340.0,
+          -224.0
+        ],
+        [
+          1340.0,
+          -277.0
+        ]
+      ],
+      "width": 2,
+      "kind": "garden-path",
+      "surface": "weathered-stone",
+      "edgeStyle": "broken-soft",
+      "pavingJoints": true,
+      "sourceIds": [],
+      "identity": "连接展示单体的设计步道；非测绘线形"
+    },
+    {
+      "id": "POI-moli-primary-access",
+      "poiId": "moli-primary-school",
+      "zoneId": "moli-primary-school",
+      "points": [
+        [
+          1319.0,
+          -200.0
+        ],
+        [
+          1284.0,
+          -200.0
+        ],
+        [
+          1277.0,
+          -227.0
+        ],
+        [
+          1257.94,
+          -247.16
+        ]
+      ],
+      "width": 3,
+      "kind": "garden-path",
+      "surface": "weathered-stone",
+      "edgeStyle": "broken-soft",
+      "pavingJoints": true,
+      "sourceIds": [],
+      "identity": "连接展示单体的设计步道；非测绘线形"
+    },
+    {
+      "id": "POI-bus-access",
+      "poiId": "dongshan-bus-terminal",
+      "zoneId": "dongshan-bus-terminal",
+      "points": [
+        [
+          1263.0,
+          -492.0
+        ],
+        [
+          1273.0,
+          -484.0
+        ],
+        [
+          1301.0,
+          -484.0
+        ],
+        [
+          1301.0,
+          -494.0
+        ]
+      ],
+      "width": 4,
+      "kind": "service",
+      "surface": "weathered-stone",
+      "edgeStyle": "broken-soft",
+      "pavingJoints": true,
+      "sourceIds": [],
+      "identity": "连接展示单体的设计步道；非测绘线形"
+    },
+    {
+      "id": "POI-fahai-axis",
+      "poiId": "fahai-temple",
+      "zoneId": "fahai-temple",
+      "points": [
+        [
+          958.0,
+          -847.0
+        ],
+        [
+          958.0,
+          -864.0
+        ]
+      ],
+      "width": 2,
+      "kind": "garden-path",
+      "surface": "weathered-stone",
+      "edgeStyle": "broken-soft",
+      "pavingJoints": true,
+      "sourceIds": [],
+      "identity": "连接展示单体的设计步道；非测绘线形"
+    },
+    {
+      "id": "POI-moli-pavilion-entry",
+      "poiId": "moli-viewing-pavilion",
+      "zoneId": "moli-viewing-pavilion",
+      "points": [
+        [
+          866.68,
+          -914.0
+        ],
+        [
+          866.68,
+          -906.0
+        ],
+        [
+          878.0,
+          -896.0
+        ]
+      ],
+      "width": 1.8,
+      "kind": "garden-path",
+      "surface": "weathered-stone",
+      "edgeStyle": "broken-soft",
+      "pavingJoints": true,
+      "sourceIds": [],
+      "identity": "连接展示单体的设计步道；非测绘线形"
+    },
+    {
+      "id": "POI-huihe-west-lane",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "points": [
+        [
+          222.5,
+          -17.0
+        ],
+        [
+          222.5,
+          55.0
+        ],
+        [
+          227.0,
+          55.0
+        ]
+      ],
+      "width": 1.8,
+      "kind": "garden-path",
+      "surface": "weathered-stone",
+      "edgeStyle": "broken-soft",
+      "pavingJoints": true,
+      "sourceIds": [],
+      "identity": "连接展示单体的设计步道；非测绘线形"
+    },
+    {
+      "id": "POI-huihe-east-lane",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "points": [
+        [
+          243.5,
+          -17.0
+        ],
+        [
+          243.5,
+          55.0
+        ],
+        [
+          239.0,
+          55.0
+        ]
+      ],
+      "width": 1.8,
+      "kind": "garden-path",
+      "surface": "weathered-stone",
+      "edgeStyle": "broken-soft",
+      "pavingJoints": true,
+      "sourceIds": [],
+      "identity": "连接展示单体的设计步道；非测绘线形"
+    },
+    {
+      "id": "POI-huihe-wenning-access",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "points": [
+        [
+          233.0,
+          61.0
+        ],
+        [
+          233.0,
+          68.0
+        ],
+        [
+          191.0,
+          68.0
+        ]
+      ],
+      "width": 2,
+      "kind": "garden-path",
+      "surface": "weathered-stone",
+      "edgeStyle": "broken-soft",
+      "pavingJoints": true,
+      "sourceIds": [],
+      "identity": "连接展示单体的设计步道；非测绘线形"
+    },
+    {
+      "id": "POI-hanshan-walk--1",
+      "poiId": "hanshan-port",
+      "zoneId": "hanshan-port",
+      "points": [
+        [
+          19.57,
+          -65.09
+        ],
+        [
+          15.08,
+          -31.91
+        ]
+      ],
+      "width": 1.8,
+      "kind": "garden-path",
+      "surface": "weathered-stone",
+      "edgeStyle": "broken-soft",
+      "pavingJoints": true,
+      "sourceIds": [],
+      "identity": "连接展示单体的设计步道；非测绘线形"
+    },
+    {
+      "id": "POI-hanshan-walk-1",
+      "poiId": "hanshan-port",
+      "zoneId": "hanshan-port",
+      "points": [
+        [
+          11.25,
+          -66.21
+        ],
+        [
+          6.76,
+          -33.03
+        ]
+      ],
+      "width": 1.8,
+      "kind": "garden-path",
+      "surface": "weathered-stone",
+      "edgeStyle": "broken-soft",
+      "pavingJoints": true,
+      "sourceIds": [],
+      "identity": "连接展示单体的设计步道；非测绘线形"
+    }
+  ],
+  "trees": [],
+  "sharedTerraces": [
+    {
+      "id": "POI-moli-middle-school-grading",
+      "poiId": "moli-middle-school",
+      "zoneId": "moli-middle-school",
+      "mode": "constant",
+      "polygon": [
+        [
+          1013,
+          -445
+        ],
+        [
+          1013,
+          -529
+        ],
+        [
+          1022,
+          -529
+        ],
+        [
+          1035,
+          -539
+        ],
+        [
+          1137,
+          -539
+        ],
+        [
+          1137,
+          -445
+        ]
+      ],
+      "level": 10.2,
+      "blendWidth": 3,
+      "edgeQuantum": 0.2,
+      "basis": "代表场地连续设计整地，标高取原展示DEM；非新增地形测量"
+    },
+    {
+      "id": "POI-moli-primary-school-grading",
+      "poiId": "moli-primary-school",
+      "zoneId": "moli-primary-school",
+      "mode": "constant",
+      "polygon": [
+        [
+          1280.0,
+          -289.0
+        ],
+        [
+          1380.0,
+          -289.0
+        ],
+        [
+          1380.0,
+          -189.0
+        ],
+        [
+          1280.0,
+          -189.0
+        ]
+      ],
+      "level": 5.4,
+      "blendWidth": 9,
+      "edgeQuantum": 0.2,
+      "basis": "代表场地连续设计整地，标高取原展示DEM；非新增地形测量"
+    },
+    {
+      "id": "POI-dongshan-bus-terminal-grading",
+      "poiId": "dongshan-bus-terminal",
+      "zoneId": "dongshan-bus-terminal",
+      "mode": "constant",
+      "polygon": [
+        [
+          1269.0,
+          -530.0
+        ],
+        [
+          1319.0,
+          -530.0
+        ],
+        [
+          1319.0,
+          -488.0
+        ],
+        [
+          1269.0,
+          -488.0
+        ]
+      ],
+      "level": 5.6,
+      "blendWidth": 8,
+      "edgeQuantum": 0.2,
+      "basis": "代表场地连续设计整地，标高取原展示DEM；非新增地形测量"
+    },
+    {
+      "id": "POI-fahai-temple-grading",
+      "poiId": "fahai-temple",
+      "zoneId": "fahai-temple",
+      "mode": "constant",
+      "polygon": [
+        [
+          939.0,
+          -883.5
+        ],
+        [
+          977.0,
+          -883.5
+        ],
+        [
+          977.0,
+          -840.5
+        ],
+        [
+          939.0,
+          -840.5
+        ]
+      ],
+      "level": 89.2,
+      "blendWidth": 9,
+      "edgeQuantum": 0.2,
+      "basis": "代表场地连续设计整地，标高取原展示DEM；非新增地形测量"
+    },
+    {
+      "id": "POI-moli-viewing-pavilion-grading",
+      "poiId": "moli-viewing-pavilion",
+      "zoneId": "moli-viewing-pavilion",
+      "mode": "constant",
+      "polygon": [
+        [
+          859.18,
+          -928.66
+        ],
+        [
+          874.18,
+          -928.66
+        ],
+        [
+          874.18,
+          -913.66
+        ],
+        [
+          859.18,
+          -913.66
+        ]
+      ],
+      "level": 217.8,
+      "blendWidth": 7,
+      "edgeQuantum": 0.2,
+      "basis": "代表场地连续设计整地，标高取原展示DEM；非新增地形测量"
+    },
+    {
+      "id": "POI-huihetang-grading",
+      "poiId": "huihetang",
+      "zoneId": "huihetang",
+      "mode": "constant",
+      "polygon": [
+        [
+          203.0,
+          -20.0
+        ],
+        [
+          263.0,
+          -20.0
+        ],
+        [
+          263.0,
+          62.0
+        ],
+        [
+          203.0,
+          62.0
+        ]
+      ],
+      "level": 3.0,
+      "blendWidth": 4,
+      "edgeQuantum": 0.2,
+      "basis": "代表场地连续设计整地，标高取原展示DEM；非新增地形测量"
+    }
+  ],
+  "roadOverrides": [
+    {
+      "id": "way/1003014761:0",
+      "name": "紫石街 · 文献关系示意",
+      "surface": "purple-stone",
+      "width": 2.8,
+      "pavingJoints": true,
+      "poiId": "zishi-street",
+      "identity": "源道路几何保留；文献相对关系的示意命名，非核定地名全线"
+    }
+  ],
+  "canalOverrides": [
+    {
+      "id": "way/1104698619",
+      "name": "寒山港 · 北港道示意对应",
+      "poiId": "hanshan-port",
+      "identity": "源水线保留；文学与历史地图相对关系示意命名，不代表源渠地名和法定全线已核定"
+    }
+  ],
+  "removeHouseIds": [
+    "LX-021",
+    "LX-043",
+    "LX-045",
+    "LX-051",
+    "LX-054",
+    "LX-058",
+    "LX-090",
+    "LX-093",
+    "LX-098",
+    "LX-101",
+    "LX-102",
+    "LX-104"
+  ],
+  "removeRoadIds": [
+    "lane-LX-021",
+    "lane-LX-043",
+    "lane-LX-045",
+    "lane-LX-051",
+    "lane-LX-054",
+    "lane-LX-058"
+  ],
+  "removeCompoundIds": [
+    "compound-LX-051"
+  ],
+  "removeCourtyardWallIds": [
+    "compound-LX-051-wall-0-0",
+    "compound-LX-051-wall-1-0",
+    "compound-LX-051-wall-2-0",
+    "compound-LX-051-wall-3-0",
+    "compound-LX-051-wall-4-0"
+  ],
+  "removeTreeIds": [
+    "T-012",
+    "T-019",
+    "T-049",
+    "T-095",
+    "chunzailou-garden::T-22"
+  ],
+  "policy": {
+    "coordinatePolicy": "WGS84 only for five archived source anchors. Unlocated heritage objects retain sourceWgs84:null; display geometry is explicitly literature-relative-schematic.",
+    "componentPolicy": "C-plane anchors may be displaced for readable full-size buildings. Every model is built in metres with componentScale=1; no nonuniform scaling.",
+    "layoutPolicy": "Representative campus buildings and compact non-standard school activity grounds; full source parcel area is not forced into the compressed C map.",
+    "heritagePolicy": "Three routes and five courtyard sequences at Huihetang; three distinct stone archways on a source-backed N-S street; northern existing source canal gets an explicitly schematic Hanshan identity.",
+    "sourceArchive": "../东山镇_资料储备/2026-10-23_待建场所/index.html"
+  },
+  "qaSummary": {
+    "passed": true,
+    "conflictCount": 0,
+    "counts": {
+      "pois": 8,
+      "houses": 36,
+      "grounds": 21,
+      "walls": 4,
+      "roads": 12,
+      "sharedTerraces": 6,
+      "removeHouseIds": 12,
+      "removeRoadIds": 6,
+      "removeCompoundIds": 1,
+      "removeCourtyardWallIds": 5,
+      "removeTreeIds": 5
+    },
+    "qaFile": "data/poi-expansion-qa.json"
+  }
+}

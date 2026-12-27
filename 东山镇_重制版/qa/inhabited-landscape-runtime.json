@@ -1,0 +1,1952 @@
+{
+  "date": "2026-10-25",
+  "passed": true,
+  "checks": [
+    {
+      "name": "all scene modules loaded without runtime errors",
+      "passed": true,
+      "detail": {
+        "errors": [],
+        "failed": []
+      }
+    },
+    {
+      "name": "finer continuous roads and exclusive bridge surfaces",
+      "passed": true,
+      "detail": {
+        "roadColumns": 776675,
+        "bridges": 10
+      }
+    },
+    {
+      "name": "source river branches restored",
+      "passed": true,
+      "detail": {
+        "canals": 26,
+        "segments": 2289,
+        "profile": "display-shallow-graded",
+        "localBankToWaterLimit": 0.8,
+        "maxBankToWater": 0.8923886355932309
+      }
+    },
+    {
+      "name": "old clipped source roads restored",
+      "passed": true,
+      "detail": {
+        "version": "2026-10-25-road-completion-1",
+        "addedRoads": 14,
+        "sourceIds": [
+          "way/1096745067",
+          "way/1096745068",
+          "way/1098579387",
+          "way/1100869380",
+          "way/1104698611",
+          "way/1104698612",
+          "way/1104698613",
+          "way/1104698614",
+          "way/1104698620",
+          "way/1104698621",
+          "way/1104698623",
+          "way/1104698624",
+          "way/1104698626",
+          "way/1104698627",
+          "way/1104698629",
+          "way/1104698630",
+          "way/1104698632",
+          "way/343437185",
+          "way/343437186",
+          "way/343437188"
+        ],
+        "terminals": [
+          {
+            "sourceId": "way/1100869380",
+            "point": [
+              396.33,
+              -287.03
+            ],
+            "status": "完整源线真实终点，未找到相邻源道；以8m自然收窄处理，不虚构连接"
+          }
+        ],
+        "policy": "补回3处旧图框伪断头；沿真实源邻接补全南北主路与西村支路。原始GIS文件只读，未重新编造交通联系。"
+      }
+    },
+    {
+      "name": "mainland and lake continue beyond the display frame",
+      "passed": true,
+      "detail": {
+        "landQuads": 74892,
+        "waterQuads": 71775,
+        "wallQuads": 22092,
+        "voxelContext": true,
+        "frameBlendMetres": 64,
+        "sharedWaterMesh": true,
+        "colorSpace": "THREE.Color(0x708e60) linear RGB",
+        "extent": {
+          "minX": -2600,
+          "maxX": 3600,
+          "minZ": -2800,
+          "maxZ": 2100
+        },
+        "source": "OSM lake / filtered DSM; out-of-source land is display continuation"
+      }
+    },
+    {
+      "name": "water plants and bank trees present",
+      "passed": true,
+      "detail": {
+        "reeds": 2021,
+        "floatingLeaves": 508,
+        "treesAdded": 573,
+        "candidates": 1725
+      }
+    },
+    {
+      "name": "functional land plots and crops replace blank fields",
+      "passed": true,
+      "detail": {
+        "plots": 50,
+        "crops": 2176
+      }
+    },
+    {
+      "name": "finite construction heights",
+      "passed": true
+    },
+    {
+      "name": "every source bridge road has a built deck",
+      "passed": true
+    },
+    {
+      "name": "middle school sports fields share a consistent scale",
+      "passed": true,
+      "detail": [
+        {
+          "id": "dongshan-school::track",
+          "zoneId": "dongshan-school",
+          "width": 62,
+          "depth": 120
+        },
+        {
+          "id": "POI-moli-middle-activity",
+          "poiId": "moli-middle-school",
+          "zoneId": "moli-middle-school",
+          "width": 62,
+          "depth": 120
+        }
+      ]
+    },
+    {
+      "name": "canal beds and lake outlets have shallow local depths",
+      "passed": true,
+      "detail": [
+        {
+          "id": "way/1104698625",
+          "x": 152.57,
+          "z": 62.22,
+          "level": 1.9500000000000002,
+          "bed": 1.5000000000000002,
+          "bank": 2.200000047683716
+        },
+        {
+          "id": "way/1104698625",
+          "x": 68.68,
+          "z": 99.98,
+          "level": 1.1785714285714286,
+          "bed": 0.7285714285714286,
+          "bank": 0.7640053033828735
+        },
+        {
+          "id": "way/1104698625",
+          "x": 51.7,
+          "z": 110.35,
+          "level": 1.0071428571428573,
+          "bed": 0.5571428571428574,
+          "bank": 1.2000000476837158
+        },
+        {
+          "id": "way/1104698625",
+          "x": 26.32,
+          "z": 121.85,
+          "level": 0.7785714285714286,
+          "bed": 0.32857142857142857,
+          "bank": 1
+        },
+        {
+          "id": "way/1104698625",
+          "x": 15.68,
+          "z": 132.39,
+          "level": 0.6027801448657362,
+          "bed": 0.15278014486573616,
+          "bank": 0.800000011920929
+        },
+        {
+          "id": "way/1104698625",
+          "x": 11.69,
+          "z": 139.58,
+          "level": 0.40714848354976935,
+          "bed": -0.042851516450230664,
+          "bank": 0.800000011920929
+        },
+        {
+          "id": "way/1104698625",
+          "x": -12.33,
+          "z": 153.94,
+          "level": 0,
+          "bed": -0.8,
+          "bank": -0.800000011920929
+        },
+        {
+          "id": "way/1104698622",
+          "x": 93.89,
+          "z": 1.25,
+          "level": 1.6000000000000005,
+          "bed": 1.1500000000000006,
+          "bank": 2
+        },
+        {
+          "id": "way/1104698622",
+          "x": 71.8,
+          "z": 13.82,
+          "level": 1.3499999999999999,
+          "bed": 0.8999999999999999,
+          "bank": 1.600000023841858
+        },
+        {
+          "id": "way/1104698622",
+          "x": 16.32,
+          "z": 69.2,
+          "level": 1.0642857142857143,
+          "bed": 0.6142857142857143,
+          "bank": 1.399999976158142
+        },
+        {
+          "id": "way/1104698622",
+          "x": 10.96,
+          "z": 78.52,
+          "level": 0.9500000000000001,
+          "bed": 0.5,
+          "bank": 1.399999976158142
+        },
+        {
+          "id": "way/1104698622",
+          "x": -2.54,
+          "z": 90.9,
+          "level": 0.7785714285714286,
+          "bed": 0.32857142857142857,
+          "bank": 1.2000000476837158
+        },
+        {
+          "id": "way/1104698622",
+          "x": -43.22,
+          "z": 118.58,
+          "level": 0,
+          "bed": -0.8,
+          "bank": -0.800000011920929
+        },
+        {
+          "id": "way/1104698619",
+          "x": 57.6,
+          "z": -92.05,
+          "level": 1.7500000000000004,
+          "bed": 1.3000000000000005,
+          "bank": 2
+        },
+        {
+          "id": "way/1104698619",
+          "x": 34.09,
+          "z": -84.61,
+          "level": 1.6071428571428577,
+          "bed": 1.1571428571428577,
+          "bank": 1.1210540533065796
+        },
+        {
+          "id": "way/1104698619",
+          "x": 17.29,
+          "z": -82.27,
+          "level": 1.5500000000000005,
+          "bed": 1.1000000000000005,
+          "bank": 1.100000023841858
+        },
+        {
+          "id": "way/1104698619",
+          "x": 14.19,
+          "z": -79.85,
+          "level": 1.5500000000000005,
+          "bed": 1.1000000000000005,
+          "bank": 1.100000023841858
+        },
+        {
+          "id": "way/1104698619",
+          "x": 15.41,
+          "z": -65.65,
+          "level": 1.5214285714285718,
+          "bed": 1.0714285714285718,
+          "bank": 1.0294402837753296
+        },
+        {
+          "id": "way/1104698619",
+          "x": 10.92,
+          "z": -32.47,
+          "level": 1.3499999999999999,
+          "bed": 0.8999999999999999,
+          "bank": 0.8887555003166199
+        },
+        {
+          "id": "way/1104698619",
+          "x": -0.62,
+          "z": -4.53,
+          "level": 1.092857142857143,
+          "bed": 0.642857142857143,
+          "bank": 1.2000000476837158
+        },
+        {
+          "id": "way/1104698619",
+          "x": -22.93,
+          "z": 9.9,
+          "level": 0.8071428571428572,
+          "bed": 0.35714285714285715,
+          "bank": 0.31139445304870605
+        },
+        {
+          "id": "way/1104698619",
+          "x": -41.02,
+          "z": 13.46,
+          "level": 0.5785714285714288,
+          "bed": 0.12857142857142884,
+          "bank": 0.16595321893692017
+        },
+        {
+          "id": "way/1104698619",
+          "x": -49.46,
+          "z": 17.48,
+          "level": 0.5500000000000002,
+          "bed": 0.10000000000000014,
+          "bank": -0.800000011920929
+        },
+        {
+          "id": "way/1104698619",
+          "x": -84.28,
+          "z": 42.3,
+          "level": 0,
+          "bed": -0.8,
+          "bank": -0.800000011920929
+        }
+      ]
+    },
+    {
+      "name": "aquatic vegetation covers both lake shore and canals",
+      "passed": true,
+      "detail": [
+        "lake",
+        "canal",
+        "pond"
+      ]
+    },
+    {
+      "name": "no artificial frame shoreline plants in open lake",
+      "passed": true,
+      "detail": {
+        "falseFrameShorePlants": 0
+      }
+    },
+    {
+      "name": "streetlights switch as one group",
+      "passed": true
+    },
+    {
+      "name": "residential light occupancy falls after midnight",
+      "passed": true,
+      "detail": {
+        "evening": 897,
+        "late": 29
+      }
+    },
+    {
+      "name": "night uses actual lamp fixtures and window panes",
+      "passed": true,
+      "detail": {
+        "lamps": 206,
+        "panes": 2128
+      }
+    },
+    {
+      "name": "time controls reach night",
+      "passed": true
+    },
+    {
+      "name": "time can run and pause",
+      "passed": true
+    },
+    {
+      "name": "day/night preserves all resident buildings",
+      "passed": true
+    },
+    {
+      "name": "no runtime or resource errors through all times",
+      "passed": true,
+      "detail": {
+        "errors": [],
+        "failed": [],
+        "endErrors": []
+      }
+    }
+  ],
+  "base": {
+    "ready": true,
+    "errors": [],
+    "world": "0916118d-a333-436f-8c06-bfdd814b935f",
+    "buildMs": 41746,
+    "buildings": 195,
+    "roadCompletion": {
+      "version": "2026-10-25-road-completion-1",
+      "addedRoads": 14,
+      "sourceIds": [
+        "way/1096745067",
+        "way/1096745068",
+        "way/1098579387",
+        "way/1100869380",
+        "way/1104698611",
+        "way/1104698612",
+        "way/1104698613",
+        "way/1104698614",
+        "way/1104698620",
+        "way/1104698621",
+        "way/1104698623",
+        "way/1104698624",
+        "way/1104698626",
+        "way/1104698627",
+        "way/1104698629",
+        "way/1104698630",
+        "way/1104698632",
+        "way/343437185",
+        "way/343437186",
+        "way/343437188"
+      ],
+      "terminals": [
+        {
+          "sourceId": "way/1100869380",
+          "point": [
+            396.33,
+            -287.03
+          ],
+          "status": "完整源线真实终点，未找到相邻源道；以8m自然收窄处理，不虚构连接"
+        }
+      ],
+      "policy": "补回3处旧图框伪断头；沿真实源邻接补全南北主路与西村支路。原始GIS文件只读，未重新编造交通联系。"
+    },
+    "roads": {
+      "grid": 0.2,
+      "columns": 776675,
+      "quads": 120636,
+      "chunks": 416,
+      "bridges": 10,
+      "bridgeOwnsSurface": true,
+      "widthTransitionMetres": 10
+    },
+    "water": {
+      "canals": 26,
+      "segments": 2289,
+      "profile": "display-shallow-graded",
+      "localBankToWaterLimit": 0.8,
+      "maxBankToWater": 0.8923886355932309
+    },
+    "waterSurfaces": {
+      "lakeQuads": 2314,
+      "riverQuads": 72928,
+      "triangles": 151338
+    },
+    "context": {
+      "landQuads": 74892,
+      "waterQuads": 71775,
+      "wallQuads": 22092,
+      "voxelContext": true,
+      "frameBlendMetres": 64,
+      "sharedWaterMesh": true,
+      "colorSpace": "THREE.Color(0x708e60) linear RGB",
+      "extent": {
+        "minX": -2600,
+        "maxX": 3600,
+        "minZ": -2800,
+        "maxZ": 2100
+      },
+      "source": "OSM lake / filtered DSM; out-of-source land is display continuation"
+    },
+    "riparian": {
+      "reeds": 2021,
+      "floatingLeaves": 508
+    },
+    "riparianTrees": {
+      "treesAdded": 573,
+      "candidates": 1725
+    },
+    "night": {
+      "version": "2026-10-25-day-night-2",
+      "hour": 13,
+      "running": false,
+      "lamps": 206,
+      "windowPanes": 2128,
+      "litWindows": 0,
+      "streetlightFactor": 0,
+      "realLocalLights": 4,
+      "poolTiles": 20699,
+      "fixtureDrawCalls": 5,
+      "haloInstances": 206,
+      "windowByKind": {
+        "residential": 1364,
+        "commerce": 30,
+        "school": 526,
+        "heritage": 193,
+        "transit": 15
+      },
+      "windowByMethod": {
+        "window-opening": 2100,
+        "emitted-pane": 28
+      },
+      "schedulePolicy": "路灯18:15前后统一渐亮、06:00渐灭；住宅共用建筑作息，再由房间固定种子错峰，商业、公交、学校采用不同作息；时刻为设计示意。",
+      "windowPolicy": "优先使用模型真实窗洞元数据，发光薄片置于凹窗板外表面、木格与窗框之后；旧类型只识别实际发出的薄窗板，不猜测实墙位置。",
+      "night": 0,
+      "label": "正午",
+      "litBuildings": 0,
+      "litWindowByKind": {},
+      "sunOffset": [
+        111.29218939408396,
+        473.30365488164347,
+        165
+      ],
+      "activeLocalLights": 0
+    },
+    "bridges": [
+      {
+        "id": "bridge-way/1104698621:0",
+        "top": 2,
+        "width": 6.8,
+        "points": [
+          [
+            -6.967506041743807,
+            13.382859157403583
+          ],
+          [
+            -21.472493958256194,
+            -3.4628591574035843
+          ]
+        ],
+        "sourceIds": [
+          "way/1104698621"
+        ],
+        "sourceRoadIds": [],
+        "exclusiveRoadSurface": true
+      },
+      {
+        "id": "bridge-way/1104698624:0",
+        "top": 2.2,
+        "width": 6.8,
+        "points": [
+          [
+            35.946245178860686,
+            64.21496099441114
+          ],
+          [
+            22.873754821139315,
+            48.165039005588845
+          ]
+        ],
+        "sourceIds": [
+          "way/1104698624"
+        ],
+        "sourceRoadIds": [],
+        "exclusiveRoadSurface": true
+      },
+      {
+        "id": "bridge-way/1104698627:0",
+        "top": 2.2,
+        "width": 6.8,
+        "points": [
+          [
+            67.10190074694543,
+            112.81041255613597
+          ],
+          [
+            57.43809925305458,
+            94.96958744386403
+          ]
+        ],
+        "sourceIds": [
+          "way/1104698627"
+        ],
+        "sourceRoadIds": [],
+        "exclusiveRoadSurface": true
+      },
+      {
+        "id": "chunzailou-garden::CZL-crooked-bridge",
+        "top": 7.6,
+        "width": 1.2,
+        "points": [
+          [
+            1108,
+            -295.54
+          ],
+          [
+            1109,
+            -300.54
+          ],
+          [
+            1113,
+            -301.54
+          ],
+          [
+            1113,
+            -305.54
+          ]
+        ],
+        "sourceIds": [
+          "way/1332791315"
+        ],
+        "sourceRoadIds": [],
+        "exclusiveRoadSurface": true
+      },
+      {
+        "id": "source-road-completion::way/1104698612:0",
+        "top": 2.6,
+        "width": 6,
+        "points": [
+          [
+            546.3338830364584,
+            -670.838618659508
+          ],
+          [
+            541.6210154962882,
+            -666.4466272071793
+          ]
+        ],
+        "sourceIds": [
+          "way/1104698612",
+          "way/1104698614"
+        ],
+        "sourceRoadIds": [
+          "road-completion::way/1104698612:0",
+          "road-completion::way/1104698614:0"
+        ],
+        "exclusiveRoadSurface": true
+      },
+      {
+        "id": "source-road-completion::way/1104698630:0",
+        "top": 4.4,
+        "width": 6.8,
+        "points": [
+          [
+            116.52,
+            291.68
+          ],
+          [
+            118.7,
+            282.74
+          ]
+        ],
+        "sourceIds": [
+          "way/1104698630"
+        ],
+        "sourceRoadIds": [
+          "road-completion::way/1104698630:0"
+        ],
+        "exclusiveRoadSurface": true
+      },
+      {
+        "id": "crossing-unified::way/343590975:0:0-water-network::way/1104624073:0-1",
+        "top": 5.2,
+        "width": 5.4,
+        "points": [
+          [
+            1254.5827718812702,
+            -487.63568357030925
+          ],
+          [
+            1247.8942739582076,
+            -486.4022724090848
+          ]
+        ],
+        "sourceIds": [
+          "way/343590975",
+          "way/1104624073"
+        ],
+        "sourceRoadIds": [],
+        "exclusiveRoadSurface": true
+      },
+      {
+        "id": "crossing-unified::way/1104691356:0:0-water-network::way/1104624073:0-4",
+        "top": 5.8,
+        "width": 6,
+        "points": [
+          [
+            1270.5072510037874,
+            -405.218673148495
+          ],
+          [
+            1277.5952932578978,
+            -398.8484073251807
+          ]
+        ],
+        "sourceIds": [
+          "way/1104691356",
+          "way/1104624073"
+        ],
+        "sourceRoadIds": [],
+        "exclusiveRoadSurface": true
+      },
+      {
+        "id": "crossing-unified::way/1104691356:0:0-water-network::way/1104624073:0-5",
+        "top": 6.2,
+        "width": 6,
+        "points": [
+          [
+            1284.8802141145525,
+            -382.11369748339473
+          ],
+          [
+            1285.4294706641267,
+            -372.69683848214345
+          ]
+        ],
+        "sourceIds": [
+          "way/1104691356",
+          "way/1104624073"
+        ],
+        "sourceRoadIds": [],
+        "exclusiveRoadSurface": true
+      },
+      {
+        "id": "crossing-unified::way/1104691356:0:0-water-network::way/1104624076:0-8",
+        "top": 6.6,
+        "width": 6,
+        "points": [
+          [
+            1285.6499091313726,
+            -366.2252357503333
+          ],
+          [
+            1284.7237160396262,
+            -359.45476424966665
+          ]
+        ],
+        "sourceIds": [
+          "way/1104691356",
+          "way/1104624076"
+        ],
+        "sourceRoadIds": [],
+        "exclusiveRoadSurface": true
+      }
+    ],
+    "landUse": {
+      "plots": [
+        {
+          "id": "settlement::yard-LX-009",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-011",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-012",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-013",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-017",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-018",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-023",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-028",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-034",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-042",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-044",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-050",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-063",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-064",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-069",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-071",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-073",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-077",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-078",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-081",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-082",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-084",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-085",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-091",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-107",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-108",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-LX-109",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-TC-57b9519a",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-TC-1cfb82f6",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-TC-eb75ac7c",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-TC-b432fcfe",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-TC-1030d001",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-TC-cc90c03b",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::yard-TC-f7c41654",
+          "kind": "courtyard",
+          "label": "宅前晒场与门庭"
+        },
+        {
+          "id": "settlement::allotment-444--450",
+          "kind": "allotment",
+          "label": "村旁菜畦（设计）"
+        },
+        {
+          "id": "settlement::allotment-1212--450",
+          "kind": "allotment",
+          "label": "村旁菜畦（设计）"
+        },
+        {
+          "id": "settlement::allotment-380--392",
+          "kind": "allotment",
+          "label": "村旁菜畦（设计）"
+        },
+        {
+          "id": "settlement::allotment-1212--392",
+          "kind": "allotment",
+          "label": "村旁菜畦（设计）"
+        },
+        {
+          "id": "settlement::allotment-380--334",
+          "kind": "allotment",
+          "label": "村旁菜畦（设计）"
+        },
+        {
+          "id": "settlement::allotment-956--276",
+          "kind": "allotment",
+          "label": "村旁菜畦（设计）"
+        },
+        {
+          "id": "settlement::orchard-380--218",
+          "kind": "orchard",
+          "label": "山麓果木园（设计）"
+        },
+        {
+          "id": "settlement::orchard-892--218",
+          "kind": "orchard",
+          "label": "山麓果木园（设计）"
+        },
+        {
+          "id": "settlement::orchard-892--160",
+          "kind": "orchard",
+          "label": "山麓果木园（设计）"
+        },
+        {
+          "id": "settlement::allotment-1020--160",
+          "kind": "allotment",
+          "label": "村旁菜畦（设计）"
+        },
+        {
+          "id": "settlement::orchard-956--102",
+          "kind": "orchard",
+          "label": "山麓果木园（设计）"
+        },
+        {
+          "id": "settlement::allotment-1020--102",
+          "kind": "allotment",
+          "label": "村旁菜畦（设计）"
+        },
+        {
+          "id": "settlement::orchard-1340-130",
+          "kind": "orchard",
+          "label": "山麓果木园（设计）"
+        },
+        {
+          "id": "settlement::orchard-956-188",
+          "kind": "orchard",
+          "label": "山麓果木园（设计）"
+        },
+        {
+          "id": "settlement::orchard-1340-304",
+          "kind": "orchard",
+          "label": "山麓果木园（设计）"
+        },
+        {
+          "id": "settlement::moli-entry-garden",
+          "kind": "garden",
+          "label": "校园入口树庭"
+        }
+      ],
+      "cropClumps": 2176
+    }
+  },
+  "geometry": {
+    "fields": [
+      {
+        "id": "dongshan-school::track",
+        "zoneId": "dongshan-school",
+        "width": 62,
+        "depth": 120
+      },
+      {
+        "id": "POI-moli-middle-activity",
+        "poiId": "moli-middle-school",
+        "zoneId": "moli-middle-school",
+        "width": 62,
+        "depth": 120
+      }
+    ],
+    "samples": [
+      {
+        "id": "way/1104698625",
+        "x": 152.57,
+        "z": 62.22,
+        "level": 1.9500000000000002,
+        "bed": 1.5000000000000002,
+        "bank": 2.200000047683716
+      },
+      {
+        "id": "way/1104698625",
+        "x": 68.68,
+        "z": 99.98,
+        "level": 1.1785714285714286,
+        "bed": 0.7285714285714286,
+        "bank": 0.7640053033828735
+      },
+      {
+        "id": "way/1104698625",
+        "x": 51.7,
+        "z": 110.35,
+        "level": 1.0071428571428573,
+        "bed": 0.5571428571428574,
+        "bank": 1.2000000476837158
+      },
+      {
+        "id": "way/1104698625",
+        "x": 26.32,
+        "z": 121.85,
+        "level": 0.7785714285714286,
+        "bed": 0.32857142857142857,
+        "bank": 1
+      },
+      {
+        "id": "way/1104698625",
+        "x": 15.68,
+        "z": 132.39,
+        "level": 0.6027801448657362,
+        "bed": 0.15278014486573616,
+        "bank": 0.800000011920929
+      },
+      {
+        "id": "way/1104698625",
+        "x": 11.69,
+        "z": 139.58,
+        "level": 0.40714848354976935,
+        "bed": -0.042851516450230664,
+        "bank": 0.800000011920929
+      },
+      {
+        "id": "way/1104698625",
+        "x": -12.33,
+        "z": 153.94,
+        "level": 0,
+        "bed": -0.8,
+        "bank": -0.800000011920929
+      },
+      {
+        "id": "way/1104698622",
+        "x": 93.89,
+        "z": 1.25,
+        "level": 1.6000000000000005,
+        "bed": 1.1500000000000006,
+        "bank": 2
+      },
+      {
+        "id": "way/1104698622",
+        "x": 71.8,
+        "z": 13.82,
+        "level": 1.3499999999999999,
+        "bed": 0.8999999999999999,
+        "bank": 1.600000023841858
+      },
+      {
+        "id": "way/1104698622",
+        "x": 16.32,
+        "z": 69.2,
+        "level": 1.0642857142857143,
+        "bed": 0.6142857142857143,
+        "bank": 1.399999976158142
+      },
+      {
+        "id": "way/1104698622",
+        "x": 10.96,
+        "z": 78.52,
+        "level": 0.9500000000000001,
+        "bed": 0.5,
+        "bank": 1.399999976158142
+      },
+      {
+        "id": "way/1104698622",
+        "x": -2.54,
+        "z": 90.9,
+        "level": 0.7785714285714286,
+        "bed": 0.32857142857142857,
+        "bank": 1.2000000476837158
+      },
+      {
+        "id": "way/1104698622",
+        "x": -43.22,
+        "z": 118.58,
+        "level": 0,
+        "bed": -0.8,
+        "bank": -0.800000011920929
+      },
+      {
+        "id": "way/1104698619",
+        "x": 57.6,
+        "z": -92.05,
+        "level": 1.7500000000000004,
+        "bed": 1.3000000000000005,
+        "bank": 2
+      },
+      {
+        "id": "way/1104698619",
+        "x": 34.09,
+        "z": -84.61,
+        "level": 1.6071428571428577,
+        "bed": 1.1571428571428577,
+        "bank": 1.1210540533065796
+      },
+      {
+        "id": "way/1104698619",
+        "x": 17.29,
+        "z": -82.27,
+        "level": 1.5500000000000005,
+        "bed": 1.1000000000000005,
+        "bank": 1.100000023841858
+      },
+      {
+        "id": "way/1104698619",
+        "x": 14.19,
+        "z": -79.85,
+        "level": 1.5500000000000005,
+        "bed": 1.1000000000000005,
+        "bank": 1.100000023841858
+      },
+      {
+        "id": "way/1104698619",
+        "x": 15.41,
+        "z": -65.65,
+        "level": 1.5214285714285718,
+        "bed": 1.0714285714285718,
+        "bank": 1.0294402837753296
+      },
+      {
+        "id": "way/1104698619",
+        "x": 10.92,
+        "z": -32.47,
+        "level": 1.3499999999999999,
+        "bed": 0.8999999999999999,
+        "bank": 0.8887555003166199
+      },
+      {
+        "id": "way/1104698619",
+        "x": -0.62,
+        "z": -4.53,
+        "level": 1.092857142857143,
+        "bed": 0.642857142857143,
+        "bank": 1.2000000476837158
+      },
+      {
+        "id": "way/1104698619",
+        "x": -22.93,
+        "z": 9.9,
+        "level": 0.8071428571428572,
+        "bed": 0.35714285714285715,
+        "bank": 0.31139445304870605
+      },
+      {
+        "id": "way/1104698619",
+        "x": -41.02,
+        "z": 13.46,
+        "level": 0.5785714285714288,
+        "bed": 0.12857142857142884,
+        "bank": 0.16595321893692017
+      },
+      {
+        "id": "way/1104698619",
+        "x": -49.46,
+        "z": 17.48,
+        "level": 0.5500000000000002,
+        "bed": 0.10000000000000014,
+        "bank": -0.800000011920929
+      },
+      {
+        "id": "way/1104698619",
+        "x": -84.28,
+        "z": 42.3,
+        "level": 0,
+        "bed": -0.8,
+        "bank": -0.800000011920929
+      }
+    ],
+    "allTaggedBridgesHaveDecks": true,
+    "finiteAssets": true,
+    "waterPlantKinds": [
+      "lake",
+      "canal",
+      "pond"
+    ],
+    "falseFrameShorePlants": 0,
+    "riparianTrees": 573
+  },
+  "shots": [
+    {
+      "name": "landscape-street-day",
+      "camera": {
+        "position": [
+          151.61965211904678,
+          53.93125436714842,
+          138.67686189968566
+        ],
+        "target": [
+          184,
+          5,
+          34
+        ],
+        "fov": 45,
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1,
+        "yaw": -0.3,
+        "pitch": 0.42,
+        "distance": 120
+      },
+      "night": {
+        "version": "2026-10-25-day-night-2",
+        "hour": 13,
+        "running": false,
+        "lamps": 206,
+        "windowPanes": 2128,
+        "litWindows": 0,
+        "streetlightFactor": 0,
+        "realLocalLights": 4,
+        "poolTiles": 20699,
+        "fixtureDrawCalls": 5,
+        "haloInstances": 206,
+        "windowByKind": {
+          "residential": 1364,
+          "commerce": 30,
+          "school": 526,
+          "heritage": 193,
+          "transit": 15
+        },
+        "windowByMethod": {
+          "window-opening": 2100,
+          "emitted-pane": 28
+        },
+        "schedulePolicy": "路灯18:15前后统一渐亮、06:00渐灭；住宅共用建筑作息，再由房间固定种子错峰，商业、公交、学校采用不同作息；时刻为设计示意。",
+        "windowPolicy": "优先使用模型真实窗洞元数据，发光薄片置于凹窗板外表面、木格与窗框之后；旧类型只识别实际发出的薄窗板，不猜测实墙位置。",
+        "night": 0,
+        "label": "正午",
+        "litBuildings": 0,
+        "litWindowByKind": {},
+        "sunOffset": [
+          111.29218939408396,
+          473.30365488164347,
+          165
+        ],
+        "activeLocalLights": 0
+      },
+      "world": "0916118d-a333-436f-8c06-bfdd814b935f",
+      "render": {
+        "drawCalls": 396,
+        "triangles": 4862008,
+        "geometries": 1004,
+        "textures": 3
+      }
+    },
+    {
+      "name": "landscape-street-night",
+      "camera": {
+        "position": [
+          151.61965211904678,
+          53.93125436714842,
+          138.67686189968566
+        ],
+        "target": [
+          184,
+          5,
+          34
+        ],
+        "fov": 45,
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1,
+        "yaw": -0.3,
+        "pitch": 0.42,
+        "distance": 120
+      },
+      "night": {
+        "version": "2026-10-25-day-night-2",
+        "hour": 20.5,
+        "running": false,
+        "lamps": 206,
+        "windowPanes": 2128,
+        "litWindows": 897,
+        "streetlightFactor": 1,
+        "realLocalLights": 4,
+        "poolTiles": 20699,
+        "fixtureDrawCalls": 5,
+        "haloInstances": 206,
+        "windowByKind": {
+          "residential": 1364,
+          "commerce": 30,
+          "school": 526,
+          "heritage": 193,
+          "transit": 15
+        },
+        "windowByMethod": {
+          "window-opening": 2100,
+          "emitted-pane": 28
+        },
+        "schedulePolicy": "路灯18:15前后统一渐亮、06:00渐灭；住宅共用建筑作息，再由房间固定种子错峰，商业、公交、学校采用不同作息；时刻为设计示意。",
+        "windowPolicy": "优先使用模型真实窗洞元数据，发光薄片置于凹窗板外表面、木格与窗框之后；旧类型只识别实际发出的薄窗板，不猜测实墙位置。",
+        "night": 1,
+        "label": "夜晚",
+        "litBuildings": 128,
+        "litWindowByKind": {
+          "residential": 732,
+          "commerce": 26,
+          "school": 15,
+          "heritage": 115,
+          "transit": 9
+        },
+        "sunOffset": [
+          341.1419363252312,
+          18,
+          165
+        ],
+        "activeLocalLights": 4
+      },
+      "world": "0916118d-a333-436f-8c06-bfdd814b935f",
+      "render": {
+        "drawCalls": 399,
+        "triangles": 4903818,
+        "geometries": 1007,
+        "textures": 3
+      }
+    },
+    {
+      "name": "landscape-street-late",
+      "camera": {
+        "position": [
+          151.61965211904678,
+          53.93125436714842,
+          138.67686189968566
+        ],
+        "target": [
+          184,
+          5,
+          34
+        ],
+        "fov": 45,
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1,
+        "yaw": -0.3,
+        "pitch": 0.42,
+        "distance": 120
+      },
+      "night": {
+        "version": "2026-10-25-day-night-2",
+        "hour": 3,
+        "running": false,
+        "lamps": 206,
+        "windowPanes": 2128,
+        "litWindows": 29,
+        "streetlightFactor": 1,
+        "realLocalLights": 4,
+        "poolTiles": 20699,
+        "fixtureDrawCalls": 5,
+        "haloInstances": 206,
+        "windowByKind": {
+          "residential": 1364,
+          "commerce": 30,
+          "school": 526,
+          "heritage": 193,
+          "transit": 15
+        },
+        "windowByMethod": {
+          "window-opening": 2100,
+          "emitted-pane": 28
+        },
+        "schedulePolicy": "路灯18:15前后统一渐亮、06:00渐灭；住宅共用建筑作息，再由房间固定种子错峰，商业、公交、学校采用不同作息；时刻为设计示意。",
+        "windowPolicy": "优先使用模型真实窗洞元数据，发光薄片置于凹窗板外表面、木格与窗框之后；旧类型只识别实际发出的薄窗板，不猜测实墙位置。",
+        "night": 1,
+        "label": "深夜",
+        "litBuildings": 5,
+        "litWindowByKind": {
+          "residential": 20,
+          "heritage": 9
+        },
+        "sunOffset": [
+          -304.05591591021545,
+          18,
+          165
+        ],
+        "activeLocalLights": 4
+      },
+      "world": "0916118d-a333-436f-8c06-bfdd814b935f",
+      "render": {
+        "drawCalls": 399,
+        "triangles": 4903818,
+        "geometries": 1007,
+        "textures": 3
+      }
+    },
+    {
+      "name": "landscape-bridge",
+      "camera": {
+        "position": [
+          2.2541920397870765,
+          47.73943317962641,
+          29.040259735943103
+        ],
+        "target": [
+          -14.22,
+          2.3,
+          4.959999999999999
+        ],
+        "fov": 45,
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1,
+        "yaw": 0.6,
+        "pitch": 1,
+        "distance": 54
+      },
+      "night": {
+        "version": "2026-10-25-day-night-2",
+        "hour": 13,
+        "running": false,
+        "lamps": 206,
+        "windowPanes": 2128,
+        "litWindows": 0,
+        "streetlightFactor": 0,
+        "realLocalLights": 4,
+        "poolTiles": 20699,
+        "fixtureDrawCalls": 5,
+        "haloInstances": 206,
+        "windowByKind": {
+          "residential": 1364,
+          "commerce": 30,
+          "school": 526,
+          "heritage": 193,
+          "transit": 15
+        },
+        "windowByMethod": {
+          "window-opening": 2100,
+          "emitted-pane": 28
+        },
+        "schedulePolicy": "路灯18:15前后统一渐亮、06:00渐灭；住宅共用建筑作息，再由房间固定种子错峰，商业、公交、学校采用不同作息；时刻为设计示意。",
+        "windowPolicy": "优先使用模型真实窗洞元数据，发光薄片置于凹窗板外表面、木格与窗框之后；旧类型只识别实际发出的薄窗板，不猜测实墙位置。",
+        "night": 0,
+        "label": "正午",
+        "litBuildings": 0,
+        "litWindowByKind": {},
+        "sunOffset": [
+          111.29218939408396,
+          473.30365488164347,
+          165
+        ],
+        "activeLocalLights": 0
+      },
+      "world": "0916118d-a333-436f-8c06-bfdd814b935f",
+      "render": {
+        "drawCalls": 43,
+        "triangles": 1073666,
+        "geometries": 1009,
+        "textures": 3
+      }
+    },
+    {
+      "name": "landscape-wet-shore",
+      "camera": {
+        "position": [
+          -98.95359034244436,
+          38.60836506364634,
+          107.11266070460113
+        ],
+        "target": [
+          -35,
+          3,
+          45
+        ],
+        "fov": 45,
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1,
+        "yaw": -0.8,
+        "pitch": 0.38,
+        "distance": 96
+      },
+      "night": {
+        "version": "2026-10-25-day-night-2",
+        "hour": 15,
+        "running": false,
+        "lamps": 206,
+        "windowPanes": 2128,
+        "litWindows": 0,
+        "streetlightFactor": 0,
+        "realLocalLights": 4,
+        "poolTiles": 20699,
+        "fixtureDrawCalls": 5,
+        "haloInstances": 206,
+        "windowByKind": {
+          "residential": 1364,
+          "commerce": 30,
+          "school": 526,
+          "heritage": 193,
+          "transit": 15
+        },
+        "windowByMethod": {
+          "window-opening": 2100,
+          "emitted-pane": 28
+        },
+        "schedulePolicy": "路灯18:15前后统一渐亮、06:00渐灭；住宅共用建筑作息，再由房间固定种子错峰，商业、公交、学校采用不同作息；时刻为设计示意。",
+        "windowPolicy": "优先使用模型真实窗洞元数据，发光薄片置于凹窗板外表面、木格与窗框之后；旧类型只识别实际发出的薄窗板，不猜测实墙位置。",
+        "night": 0,
+        "label": "午后",
+        "litBuildings": 0,
+        "litWindowByKind": {},
+        "sunOffset": [
+          304.0559159102154,
+          346.4823227814083,
+          165
+        ],
+        "activeLocalLights": 0
+      },
+      "world": "0916118d-a333-436f-8c06-bfdd814b935f",
+      "render": {
+        "drawCalls": 669,
+        "triangles": 6998144,
+        "geometries": 1011,
+        "textures": 3
+      }
+    },
+    {
+      "name": "landscape-water-network",
+      "camera": {
+        "position": [
+          1392.8455864899752,
+          283.16441836961917,
+          -160.43710411117095
+        ],
+        "target": [
+          1270,
+          9,
+          -340
+        ],
+        "fov": 45,
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1,
+        "yaw": 0.6,
+        "pitch": 0.9,
+        "distance": 350
+      },
+      "night": {
+        "version": "2026-10-25-day-night-2",
+        "hour": 13,
+        "running": false,
+        "lamps": 206,
+        "windowPanes": 2128,
+        "litWindows": 0,
+        "streetlightFactor": 0,
+        "realLocalLights": 4,
+        "poolTiles": 20699,
+        "fixtureDrawCalls": 5,
+        "haloInstances": 206,
+        "windowByKind": {
+          "residential": 1364,
+          "commerce": 30,
+          "school": 526,
+          "heritage": 193,
+          "transit": 15
+        },
+        "windowByMethod": {
+          "window-opening": 2100,
+          "emitted-pane": 28
+        },
+        "schedulePolicy": "路灯18:15前后统一渐亮、06:00渐灭；住宅共用建筑作息，再由房间固定种子错峰，商业、公交、学校采用不同作息；时刻为设计示意。",
+        "windowPolicy": "优先使用模型真实窗洞元数据，发光薄片置于凹窗板外表面、木格与窗框之后；旧类型只识别实际发出的薄窗板，不猜测实墙位置。",
+        "night": 0,
+        "label": "正午",
+        "litBuildings": 0,
+        "litWindowByKind": {},
+        "sunOffset": [
+          111.29218939408396,
+          473.30365488164347,
+          165
+        ],
+        "activeLocalLights": 0
+      },
+      "world": "0916118d-a333-436f-8c06-bfdd814b935f",
+      "render": {
+        "drawCalls": 220,
+        "triangles": 2311804,
+        "geometries": 1011,
+        "textures": 3
+      }
+    },
+    {
+      "name": "landscape-house-day",
+      "camera": {
+        "position": [
+          50.51845550238784,
+          15.829767853130903,
+          158.23944833820576
+        ],
+        "target": [
+          56.3,
+          4.6,
+          122.4
+        ],
+        "fov": 45,
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1,
+        "yaw": -0.15993999999999997,
+        "pitch": 0.3,
+        "distance": 38
+      },
+      "night": {
+        "version": "2026-10-25-day-night-2",
+        "hour": 13,
+        "running": false,
+        "lamps": 206,
+        "windowPanes": 2128,
+        "litWindows": 0,
+        "streetlightFactor": 0,
+        "realLocalLights": 4,
+        "poolTiles": 20699,
+        "fixtureDrawCalls": 5,
+        "haloInstances": 206,
+        "windowByKind": {
+          "residential": 1364,
+          "commerce": 30,
+          "school": 526,
+          "heritage": 193,
+          "transit": 15
+        },
+        "windowByMethod": {
+          "window-opening": 2100,
+          "emitted-pane": 28
+        },
+        "schedulePolicy": "路灯18:15前后统一渐亮、06:00渐灭；住宅共用建筑作息，再由房间固定种子错峰，商业、公交、学校采用不同作息；时刻为设计示意。",
+        "windowPolicy": "优先使用模型真实窗洞元数据，发光薄片置于凹窗板外表面、木格与窗框之后；旧类型只识别实际发出的薄窗板，不猜测实墙位置。",
+        "night": 0,
+        "label": "正午",
+        "litBuildings": 0,
+        "litWindowByKind": {},
+        "sunOffset": [
+          111.29218939408396,
+          473.30365488164347,
+          165
+        ],
+        "activeLocalLights": 0
+      },
+      "world": "0916118d-a333-436f-8c06-bfdd814b935f",
+      "render": {
+        "drawCalls": 401,
+        "triangles": 4622440,
+        "geometries": 1011,
+        "textures": 3
+      }
+    },
+    {
+      "name": "landscape-house-night",
+      "camera": {
+        "position": [
+          50.51845550238784,
+          15.829767853130903,
+          158.23944833820576
+        ],
+        "target": [
+          56.3,
+          4.6,
+          122.4
+        ],
+        "fov": 45,
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1,
+        "yaw": -0.15993999999999997,
+        "pitch": 0.3,
+        "distance": 38
+      },
+      "night": {
+        "version": "2026-10-25-day-night-2",
+        "hour": 20.5,
+        "running": false,
+        "lamps": 206,
+        "windowPanes": 2128,
+        "litWindows": 897,
+        "streetlightFactor": 1,
+        "realLocalLights": 4,
+        "poolTiles": 20699,
+        "fixtureDrawCalls": 5,
+        "haloInstances": 206,
+        "windowByKind": {
+          "residential": 1364,
+          "commerce": 30,
+          "school": 526,
+          "heritage": 193,
+          "transit": 15
+        },
+        "windowByMethod": {
+          "window-opening": 2100,
+          "emitted-pane": 28
+        },
+        "schedulePolicy": "路灯18:15前后统一渐亮、06:00渐灭；住宅共用建筑作息，再由房间固定种子错峰，商业、公交、学校采用不同作息；时刻为设计示意。",
+        "windowPolicy": "优先使用模型真实窗洞元数据，发光薄片置于凹窗板外表面、木格与窗框之后；旧类型只识别实际发出的薄窗板，不猜测实墙位置。",
+        "night": 1,
+        "label": "夜晚",
+        "litBuildings": 128,
+        "litWindowByKind": {
+          "residential": 732,
+          "commerce": 26,
+          "school": 15,
+          "heritage": 115,
+          "transit": 9
+        },
+        "sunOffset": [
+          341.1419363252312,
+          18,
+          165
+        ],
+        "activeLocalLights": 4
+      },
+      "world": "0916118d-a333-436f-8c06-bfdd814b935f",
+      "render": {
+        "drawCalls": 404,
+        "triangles": 4664250,
+        "geometries": 1011,
+        "textures": 3
+      }
+    },
+    {
+      "name": "landscape-school",
+      "camera": {
+        "position": [
+          1189.0847958812687,
+          182.57868136138785,
+          -343.6603229418495
+        ],
+        "target": [
+          1090,
+          14,
+          -474
+        ],
+        "fov": 45,
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1,
+        "yaw": 0.65,
+        "pitch": 0.8,
+        "distance": 235
+      },
+      "night": {
+        "version": "2026-10-25-day-night-2",
+        "hour": 13,
+        "running": false,
+        "lamps": 206,
+        "windowPanes": 2128,
+        "litWindows": 0,
+        "streetlightFactor": 0,
+        "realLocalLights": 4,
+        "poolTiles": 20699,
+        "fixtureDrawCalls": 5,
+        "haloInstances": 206,
+        "windowByKind": {
+          "residential": 1364,
+          "commerce": 30,
+          "school": 526,
+          "heritage": 193,
+          "transit": 15
+        },
+        "windowByMethod": {
+          "window-opening": 2100,
+          "emitted-pane": 28
+        },
+        "schedulePolicy": "路灯18:15前后统一渐亮、06:00渐灭；住宅共用建筑作息，再由房间固定种子错峰，商业、公交、学校采用不同作息；时刻为设计示意。",
+        "windowPolicy": "优先使用模型真实窗洞元数据，发光薄片置于凹窗板外表面、木格与窗框之后；旧类型只识别实际发出的薄窗板，不猜测实墙位置。",
+        "night": 0,
+        "label": "正午",
+        "litBuildings": 0,
+        "litWindowByKind": {},
+        "sunOffset": [
+          111.29218939408396,
+          473.30365488164347,
+          165
+        ],
+        "activeLocalLights": 0
+      },
+      "world": "0916118d-a333-436f-8c06-bfdd814b935f",
+      "render": {
+        "drawCalls": 155,
+        "triangles": 2291388,
+        "geometries": 1013,
+        "textures": 3
+      }
+    },
+    {
+      "name": "landscape-mainland",
+      "camera": {
+        "position": [
+          252.22212027841016,
+          2508.0199959388574,
+          1113.425072515988
+        ],
+        "target": [
+          575,
+          45,
+          -330
+        ],
+        "fov": 45,
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1,
+        "yaw": -0.22,
+        "pitch": 1.03,
+        "distance": 2873
+      },
+      "night": {
+        "version": "2026-10-25-day-night-2",
+        "hour": 13,
+        "running": false,
+        "lamps": 206,
+        "windowPanes": 2128,
+        "litWindows": 0,
+        "streetlightFactor": 0,
+        "realLocalLights": 4,
+        "poolTiles": 20699,
+        "fixtureDrawCalls": 5,
+        "haloInstances": 206,
+        "windowByKind": {
+          "residential": 1364,
+          "commerce": 30,
+          "school": 526,
+          "heritage": 193,
+          "transit": 15
+        },
+        "windowByMethod": {
+          "window-opening": 2100,
+          "emitted-pane": 28
+        },
+        "schedulePolicy": "路灯18:15前后统一渐亮、06:00渐灭；住宅共用建筑作息，再由房间固定种子错峰，商业、公交、学校采用不同作息；时刻为设计示意。",
+        "windowPolicy": "优先使用模型真实窗洞元数据，发光薄片置于凹窗板外表面、木格与窗框之后；旧类型只识别实际发出的薄窗板，不猜测实墙位置。",
+        "night": 0,
+        "label": "正午",
+        "litBuildings": 0,
+        "litWindowByKind": {},
+        "sunOffset": [
+          111.29218939408396,
+          473.30365488164347,
+          165
+        ],
+        "activeLocalLights": 0
+      },
+      "world": "0916118d-a333-436f-8c06-bfdd814b935f",
+      "render": {
+        "drawCalls": 933,
+        "triangles": 10026986,
+        "geometries": 1013,
+        "textures": 3
+      }
+    },
+    {
+      "name": "landscape-mainland-night",
+      "camera": {
+        "position": [
+          252.22212027841016,
+          2508.0199959388574,
+          1113.425072515988
+        ],
+        "target": [
+          575,
+          45,
+          -330
+        ],
+        "fov": 45,
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1,
+        "yaw": -0.22,
+        "pitch": 1.03,
+        "distance": 2873
+      },
+      "night": {
+        "version": "2026-10-25-day-night-2",
+        "hour": 20.5,
+        "running": false,
+        "lamps": 206,
+        "windowPanes": 2128,
+        "litWindows": 897,
+        "streetlightFactor": 1,
+        "realLocalLights": 4,
+        "poolTiles": 20699,
+        "fixtureDrawCalls": 5,
+        "haloInstances": 206,
+        "windowByKind": {
+          "residential": 1364,
+          "commerce": 30,
+          "school": 526,
+          "heritage": 193,
+          "transit": 15
+        },
+        "windowByMethod": {
+          "window-opening": 2100,
+          "emitted-pane": 28
+        },
+        "schedulePolicy": "路灯18:15前后统一渐亮、06:00渐灭；住宅共用建筑作息，再由房间固定种子错峰，商业、公交、学校采用不同作息；时刻为设计示意。",
+        "windowPolicy": "优先使用模型真实窗洞元数据，发光薄片置于凹窗板外表面、木格与窗框之后；旧类型只识别实际发出的薄窗板，不猜测实墙位置。",
+        "night": 1,
+        "label": "夜晚",
+        "litBuildings": 128,
+        "litWindowByKind": {
+          "residential": 732,
+          "commerce": 26,
+          "school": 15,
+          "heritage": 115,
+          "transit": 9
+        },
+        "sunOffset": [
+          341.1419363252312,
+          18,
+          165
+        ],
+        "activeLocalLights": 0
+      },
+      "world": "0916118d-a333-436f-8c06-bfdd814b935f",
+      "render": {
+        "drawCalls": 936,
+        "triangles": 10068796,
+        "geometries": 1013,
+        "textures": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,3658 @@
+{
+  "date": "2026-10-24",
+  "passed": true,
+  "checks": [
+    {
+      "name": "all scene JavaScript parses",
+      "passed": true,
+      "detail": {
+        "files": 18
+      }
+    },
+    {
+      "name": "all local HTML resources exist",
+      "passed": true,
+      "detail": {
+        "references": 81,
+        "missing": []
+      }
+    },
+    {
+      "name": "eight places and all new constructed assets are resident",
+      "passed": true
+    },
+    {
+      "name": "all new types use dedicated architecture",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "all new geometry bounds and heights are finite",
+      "passed": true
+    },
+    {
+      "name": "new hardscape excludes grass and trees",
+      "passed": true,
+      "detail": {
+        "grass": [],
+        "trees": []
+      }
+    },
+    {
+      "name": "replaced generic houses removed",
+      "passed": true
+    },
+    {
+      "name": "three original content areas retained",
+      "passed": true
+    },
+    {
+      "name": "layout collision audit",
+      "passed": true,
+      "detail": {
+        "conflictCount": 0
+      }
+    },
+    {
+      "name": "106 original source files unchanged",
+      "passed": true
+    },
+    {
+      "name": "three unlocated places retain null geographic coordinates",
+      "passed": true
+    },
+    {
+      "name": "all sixteen POI navigation controls enabled",
+      "passed": true,
+      "detail": {
+        "enabled": 16
+      }
+    },
+    {
+      "name": "navigate moli-middle-school",
+      "passed": true
+    },
+    {
+      "name": "navigate moli-primary-school",
+      "passed": true
+    },
+    {
+      "name": "navigate dongshan-bus-terminal",
+      "passed": true
+    },
+    {
+      "name": "navigate fahai-temple",
+      "passed": true
+    },
+    {
+      "name": "navigate moli-viewing-pavilion",
+      "passed": true
+    },
+    {
+      "name": "navigate huihetang",
+      "passed": true
+    },
+    {
+      "name": "navigate zishi-street",
+      "passed": true
+    },
+    {
+      "name": "navigate hanshan-port",
+      "passed": true
+    },
+    {
+      "name": "evidence dialog includes eight places and position cautions",
+      "passed": true
+    },
+    {
+      "name": "geographic audit reflects all eight added places",
+      "passed": true
+    },
+    {
+      "name": "mobile menu stays within viewport",
+      "passed": true,
+      "detail": {
+        "left": 27,
+        "right": 367,
+        "width": 390,
+        "bodyOverflow": false,
+        "items": 8
+      }
+    },
+    {
+      "name": "navigation creates no additional network requests",
+      "passed": true,
+      "detail": {
+        "initial": 17,
+        "final": 17
+      }
+    },
+    {
+      "name": "offline local resources only",
+      "passed": true
+    },
+    {
+      "name": "no runtime or resource errors",
+      "passed": true,
+      "detail": {
+        "errors": [],
+        "failed": [],
+        "runtimeErrors": []
+      }
+    }
+  ],
+  "snapshot": {
+    "world": "53585a5d-ab3b-4765-9c7b-bbe26487ca6a",
+    "ids": "LX-001|LX-002|LX-003|LX-004|LX-005|LX-006|LX-007|LX-008|LX-009|LX-010|LX-011|LX-012|LX-013|LX-014|LX-015|LX-016|LX-017|LX-018|LX-019|LX-020|LX-022|LX-023|LX-024|LX-025|LX-026|LX-027|LX-028|LX-029|LX-030|LX-031|LX-032|LX-033|LX-034|LX-035|LX-036|LX-037|LX-038|LX-039|LX-040|LX-041|LX-042|LX-044|LX-046|LX-047|LX-048|LX-049|LX-050|LX-052|LX-053|LX-055|LX-056|LX-057|LX-059|LX-060|LX-061|LX-062|LX-063|LX-064|LX-065|LX-066|LX-067|LX-068|LX-069|LX-070|LX-071|LX-072|LX-073|LX-074|LX-075|LX-076|LX-077|LX-078|LX-079|LX-080|LX-081|LX-082|LX-083|LX-084|LX-085|LX-086|LX-087|LX-088|LX-089|LX-091|LX-092|LX-094|LX-095|LX-096|LX-097|LX-099|LX-100|LX-103|LX-105|LX-106|LX-107|LX-108|LX-109|LX-110|LX-111|LX-112|LX-113|DSZX-0|DSZX-1|DSZX-2|DSZX-3|DSZX-4|DSZX-6|DSZX-7|DSZX-gate|CZL-hall-0|CZL-hall-1|CZL-hall-2|CZL-wing--15.6|CZL-wing-9.6|CZL-gate|CZL-north-gallery|CZL-pavilion|CZL-context-7|CZL-context-9|TC-3e27c83c|TC-c8d1ae05|TC-9f2f7b2d|TC-57b9519a|TC-0209c19f|TC-b5899c41|TC-23d2c33f|TC-1cfb82f6|TC-e336e08f|TC-eb75ac7c|TC-4133d6ab|TC-b432fcfe|TC-1030d001|TC-5b12742b|TC-f83b8aa5|TC-cc90c03b|TC-0081fd50|TC-bec21ee8|TC-9e12efb9|TC-51bc45c6|TC-e3edc022|TC-004ed98c|TC-efc75782|TC-1ff412cf|TC-b2c32d8d|TC-b08f2468|TC-7fac4193|TC-f7c41654|TC-a57ff73a|TC-176cabb7|TC-9c2d83c4|TC-9d3bbc1e|TC-e8663935|TC-5e5c4674|TC-27854f2f|TC-6c33ff49|TC-afd3a1dc|POI-moli-middle-teaching-1|POI-moli-middle-teaching-2|POI-moli-middle-gate|POI-moli-primary-block-1|POI-moli-primary-block-2|POI-moli-primary-gate|POI-bus-station|POI-bus-shelter|POI-bus-1|POI-bus-2|POI-bus-3|POI-fahai-hall|POI-fahai-gate|POI-moli-pavilion|POI-huihe-1-1|POI-huihe-1-2|POI-huihe-1-3|POI-huihe-1-4|POI-huihe-1-5|POI-huihe-2-1|POI-huihe-2-2|POI-huihe-2-3|POI-huihe-2-4|POI-huihe-2-5|POI-huihe-3-1|POI-huihe-3-2|POI-huihe-3-3|POI-huihe-3-4|POI-huihe-3-5|POI-huihe-gate|POI-zishi-arch-1|POI-zishi-arch-2|POI-zishi-arch-3|POI-hanshan-quay--1|POI-hanshan-quay-1|POI-hanshan-steps|chunzailou-garden::CZL-rock-1|chunzailou-garden::CZL-rock-2|chunzailou-garden::CZL-rock-3",
+    "count": 195,
+    "generatedMs": 18390
+  },
+  "geometry": {
+    "groundViolations": [],
+    "treeViolations": [],
+    "unsupported": [],
+    "finite": true,
+    "heights": [
+      {
+        "id": "POI-moli-middle-teaching-1",
+        "baseY": 10.2,
+        "groundAt": 10.199999809265137,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-moli-middle-teaching-2",
+        "baseY": 10.2,
+        "groundAt": 10.199999809265137,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-moli-middle-gate",
+        "baseY": 10.2,
+        "groundAt": 10.199999809265137,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-moli-primary-block-1",
+        "baseY": 5.4,
+        "groundAt": 5.400000095367432,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-moli-primary-block-2",
+        "baseY": 5.4,
+        "groundAt": 5.400000095367432,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-moli-primary-gate",
+        "baseY": 5.4,
+        "groundAt": 5.400000095367432,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-bus-station",
+        "baseY": 5.6,
+        "groundAt": 5.599999904632568,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-bus-shelter",
+        "baseY": 5.6,
+        "groundAt": 5.599999904632568,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-bus-1",
+        "baseY": 5.6,
+        "groundAt": 5.599999904632568,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-bus-2",
+        "baseY": 5.6,
+        "groundAt": 5.599999904632568,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-bus-3",
+        "baseY": 5.6,
+        "groundAt": 5.599999904632568,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-fahai-hall",
+        "baseY": 89.2,
+        "groundAt": 89.19999694824219,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-fahai-gate",
+        "baseY": 89.2,
+        "groundAt": 89.19999694824219,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-moli-pavilion",
+        "baseY": 217.8,
+        "groundAt": 217.8000030517578,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-huihe-1-1",
+        "baseY": 3,
+        "groundAt": 3,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-huihe-1-2",
+        "baseY": 3,
+        "groundAt": 3,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-huihe-1-3",
+        "baseY": 3,
+        "groundAt": 3,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-huihe-1-4",
+        "baseY": 3,
+        "groundAt": 3,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-huihe-1-5",
+        "baseY": 3,
+        "groundAt": 3,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-huihe-2-1",
+        "baseY": 3,
+        "groundAt": 3,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-huihe-2-2",
+        "baseY": 3,
+        "groundAt": 3,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-huihe-2-3",
+        "baseY": 3,
+        "groundAt": 3,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-huihe-2-4",
+        "baseY": 3,
+        "groundAt": 3,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-huihe-2-5",
+        "baseY": 3,
+        "groundAt": 3,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-huihe-3-1",
+        "baseY": 3,
+        "groundAt": 3,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-huihe-3-2",
+        "baseY": 3,
+        "groundAt": 3,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-huihe-3-3",
+        "baseY": 3,
+        "groundAt": 3,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-huihe-3-4",
+        "baseY": 3,
+        "groundAt": 3,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-huihe-3-5",
+        "baseY": 3,
+        "groundAt": 3,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-huihe-gate",
+        "baseY": 3,
+        "groundAt": 3,
+        "skipTerrainPad": false
+      },
+      {
+        "id": "POI-zishi-arch-1",
+        "baseY": 3,
+        "groundAt": 3,
+        "skipTerrainPad": true
+      },
+      {
+        "id": "POI-zishi-arch-2",
+        "baseY": 2.6,
+        "groundAt": 2.5999999046325684,
+        "skipTerrainPad": true
+      },
+      {
+        "id": "POI-zishi-arch-3",
+        "baseY": 2.8,
+        "groundAt": 2.799999952316284,
+        "skipTerrainPad": true
+      },
+      {
+        "id": "POI-hanshan-quay--1",
+        "baseY": 0.8,
+        "groundAt": 1.600000023841858,
+        "skipTerrainPad": true
+      },
+      {
+        "id": "POI-hanshan-quay-1",
+        "baseY": 0.8,
+        "groundAt": 1.600000023841858,
+        "skipTerrainPad": true
+      },
+      {
+        "id": "POI-hanshan-steps",
+        "baseY": 1.2,
+        "groundAt": 1.600000023841858,
+        "skipTerrainPad": true
+      }
+    ],
+    "counts": [
+      {
+        "id": "moli-middle-school",
+        "assets": 3,
+        "objects": 3,
+        "sourceWgs84": [
+          120.397304905,
+          31.08426756
+        ],
+        "placementStatus": "source-parcel-representative"
+      },
+      {
+        "id": "moli-primary-school",
+        "assets": 3,
+        "objects": 3,
+        "sourceWgs84": [
+          120.4017323,
+          31.080852189
+        ],
+        "placementStatus": "source-parcel-representative"
+      },
+      {
+        "id": "dongshan-bus-terminal",
+        "assets": 5,
+        "objects": 5,
+        "sourceWgs84": [
+          120.405613266,
+          31.084840747
+        ],
+        "placementStatus": "source-parcel-representative"
+      },
+      {
+        "id": "fahai-temple",
+        "assets": 2,
+        "objects": 2,
+        "sourceWgs84": [
+          120.3918743,
+          31.0950032
+        ],
+        "placementStatus": "candidate-location-conflict"
+      },
+      {
+        "id": "moli-viewing-pavilion",
+        "assets": 1,
+        "objects": 1,
+        "sourceWgs84": [
+          120.3872325,
+          31.0971525
+        ],
+        "placementStatus": "candidate-identity"
+      },
+      {
+        "id": "huihetang",
+        "assets": 16,
+        "objects": 16,
+        "sourceWgs84": null,
+        "placementStatus": "literature-relative-schematic"
+      },
+      {
+        "id": "zishi-street",
+        "assets": 3,
+        "objects": 3,
+        "sourceWgs84": null,
+        "placementStatus": "literature-relative-schematic"
+      },
+      {
+        "id": "hanshan-port",
+        "assets": 3,
+        "objects": 3,
+        "sourceWgs84": null,
+        "placementStatus": "literature-relative-schematic"
+      }
+    ],
+    "poiAssets": [
+      {
+        "id": "POI-moli-middle-teaching-1",
+        "poiId": "moli-middle-school",
+        "type": "moliSchoolBlock",
+        "boxes": 1575,
+        "width": 42,
+        "depth": 12,
+        "height": 12.4,
+        "bounds": {
+          "minX": -21.6,
+          "maxX": 21.6,
+          "minY": 0,
+          "maxY": 12.4,
+          "minZ": -6.6000000000000005,
+          "maxZ": 6.800000000000001
+        },
+        "tags": [
+          "classroom-wing",
+          "enclosed-white-facades",
+          "pitched-grey-tile",
+          "moli-official-campus-form"
+        ],
+        "baseY": 10.2,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 1575,
+          "usedBoxes": 1575,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 9450,
+          "inputBoxTriangles": 18900,
+          "dimensions": [
+            216,
+            62,
+            67
+          ],
+          "bounds": {
+            "min": [
+              -21.6,
+              0,
+              -6.6
+            ],
+            "max": [
+              21.6,
+              12.4,
+              6.8
+            ]
+          },
+          "allocatedVoxels": 897264,
+          "occupiedVoxels": 132373,
+          "occupiedVolume": 1058.984,
+          "visibleUnitFaces": 196126,
+          "quads": 8674,
+          "triangles": 17348,
+          "surfaceArea": 7845.04,
+          "greedyUnitFaceReduction": 0.9557733293902899,
+          "boxTriangleReduction": 0.08211640211640214,
+          "inputColors": 12,
+          "denseBytes": 3589056,
+          "maskBytes": 57888,
+          "maxInputGridErrorMetres": 5.684341886080802e-15,
+          "voxelizeMs": 5.699999928474426,
+          "meshMs": 58.39999997615814,
+          "elapsedMs": 64.09999990463257
+        },
+        "sourceIds": [
+          "way/1101928343"
+        ],
+        "scaleBasis": "教学楼42×12m、每层3.2m，三层；运动区36×58m为综合活动场，非标准400m跑道。"
+      },
+      {
+        "id": "POI-moli-middle-teaching-2",
+        "poiId": "moli-middle-school",
+        "type": "moliSchoolBlock",
+        "boxes": 1575,
+        "width": 42,
+        "depth": 12,
+        "height": 12.4,
+        "bounds": {
+          "minX": -21.6,
+          "maxX": 21.6,
+          "minY": 0,
+          "maxY": 12.4,
+          "minZ": -6.6000000000000005,
+          "maxZ": 6.800000000000001
+        },
+        "tags": [
+          "classroom-wing",
+          "enclosed-white-facades",
+          "pitched-grey-tile",
+          "moli-official-campus-form"
+        ],
+        "baseY": 10.2,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 1575,
+          "usedBoxes": 1575,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 9450,
+          "inputBoxTriangles": 18900,
+          "dimensions": [
+            216,
+            62,
+            67
+          ],
+          "bounds": {
+            "min": [
+              -21.6,
+              0,
+              -6.6
+            ],
+            "max": [
+              21.6,
+              12.4,
+              6.8
+            ]
+          },
+          "allocatedVoxels": 897264,
+          "occupiedVoxels": 132373,
+          "occupiedVolume": 1058.984,
+          "visibleUnitFaces": 196126,
+          "quads": 8674,
+          "triangles": 17348,
+          "surfaceArea": 7845.04,
+          "greedyUnitFaceReduction": 0.9557733293902899,
+          "boxTriangleReduction": 0.08211640211640214,
+          "inputColors": 12,
+          "denseBytes": 3589056,
+          "maskBytes": 57888,
+          "maxInputGridErrorMetres": 5.684341886080802e-15,
+          "voxelizeMs": 6.100000023841858,
+          "meshMs": 65.5,
+          "elapsedMs": 71.60000002384186
+        },
+        "sourceIds": [
+          "way/1101928343"
+        ],
+        "scaleBasis": "教学楼42×12m、每层3.2m，三层；运动区36×58m为综合活动场，非标准400m跑道。"
+      },
+      {
+        "id": "POI-moli-middle-gate",
+        "poiId": "moli-middle-school",
+        "type": "moliSchoolGate",
+        "boxes": 246,
+        "width": 14,
+        "depth": 3.2,
+        "height": 6.2,
+        "bounds": {
+          "minX": -7.800000000000001,
+          "maxX": 7.6000000000000005,
+          "minY": 0,
+          "maxY": 6.2,
+          "minZ": -2.2,
+          "maxZ": 2.2
+        },
+        "tags": [
+          "school-entry",
+          "open-passage",
+          "four-grey-white-piers",
+          "official-gate-silhouette"
+        ],
+        "baseY": 10.2,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 246,
+          "usedBoxes": 246,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 1476,
+          "inputBoxTriangles": 2952,
+          "dimensions": [
+            77,
+            31,
+            22
+          ],
+          "bounds": {
+            "min": [
+              -7.8,
+              0,
+              -2.2
+            ],
+            "max": [
+              7.6,
+              6.2,
+              2.2
+            ]
+          },
+          "allocatedVoxels": 52514,
+          "occupiedVoxels": 13248,
+          "occupiedVolume": 105.984,
+          "visibleUnitFaces": 12260,
+          "quads": 1493,
+          "triangles": 2986,
+          "surfaceArea": 490.4,
+          "greedyUnitFaceReduction": 0.8782218597063621,
+          "boxTriangleReduction": -0.011517615176151796,
+          "inputColors": 10,
+          "denseBytes": 210056,
+          "maskBytes": 9548,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0.19999992847442627,
+          "meshMs": 2.600000023841858,
+          "elapsedMs": 2.799999952316284
+        },
+        "sourceIds": [
+          "way/1101928343"
+        ],
+        "scaleBasis": "教学楼42×12m、每层3.2m，三层；运动区36×58m为综合活动场，非标准400m跑道。"
+      },
+      {
+        "id": "POI-moli-primary-block-1",
+        "poiId": "moli-primary-school",
+        "type": "primarySchoolBlock",
+        "boxes": 1060,
+        "width": 36,
+        "depth": 10,
+        "height": 9,
+        "bounds": {
+          "minX": -18.6,
+          "maxX": 18.6,
+          "minY": 0,
+          "maxY": 9,
+          "minZ": -5.6000000000000005,
+          "maxZ": 5.800000000000001
+        },
+        "tags": [
+          "classroom-wing",
+          "enclosed-white-facades",
+          "pitched-grey-tile",
+          "zijin-campus-typological-wing"
+        ],
+        "baseY": 5.4,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 1060,
+          "usedBoxes": 1060,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 6360,
+          "inputBoxTriangles": 12720,
+          "dimensions": [
+            186,
+            45,
+            57
+          ],
+          "bounds": {
+            "min": [
+              -18.6,
+              0,
+              -5.6
+            ],
+            "max": [
+              18.6,
+              9,
+              5.8
+            ]
+          },
+          "allocatedVoxels": 477090,
+          "occupiedVoxels": 79349,
+          "occupiedVolume": 634.792,
+          "visibleUnitFaces": 115658,
+          "quads": 5894,
+          "triangles": 11788,
+          "surfaceArea": 4626.32,
+          "greedyUnitFaceReduction": 0.9490394092929153,
+          "boxTriangleReduction": 0.07327044025157237,
+          "inputColors": 12,
+          "denseBytes": 1908360,
+          "maskBytes": 42408,
+          "maxInputGridErrorMetres": 2.842170943040401e-15,
+          "voxelizeMs": 4.600000023841858,
+          "meshMs": 36.700000047683716,
+          "elapsedMs": 41.300000071525574
+        },
+        "sourceIds": [
+          "way/1327190550"
+        ],
+        "scaleBasis": "两层教学楼36×10m，层高3.2m；校门20×5.6m；28×15m篮球场与小型活动草场。"
+      },
+      {
+        "id": "POI-moli-primary-block-2",
+        "poiId": "moli-primary-school",
+        "type": "primarySchoolBlock",
+        "boxes": 1060,
+        "width": 36,
+        "depth": 10,
+        "height": 9,
+        "bounds": {
+          "minX": -18.6,
+          "maxX": 18.6,
+          "minY": 0,
+          "maxY": 9,
+          "minZ": -5.6000000000000005,
+          "maxZ": 5.800000000000001
+        },
+        "tags": [
+          "classroom-wing",
+          "enclosed-white-facades",
+          "pitched-grey-tile",
+          "zijin-campus-typological-wing"
+        ],
+        "baseY": 5.4,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 1060,
+          "usedBoxes": 1060,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 6360,
+          "inputBoxTriangles": 12720,
+          "dimensions": [
+            186,
+            45,
+            57
+          ],
+          "bounds": {
+            "min": [
+              -18.6,
+              0,
+              -5.6
+            ],
+            "max": [
+              18.6,
+              9,
+              5.8
+            ]
+          },
+          "allocatedVoxels": 477090,
+          "occupiedVoxels": 79349,
+          "occupiedVolume": 634.792,
+          "visibleUnitFaces": 115658,
+          "quads": 5894,
+          "triangles": 11788,
+          "surfaceArea": 4626.32,
+          "greedyUnitFaceReduction": 0.9490394092929153,
+          "boxTriangleReduction": 0.07327044025157237,
+          "inputColors": 12,
+          "denseBytes": 1908360,
+          "maskBytes": 42408,
+          "maxInputGridErrorMetres": 2.842170943040401e-15,
+          "voxelizeMs": 2.8000000715255737,
+          "meshMs": 33.09999990463257,
+          "elapsedMs": 35.89999997615814
+        },
+        "sourceIds": [
+          "way/1327190550"
+        ],
+        "scaleBasis": "两层教学楼36×10m，层高3.2m；校门20×5.6m；28×15m篮球场与小型活动草场。"
+      },
+      {
+        "id": "POI-moli-primary-gate",
+        "poiId": "moli-primary-school",
+        "type": "primarySchoolGate",
+        "boxes": 214,
+        "width": 20,
+        "depth": 5.6000000000000005,
+        "height": 5,
+        "bounds": {
+          "minX": -10.600000000000001,
+          "maxX": 10.200000000000001,
+          "minY": 0,
+          "maxY": 5,
+          "minZ": -3.4000000000000004,
+          "maxZ": 3.4000000000000004
+        },
+        "tags": [
+          "primary-school-entry",
+          "open-passage",
+          "left-guardhouse",
+          "right-name-wall",
+          "zijin-campus-only"
+        ],
+        "baseY": 5.4,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 214,
+          "usedBoxes": 214,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 1284,
+          "inputBoxTriangles": 2568,
+          "dimensions": [
+            104,
+            25,
+            34
+          ],
+          "bounds": {
+            "min": [
+              -10.6,
+              0,
+              -3.4
+            ],
+            "max": [
+              10.2,
+              5,
+              3.4
+            ]
+          },
+          "allocatedVoxels": 88400,
+          "occupiedVoxels": 9432,
+          "occupiedVolume": 75.456,
+          "visibleUnitFaces": 11484,
+          "quads": 1234,
+          "triangles": 2468,
+          "surfaceArea": 459.36,
+          "greedyUnitFaceReduction": 0.8925461511668409,
+          "boxTriangleReduction": 0.0389408099688473,
+          "inputColors": 11,
+          "denseBytes": 353600,
+          "maskBytes": 14144,
+          "maxInputGridErrorMetres": 2.842170943040401e-15,
+          "voxelizeMs": 0.19999992847442627,
+          "meshMs": 7.5,
+          "elapsedMs": 7.699999928474426
+        },
+        "sourceIds": [
+          "way/1327190550"
+        ],
+        "scaleBasis": "两层教学楼36×10m，层高3.2m；校门20×5.6m；28×15m篮球场与小型活动草场。"
+      },
+      {
+        "id": "POI-bus-station",
+        "poiId": "dongshan-bus-terminal",
+        "type": "busStationHall",
+        "boxes": 153,
+        "width": 22,
+        "depth": 7.2,
+        "height": 4.2,
+        "bounds": {
+          "minX": -11.4,
+          "maxX": 11.4,
+          "minY": 0,
+          "maxY": 4.2,
+          "minZ": -4,
+          "maxZ": 5
+        },
+        "tags": [
+          "bus-station-hall",
+          "single-storey",
+          "waiting-canopy",
+          "typological-service-building"
+        ],
+        "baseY": 5.6,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 153,
+          "usedBoxes": 153,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 918,
+          "inputBoxTriangles": 1836,
+          "dimensions": [
+            114,
+            21,
+            45
+          ],
+          "bounds": {
+            "min": [
+              -11.4,
+              0,
+              -4
+            ],
+            "max": [
+              11.4,
+              4.2,
+              5
+            ]
+          },
+          "allocatedVoxels": 107730,
+          "occupiedVoxels": 19170,
+          "occupiedVolume": 153.36,
+          "visibleUnitFaces": 29394,
+          "quads": 602,
+          "triangles": 1204,
+          "surfaceArea": 1175.76,
+          "greedyUnitFaceReduction": 0.9795196298564333,
+          "boxTriangleReduction": 0.34422657952069713,
+          "inputColors": 9,
+          "denseBytes": 430920,
+          "maskBytes": 20520,
+          "maxInputGridErrorMetres": 2.842170943040401e-15,
+          "voxelizeMs": 0.5,
+          "meshMs": 5.099999904632568,
+          "elapsedMs": 5.599999904632568
+        },
+        "sourceIds": [
+          "way/1327188516"
+        ],
+        "scaleBasis": "站房22×7.2m、车辆11.6×2.4m/高3.2m、候车棚16×2.8m，与两层民居同米制。"
+      },
+      {
+        "id": "POI-bus-shelter",
+        "poiId": "dongshan-bus-terminal",
+        "type": "busShelter",
+        "boxes": 20,
+        "width": 16,
+        "depth": 2.8000000000000003,
+        "height": 3.4000000000000004,
+        "bounds": {
+          "minX": -8.200000000000001,
+          "maxX": 8.200000000000001,
+          "minY": 0,
+          "maxY": 3.4000000000000004,
+          "minZ": -1.6,
+          "maxZ": 1.6
+        },
+        "tags": [
+          "bus-shelter",
+          "open-passage",
+          "human-scale-seats",
+          "typological-platform-canopy"
+        ],
+        "baseY": 5.6,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 20,
+          "usedBoxes": 20,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 120,
+          "inputBoxTriangles": 240,
+          "dimensions": [
+            82,
+            17,
+            16
+          ],
+          "bounds": {
+            "min": [
+              -8.2,
+              0,
+              -1.6
+            ],
+            "max": [
+              8.2,
+              3.4,
+              1.6
+            ]
+          },
+          "allocatedVoxels": 22304,
+          "occupiedVoxels": 3124,
+          "occupiedVolume": 24.992,
+          "visibleUnitFaces": 6584,
+          "quads": 136,
+          "triangles": 272,
+          "surfaceArea": 263.36,
+          "greedyUnitFaceReduction": 0.9793438639125152,
+          "boxTriangleReduction": -0.1333333333333333,
+          "inputColors": 6,
+          "denseBytes": 89216,
+          "maskBytes": 5576,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0.20000004768371582,
+          "meshMs": 3.399999976158142,
+          "elapsedMs": 3.600000023841858
+        },
+        "sourceIds": [
+          "way/1327188516"
+        ],
+        "scaleBasis": "站房22×7.2m、车辆11.6×2.4m/高3.2m、候车棚16×2.8m，与两层民居同米制。"
+      },
+      {
+        "id": "POI-bus-1",
+        "poiId": "dongshan-bus-terminal",
+        "type": "parkedBus",
+        "boxes": 45,
+        "width": 11.600000000000001,
+        "depth": 2.4000000000000004,
+        "height": 3.2,
+        "bounds": {
+          "minX": -6,
+          "maxX": 6,
+          "minY": 0,
+          "maxY": 3.2,
+          "minZ": -1.4000000000000001,
+          "maxZ": 1.4000000000000001
+        },
+        "tags": [
+          "parked-city-bus",
+          "vehicle",
+          "long-axis-x",
+          "11m-class",
+          "functional-scale-reference"
+        ],
+        "baseY": 5.6,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 45,
+          "usedBoxes": 45,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 270,
+          "inputBoxTriangles": 540,
+          "dimensions": [
+            60,
+            16,
+            14
+          ],
+          "bounds": {
+            "min": [
+              -6,
+              0,
+              -1.4
+            ],
+            "max": [
+              6,
+              3.2,
+              1.4
+            ]
+          },
+          "allocatedVoxels": 13440,
+          "occupiedVoxels": 8470,
+          "occupiedVolume": 67.76,
+          "visibleUnitFaces": 3728,
+          "quads": 305,
+          "triangles": 610,
+          "surfaceArea": 149.12,
+          "greedyUnitFaceReduction": 0.9181866952789699,
+          "boxTriangleReduction": -0.12962962962962954,
+          "inputColors": 11,
+          "denseBytes": 53760,
+          "maskBytes": 3840,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0,
+          "meshMs": 0.8999999761581421,
+          "elapsedMs": 0.8999999761581421
+        },
+        "sourceIds": [
+          "way/1327188516"
+        ],
+        "scaleBasis": "站房22×7.2m、车辆11.6×2.4m/高3.2m、候车棚16×2.8m，与两层民居同米制。"
+      },
+      {
+        "id": "POI-bus-2",
+        "poiId": "dongshan-bus-terminal",
+        "type": "parkedBus",
+        "boxes": 45,
+        "width": 11.600000000000001,
+        "depth": 2.4000000000000004,
+        "height": 3.2,
+        "bounds": {
+          "minX": -6,
+          "maxX": 6,
+          "minY": 0,
+          "maxY": 3.2,
+          "minZ": -1.4000000000000001,
+          "maxZ": 1.4000000000000001
+        },
+        "tags": [
+          "parked-city-bus",
+          "vehicle",
+          "long-axis-x",
+          "11m-class",
+          "functional-scale-reference"
+        ],
+        "baseY": 5.6,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 45,
+          "usedBoxes": 45,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 270,
+          "inputBoxTriangles": 540,
+          "dimensions": [
+            60,
+            16,
+            14
+          ],
+          "bounds": {
+            "min": [
+              -6,
+              0,
+              -1.4
+            ],
+            "max": [
+              6,
+              3.2,
+              1.4
+            ]
+          },
+          "allocatedVoxels": 13440,
+          "occupiedVoxels": 8470,
+          "occupiedVolume": 67.76,
+          "visibleUnitFaces": 3728,
+          "quads": 305,
+          "triangles": 610,
+          "surfaceArea": 149.12,
+          "greedyUnitFaceReduction": 0.9181866952789699,
+          "boxTriangleReduction": -0.12962962962962954,
+          "inputColors": 11,
+          "denseBytes": 53760,
+          "maskBytes": 3840,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0,
+          "meshMs": 0.8000000715255737,
+          "elapsedMs": 0.8000000715255737
+        },
+        "sourceIds": [
+          "way/1327188516"
+        ],
+        "scaleBasis": "站房22×7.2m、车辆11.6×2.4m/高3.2m、候车棚16×2.8m，与两层民居同米制。"
+      },
+      {
+        "id": "POI-bus-3",
+        "poiId": "dongshan-bus-terminal",
+        "type": "parkedBus",
+        "boxes": 45,
+        "width": 11.600000000000001,
+        "depth": 2.4000000000000004,
+        "height": 3.2,
+        "bounds": {
+          "minX": -6,
+          "maxX": 6,
+          "minY": 0,
+          "maxY": 3.2,
+          "minZ": -1.4000000000000001,
+          "maxZ": 1.4000000000000001
+        },
+        "tags": [
+          "parked-city-bus",
+          "vehicle",
+          "long-axis-x",
+          "11m-class",
+          "functional-scale-reference"
+        ],
+        "baseY": 5.6,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 45,
+          "usedBoxes": 45,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 270,
+          "inputBoxTriangles": 540,
+          "dimensions": [
+            60,
+            16,
+            14
+          ],
+          "bounds": {
+            "min": [
+              -6,
+              0,
+              -1.4
+            ],
+            "max": [
+              6,
+              3.2,
+              1.4
+            ]
+          },
+          "allocatedVoxels": 13440,
+          "occupiedVoxels": 8470,
+          "occupiedVolume": 67.76,
+          "visibleUnitFaces": 3728,
+          "quads": 305,
+          "triangles": 610,
+          "surfaceArea": 149.12,
+          "greedyUnitFaceReduction": 0.9181866952789699,
+          "boxTriangleReduction": -0.12962962962962954,
+          "inputColors": 11,
+          "denseBytes": 53760,
+          "maskBytes": 3840,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0.10000002384185791,
+          "meshMs": 3.1999999284744263,
+          "elapsedMs": 3.299999952316284
+        },
+        "sourceIds": [
+          "way/1327188516"
+        ],
+        "scaleBasis": "站房22×7.2m、车辆11.6×2.4m/高3.2m、候车棚16×2.8m，与两层民居同米制。"
+      },
+      {
+        "id": "POI-fahai-hall",
+        "poiId": "fahai-temple",
+        "type": "templeHall",
+        "boxes": 628,
+        "width": 20,
+        "depth": 12,
+        "height": 7.800000000000001,
+        "bounds": {
+          "minX": -10.8,
+          "maxX": 10.600000000000001,
+          "minY": 0,
+          "maxY": 7.800000000000001,
+          "minZ": -6.6000000000000005,
+          "maxZ": 7.2
+        },
+        "tags": [
+          "temple-main-hall",
+          "timber-veranda",
+          "human-scale-open-door",
+          "grey-tile-roof",
+          "single-storey-hall"
+        ],
+        "baseY": 89.2,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 628,
+          "usedBoxes": 628,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 3768,
+          "inputBoxTriangles": 7536,
+          "dimensions": [
+            107,
+            39,
+            69
+          ],
+          "bounds": {
+            "min": [
+              -10.8,
+              0,
+              -6.6
+            ],
+            "max": [
+              10.6,
+              7.8,
+              7.2
+            ]
+          },
+          "allocatedVoxels": 287937,
+          "occupiedVoxels": 44206,
+          "occupiedVolume": 353.648,
+          "visibleUnitFaces": 51936,
+          "quads": 3559,
+          "triangles": 7118,
+          "surfaceArea": 2077.44,
+          "greedyUnitFaceReduction": 0.9314733518176217,
+          "boxTriangleReduction": 0.05546709129511673,
+          "inputColors": 13,
+          "denseBytes": 1151748,
+          "maskBytes": 29532,
+          "maxInputGridErrorMetres": 2.842170943040401e-15,
+          "voxelizeMs": 1.2999999523162842,
+          "meshMs": 23.5,
+          "elapsedMs": 24.799999952316284
+        },
+        "sourceIds": [
+          "node/13800863490"
+        ],
+        "scaleBasis": "仅建20×12m单殿、12×3m山门与小前院；檐柱尺度参考当地一至两层传统建筑，未复原未经证实的大型寺院。"
+      },
+      {
+        "id": "POI-fahai-gate",
+        "poiId": "fahai-temple",
+        "type": "templeGate",
+        "boxes": 205,
+        "width": 12,
+        "depth": 3.2,
+        "height": 5.6000000000000005,
+        "bounds": {
+          "minX": -6.800000000000001,
+          "maxX": 6.6000000000000005,
+          "minY": 0,
+          "maxY": 5.6000000000000005,
+          "minZ": -2.2,
+          "maxZ": 2.2
+        },
+        "tags": [
+          "temple-entry",
+          "open-passage",
+          "white-wall-tile-cap",
+          "typological-unmeasured-gate"
+        ],
+        "baseY": 89.2,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 205,
+          "usedBoxes": 205,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 1230,
+          "inputBoxTriangles": 2460,
+          "dimensions": [
+            67,
+            28,
+            22
+          ],
+          "bounds": {
+            "min": [
+              -6.8,
+              0,
+              -2.2
+            ],
+            "max": [
+              6.6,
+              5.6,
+              2.2
+            ]
+          },
+          "allocatedVoxels": 41272,
+          "occupiedVoxels": 15732,
+          "occupiedVolume": 125.856,
+          "visibleUnitFaces": 10456,
+          "quads": 1211,
+          "triangles": 2422,
+          "surfaceArea": 418.24,
+          "greedyUnitFaceReduction": 0.8841813312930374,
+          "boxTriangleReduction": 0.015447154471544766,
+          "inputColors": 10,
+          "denseBytes": 165088,
+          "maskBytes": 7504,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0.09999990463256836,
+          "meshMs": 5.800000071525574,
+          "elapsedMs": 5.899999976158142
+        },
+        "sourceIds": [
+          "node/13800863490"
+        ],
+        "scaleBasis": "仅建20×12m单殿、12×3m山门与小前院；檐柱尺度参考当地一至两层传统建筑，未复原未经证实的大型寺院。"
+      },
+      {
+        "id": "POI-moli-pavilion",
+        "poiId": "moli-viewing-pavilion",
+        "type": "viewingPavilion",
+        "boxes": 307,
+        "width": 7.2,
+        "depth": 7.2,
+        "height": 6.6000000000000005,
+        "bounds": {
+          "minX": -4.2,
+          "maxX": 4.2,
+          "minY": 0,
+          "maxY": 6.6000000000000005,
+          "minZ": -4.2,
+          "maxZ": 4.800000000000001
+        },
+        "tags": [
+          "viewing-pavilion",
+          "open-passage",
+          "eight-column-stepped-octagon",
+          "interpretive-form"
+        ],
+        "baseY": 217.8,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 307,
+          "usedBoxes": 307,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 1842,
+          "inputBoxTriangles": 3684,
+          "dimensions": [
+            42,
+            33,
+            45
+          ],
+          "bounds": {
+            "min": [
+              -4.2,
+              0,
+              -4.2
+            ],
+            "max": [
+              4.2,
+              6.6,
+              4.8
+            ]
+          },
+          "allocatedVoxels": 62370,
+          "occupiedVoxels": 7400,
+          "occupiedVolume": 59.2,
+          "visibleUnitFaces": 10484,
+          "quads": 1004,
+          "triangles": 2008,
+          "surfaceArea": 419.36,
+          "greedyUnitFaceReduction": 0.9042350247996948,
+          "boxTriangleReduction": 0.4549402823018458,
+          "inputColors": 7,
+          "denseBytes": 249480,
+          "maskBytes": 7560,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0.19999992847442627,
+          "meshMs": 8.300000071525574,
+          "elapsedMs": 8.5
+        },
+        "sourceIds": [
+          "node/13800809431"
+        ],
+        "scaleBasis": "八角亭7.2×7.2m、高约6m，11×11m台坪；亭柱和人体通行尺度保持米制。"
+      },
+      {
+        "id": "POI-huihe-1-1",
+        "poiId": "huihetang",
+        "type": "huihetangHall",
+        "boxes": 406,
+        "width": 14,
+        "depth": 8,
+        "height": 6.4,
+        "bounds": {
+          "minX": -7.6000000000000005,
+          "maxX": 7.6000000000000005,
+          "minY": 0,
+          "maxY": 6.4,
+          "minZ": -4.6000000000000005,
+          "maxZ": 4.800000000000001
+        },
+        "tags": [
+          "huihetang-courtyard-hall",
+          "timber-veranda",
+          "human-scale-open-door",
+          "grey-tile-roof",
+          "single-storey-hall"
+        ],
+        "baseY": 3,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 406,
+          "usedBoxes": 406,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 2436,
+          "inputBoxTriangles": 4872,
+          "dimensions": [
+            76,
+            32,
+            47
+          ],
+          "bounds": {
+            "min": [
+              -7.6,
+              0,
+              -4.6
+            ],
+            "max": [
+              7.6,
+              6.4,
+              4.8
+            ]
+          },
+          "allocatedVoxels": 114304,
+          "occupiedVoxels": 20216,
+          "occupiedVolume": 161.728,
+          "visibleUnitFaces": 27608,
+          "quads": 2391,
+          "triangles": 4782,
+          "surfaceArea": 1104.32,
+          "greedyUnitFaceReduction": 0.9133946682121125,
+          "boxTriangleReduction": 0.018472906403940836,
+          "inputColors": 11,
+          "denseBytes": 457216,
+          "maskBytes": 14288,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0.5999999046325684,
+          "meshMs": 13.600000023841858,
+          "elapsedMs": 14.199999928474426
+        },
+        "sourceIds": [],
+        "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。"
+      },
+      {
+        "id": "POI-huihe-1-2",
+        "poiId": "huihetang",
+        "type": "huihetangHall",
+        "boxes": 406,
+        "width": 14,
+        "depth": 7.2,
+        "height": 6.4,
+        "bounds": {
+          "minX": -7.6000000000000005,
+          "maxX": 7.6000000000000005,
+          "minY": 0,
+          "maxY": 6.4,
+          "minZ": -4.2,
+          "maxZ": 4.4
+        },
+        "tags": [
+          "huihetang-courtyard-hall",
+          "timber-veranda",
+          "human-scale-open-door",
+          "grey-tile-roof",
+          "single-storey-hall"
+        ],
+        "baseY": 3,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 406,
+          "usedBoxes": 406,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 2436,
+          "inputBoxTriangles": 4872,
+          "dimensions": [
+            76,
+            32,
+            43
+          ],
+          "bounds": {
+            "min": [
+              -7.6,
+              0,
+              -4.2
+            ],
+            "max": [
+              7.6,
+              6.4,
+              4.4
+            ]
+          },
+          "allocatedVoxels": 104576,
+          "occupiedVoxels": 18992,
+          "occupiedVolume": 151.936,
+          "visibleUnitFaces": 25984,
+          "quads": 2387,
+          "triangles": 4774,
+          "surfaceArea": 1039.36,
+          "greedyUnitFaceReduction": 0.908135775862069,
+          "boxTriangleReduction": 0.02011494252873558,
+          "inputColors": 11,
+          "denseBytes": 418304,
+          "maskBytes": 13072,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0.6000000238418579,
+          "meshMs": 9.700000047683716,
+          "elapsedMs": 10.300000071525574
+        },
+        "sourceIds": [],
+        "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。"
+      },
+      {
+        "id": "POI-huihe-1-3",
+        "poiId": "huihetang",
+        "type": "huihetangHall",
+        "boxes": 503,
+        "width": 14,
+        "depth": 7.2,
+        "height": 9.600000000000001,
+        "bounds": {
+          "minX": -7.6000000000000005,
+          "maxX": 7.6000000000000005,
+          "minY": 0,
+          "maxY": 9.600000000000001,
+          "minZ": -4.2,
+          "maxZ": 4.4
+        },
+        "tags": [
+          "huihetang-courtyard-hall",
+          "timber-veranda",
+          "human-scale-open-door",
+          "grey-tile-roof",
+          "two-storey-library-or-residence"
+        ],
+        "baseY": 3,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 503,
+          "usedBoxes": 503,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 3018,
+          "inputBoxTriangles": 6036,
+          "dimensions": [
+            76,
+            48,
+            43
+          ],
+          "bounds": {
+            "min": [
+              -7.6,
+              0,
+              -4.2
+            ],
+            "max": [
+              7.6,
+              9.6,
+              4.4
+            ]
+          },
+          "allocatedVoxels": 156864,
+          "occupiedVoxels": 27438,
+          "occupiedVolume": 219.504,
+          "visibleUnitFaces": 37592,
+          "quads": 2900,
+          "triangles": 5800,
+          "surfaceArea": 1503.68,
+          "greedyUnitFaceReduction": 0.9228559267929347,
+          "boxTriangleReduction": 0.03909874088800536,
+          "inputColors": 11,
+          "denseBytes": 627456,
+          "maskBytes": 14592,
+          "maxInputGridErrorMetres": 2.842170943040401e-15,
+          "voxelizeMs": 0.5999999046325684,
+          "meshMs": 16,
+          "elapsedMs": 16.59999990463257
+        },
+        "sourceIds": [],
+        "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。"
+      },
+      {
+        "id": "POI-huihe-1-4",
+        "poiId": "huihetang",
+        "type": "huihetangHall",
+        "boxes": 406,
+        "width": 14,
+        "depth": 7.2,
+        "height": 6.4,
+        "bounds": {
+          "minX": -7.6000000000000005,
+          "maxX": 7.6000000000000005,
+          "minY": 0,
+          "maxY": 6.4,
+          "minZ": -4.2,
+          "maxZ": 4.4
+        },
+        "tags": [
+          "huihetang-courtyard-hall",
+          "timber-veranda",
+          "human-scale-open-door",
+          "grey-tile-roof",
+          "single-storey-hall"
+        ],
+        "baseY": 3,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 406,
+          "usedBoxes": 406,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 2436,
+          "inputBoxTriangles": 4872,
+          "dimensions": [
+            76,
+            32,
+            43
+          ],
+          "bounds": {
+            "min": [
+              -7.6,
+              0,
+              -4.2
+            ],
+            "max": [
+              7.6,
+              6.4,
+              4.4
+            ]
+          },
+          "allocatedVoxels": 104576,
+          "occupiedVoxels": 18992,
+          "occupiedVolume": 151.936,
+          "visibleUnitFaces": 25984,
+          "quads": 2387,
+          "triangles": 4774,
+          "surfaceArea": 1039.36,
+          "greedyUnitFaceReduction": 0.908135775862069,
+          "boxTriangleReduction": 0.02011494252873558,
+          "inputColors": 11,
+          "denseBytes": 418304,
+          "maskBytes": 13072,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0.6000000238418579,
+          "meshMs": 9.399999976158142,
+          "elapsedMs": 10
+        },
+        "sourceIds": [],
+        "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。"
+      },
+      {
+        "id": "POI-huihe-1-5",
+        "poiId": "huihetang",
+        "type": "huihetangHall",
+        "boxes": 406,
+        "width": 14,
+        "depth": 7.2,
+        "height": 6.4,
+        "bounds": {
+          "minX": -7.6000000000000005,
+          "maxX": 7.6000000000000005,
+          "minY": 0,
+          "maxY": 6.4,
+          "minZ": -4.2,
+          "maxZ": 4.4
+        },
+        "tags": [
+          "huihetang-courtyard-hall",
+          "timber-veranda",
+          "human-scale-open-door",
+          "grey-tile-roof",
+          "single-storey-hall"
+        ],
+        "baseY": 3,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 406,
+          "usedBoxes": 406,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 2436,
+          "inputBoxTriangles": 4872,
+          "dimensions": [
+            76,
+            32,
+            43
+          ],
+          "bounds": {
+            "min": [
+              -7.6,
+              0,
+              -4.2
+            ],
+            "max": [
+              7.6,
+              6.4,
+              4.4
+            ]
+          },
+          "allocatedVoxels": 104576,
+          "occupiedVoxels": 18992,
+          "occupiedVolume": 151.936,
+          "visibleUnitFaces": 25984,
+          "quads": 2387,
+          "triangles": 4774,
+          "surfaceArea": 1039.36,
+          "greedyUnitFaceReduction": 0.908135775862069,
+          "boxTriangleReduction": 0.02011494252873558,
+          "inputColors": 11,
+          "denseBytes": 418304,
+          "maskBytes": 13072,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0.5,
+          "meshMs": 16.200000047683716,
+          "elapsedMs": 16.700000047683716
+        },
+        "sourceIds": [],
+        "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。"
+      },
+      {
+        "id": "POI-huihe-2-1",
+        "poiId": "huihetang",
+        "type": "huihetangHall",
+        "boxes": 537,
+        "width": 16,
+        "depth": 8,
+        "height": 9.600000000000001,
+        "bounds": {
+          "minX": -8.6,
+          "maxX": 8.6,
+          "minY": 0,
+          "maxY": 9.600000000000001,
+          "minZ": -4.6000000000000005,
+          "maxZ": 4.800000000000001
+        },
+        "tags": [
+          "huihetang-courtyard-hall",
+          "timber-veranda",
+          "human-scale-open-door",
+          "grey-tile-roof",
+          "two-storey-library-or-residence"
+        ],
+        "baseY": 3,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 537,
+          "usedBoxes": 537,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 3222,
+          "inputBoxTriangles": 6444,
+          "dimensions": [
+            86,
+            48,
+            47
+          ],
+          "bounds": {
+            "min": [
+              -8.6,
+              0,
+              -4.6
+            ],
+            "max": [
+              8.6,
+              9.6,
+              4.8
+            ]
+          },
+          "allocatedVoxels": 194016,
+          "occupiedVoxels": 32792,
+          "occupiedVolume": 262.336,
+          "visibleUnitFaces": 45234,
+          "quads": 3248,
+          "triangles": 6496,
+          "surfaceArea": 1809.36,
+          "greedyUnitFaceReduction": 0.9281956050758279,
+          "boxTriangleReduction": -0.00806952203600253,
+          "inputColors": 11,
+          "denseBytes": 776064,
+          "maskBytes": 16512,
+          "maxInputGridErrorMetres": 2.842170943040401e-15,
+          "voxelizeMs": 0.6000000238418579,
+          "meshMs": 21.5,
+          "elapsedMs": 22.100000023841858
+        },
+        "sourceIds": [],
+        "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。"
+      },
+      {
+        "id": "POI-huihe-2-2",
+        "poiId": "huihetang",
+        "type": "huihetangHall",
+        "boxes": 537,
+        "width": 16,
+        "depth": 7.2,
+        "height": 9.600000000000001,
+        "bounds": {
+          "minX": -8.6,
+          "maxX": 8.6,
+          "minY": 0,
+          "maxY": 9.600000000000001,
+          "minZ": -4.2,
+          "maxZ": 4.4
+        },
+        "tags": [
+          "huihetang-courtyard-hall",
+          "timber-veranda",
+          "human-scale-open-door",
+          "grey-tile-roof",
+          "two-storey-library-or-residence"
+        ],
+        "baseY": 3,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 537,
+          "usedBoxes": 537,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 3222,
+          "inputBoxTriangles": 6444,
+          "dimensions": [
+            86,
+            48,
+            43
+          ],
+          "bounds": {
+            "min": [
+              -8.6,
+              0,
+              -4.2
+            ],
+            "max": [
+              8.6,
+              9.6,
+              4.4
+            ]
+          },
+          "allocatedVoxels": 177504,
+          "occupiedVoxels": 30888,
+          "occupiedVolume": 247.104,
+          "visibleUnitFaces": 42586,
+          "quads": 3244,
+          "triangles": 6488,
+          "surfaceArea": 1703.44,
+          "greedyUnitFaceReduction": 0.923824731132297,
+          "boxTriangleReduction": -0.006828057107386654,
+          "inputColors": 11,
+          "denseBytes": 710016,
+          "maskBytes": 16512,
+          "maxInputGridErrorMetres": 2.842170943040401e-15,
+          "voxelizeMs": 0.7999999523162842,
+          "meshMs": 17.700000047683716,
+          "elapsedMs": 18.5
+        },
+        "sourceIds": [],
+        "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。"
+      },
+      {
+        "id": "POI-huihe-2-3",
+        "poiId": "huihetang",
+        "type": "huihetangHall",
+        "boxes": 436,
+        "width": 16,
+        "depth": 7.2,
+        "height": 6.4,
+        "bounds": {
+          "minX": -8.6,
+          "maxX": 8.6,
+          "minY": 0,
+          "maxY": 6.4,
+          "minZ": -4.2,
+          "maxZ": 4.4
+        },
+        "tags": [
+          "huihetang-courtyard-hall",
+          "timber-veranda",
+          "human-scale-open-door",
+          "grey-tile-roof",
+          "single-storey-hall"
+        ],
+        "baseY": 3,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 436,
+          "usedBoxes": 436,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 2616,
+          "inputBoxTriangles": 5232,
+          "dimensions": [
+            86,
+            32,
+            43
+          ],
+          "bounds": {
+            "min": [
+              -8.6,
+              0,
+              -4.2
+            ],
+            "max": [
+              8.6,
+              6.4,
+              4.4
+            ]
+          },
+          "allocatedVoxels": 118336,
+          "occupiedVoxels": 21364,
+          "occupiedVolume": 170.912,
+          "visibleUnitFaces": 29356,
+          "quads": 2633,
+          "triangles": 5266,
+          "surfaceArea": 1174.24,
+          "greedyUnitFaceReduction": 0.9103079438615616,
+          "boxTriangleReduction": -0.006498470948012258,
+          "inputColors": 11,
+          "denseBytes": 473344,
+          "maskBytes": 14792,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 3.6999999284744263,
+          "meshMs": 15.800000071525574,
+          "elapsedMs": 19.5
+        },
+        "sourceIds": [],
+        "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。"
+      },
+      {
+        "id": "POI-huihe-2-4",
+        "poiId": "huihetang",
+        "type": "huihetangHall",
+        "boxes": 436,
+        "width": 16,
+        "depth": 7.2,
+        "height": 6.4,
+        "bounds": {
+          "minX": -8.6,
+          "maxX": 8.6,
+          "minY": 0,
+          "maxY": 6.4,
+          "minZ": -4.2,
+          "maxZ": 4.4
+        },
+        "tags": [
+          "huihetang-courtyard-hall",
+          "timber-veranda",
+          "human-scale-open-door",
+          "grey-tile-roof",
+          "single-storey-hall"
+        ],
+        "baseY": 3,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 436,
+          "usedBoxes": 436,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 2616,
+          "inputBoxTriangles": 5232,
+          "dimensions": [
+            86,
+            32,
+            43
+          ],
+          "bounds": {
+            "min": [
+              -8.6,
+              0,
+              -4.2
+            ],
+            "max": [
+              8.6,
+              6.4,
+              4.4
+            ]
+          },
+          "allocatedVoxels": 118336,
+          "occupiedVoxels": 21364,
+          "occupiedVolume": 170.912,
+          "visibleUnitFaces": 29356,
+          "quads": 2633,
+          "triangles": 5266,
+          "surfaceArea": 1174.24,
+          "greedyUnitFaceReduction": 0.9103079438615616,
+          "boxTriangleReduction": -0.006498470948012258,
+          "inputColors": 11,
+          "denseBytes": 473344,
+          "maskBytes": 14792,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0.5,
+          "meshMs": 12.899999976158142,
+          "elapsedMs": 13.399999976158142
+        },
+        "sourceIds": [],
+        "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。"
+      },
+      {
+        "id": "POI-huihe-2-5",
+        "poiId": "huihetang",
+        "type": "huihetangHall",
+        "boxes": 436,
+        "width": 16,
+        "depth": 7.2,
+        "height": 6.4,
+        "bounds": {
+          "minX": -8.6,
+          "maxX": 8.6,
+          "minY": 0,
+          "maxY": 6.4,
+          "minZ": -4.2,
+          "maxZ": 4.4
+        },
+        "tags": [
+          "huihetang-courtyard-hall",
+          "timber-veranda",
+          "human-scale-open-door",
+          "grey-tile-roof",
+          "single-storey-hall"
+        ],
+        "baseY": 3,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 436,
+          "usedBoxes": 436,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 2616,
+          "inputBoxTriangles": 5232,
+          "dimensions": [
+            86,
+            32,
+            43
+          ],
+          "bounds": {
+            "min": [
+              -8.6,
+              0,
+              -4.2
+            ],
+            "max": [
+              8.6,
+              6.4,
+              4.4
+            ]
+          },
+          "allocatedVoxels": 118336,
+          "occupiedVoxels": 21364,
+          "occupiedVolume": 170.912,
+          "visibleUnitFaces": 29356,
+          "quads": 2633,
+          "triangles": 5266,
+          "surfaceArea": 1174.24,
+          "greedyUnitFaceReduction": 0.9103079438615616,
+          "boxTriangleReduction": -0.006498470948012258,
+          "inputColors": 11,
+          "denseBytes": 473344,
+          "maskBytes": 14792,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0.5999999046325684,
+          "meshMs": 9.100000023841858,
+          "elapsedMs": 9.699999928474426
+        },
+        "sourceIds": [],
+        "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。"
+      },
+      {
+        "id": "POI-huihe-3-1",
+        "poiId": "huihetang",
+        "type": "huihetangHall",
+        "boxes": 406,
+        "width": 14,
+        "depth": 8,
+        "height": 6.4,
+        "bounds": {
+          "minX": -7.6000000000000005,
+          "maxX": 7.6000000000000005,
+          "minY": 0,
+          "maxY": 6.4,
+          "minZ": -4.6000000000000005,
+          "maxZ": 4.800000000000001
+        },
+        "tags": [
+          "huihetang-courtyard-hall",
+          "timber-veranda",
+          "human-scale-open-door",
+          "grey-tile-roof",
+          "single-storey-hall"
+        ],
+        "baseY": 3,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 406,
+          "usedBoxes": 406,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 2436,
+          "inputBoxTriangles": 4872,
+          "dimensions": [
+            76,
+            32,
+            47
+          ],
+          "bounds": {
+            "min": [
+              -7.6,
+              0,
+              -4.6
+            ],
+            "max": [
+              7.6,
+              6.4,
+              4.8
+            ]
+          },
+          "allocatedVoxels": 114304,
+          "occupiedVoxels": 20216,
+          "occupiedVolume": 161.728,
+          "visibleUnitFaces": 27608,
+          "quads": 2391,
+          "triangles": 4782,
+          "surfaceArea": 1104.32,
+          "greedyUnitFaceReduction": 0.9133946682121125,
+          "boxTriangleReduction": 0.018472906403940836,
+          "inputColors": 11,
+          "denseBytes": 457216,
+          "maskBytes": 14288,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0.3999999761581421,
+          "meshMs": 8.399999976158142,
+          "elapsedMs": 8.799999952316284
+        },
+        "sourceIds": [],
+        "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。"
+      },
+      {
+        "id": "POI-huihe-3-2",
+        "poiId": "huihetang",
+        "type": "huihetangHall",
+        "boxes": 406,
+        "width": 14,
+        "depth": 7.2,
+        "height": 6.4,
+        "bounds": {
+          "minX": -7.6000000000000005,
+          "maxX": 7.6000000000000005,
+          "minY": 0,
+          "maxY": 6.4,
+          "minZ": -4.2,
+          "maxZ": 4.4
+        },
+        "tags": [
+          "huihetang-courtyard-hall",
+          "timber-veranda",
+          "human-scale-open-door",
+          "grey-tile-roof",
+          "single-storey-hall"
+        ],
+        "baseY": 3,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 406,
+          "usedBoxes": 406,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 2436,
+          "inputBoxTriangles": 4872,
+          "dimensions": [
+            76,
+            32,
+            43
+          ],
+          "bounds": {
+            "min": [
+              -7.6,
+              0,
+              -4.2
+            ],
+            "max": [
+              7.6,
+              6.4,
+              4.4
+            ]
+          },
+          "allocatedVoxels": 104576,
+          "occupiedVoxels": 18992,
+          "occupiedVolume": 151.936,
+          "visibleUnitFaces": 25984,
+          "quads": 2387,
+          "triangles": 4774,
+          "surfaceArea": 1039.36,
+          "greedyUnitFaceReduction": 0.908135775862069,
+          "boxTriangleReduction": 0.02011494252873558,
+          "inputColors": 11,
+          "denseBytes": 418304,
+          "maskBytes": 13072,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0.2999999523162842,
+          "meshMs": 8.300000071525574,
+          "elapsedMs": 8.600000023841858
+        },
+        "sourceIds": [],
+        "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。"
+      },
+      {
+        "id": "POI-huihe-3-3",
+        "poiId": "huihetang",
+        "type": "huihetangHall",
+        "boxes": 406,
+        "width": 14,
+        "depth": 7.2,
+        "height": 6.4,
+        "bounds": {
+          "minX": -7.6000000000000005,
+          "maxX": 7.6000000000000005,
+          "minY": 0,
+          "maxY": 6.4,
+          "minZ": -4.2,
+          "maxZ": 4.4
+        },
+        "tags": [
+          "huihetang-courtyard-hall",
+          "timber-veranda",
+          "human-scale-open-door",
+          "grey-tile-roof",
+          "single-storey-hall"
+        ],
+        "baseY": 3,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 406,
+          "usedBoxes": 406,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 2436,
+          "inputBoxTriangles": 4872,
+          "dimensions": [
+            76,
+            32,
+            43
+          ],
+          "bounds": {
+            "min": [
+              -7.6,
+              0,
+              -4.2
+            ],
+            "max": [
+              7.6,
+              6.4,
+              4.4
+            ]
+          },
+          "allocatedVoxels": 104576,
+          "occupiedVoxels": 18992,
+          "occupiedVolume": 151.936,
+          "visibleUnitFaces": 25984,
+          "quads": 2387,
+          "triangles": 4774,
+          "surfaceArea": 1039.36,
+          "greedyUnitFaceReduction": 0.908135775862069,
+          "boxTriangleReduction": 0.02011494252873558,
+          "inputColors": 11,
+          "denseBytes": 418304,
+          "maskBytes": 13072,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0.20000004768371582,
+          "meshMs": 8,
+          "elapsedMs": 8.200000047683716
+        },
+        "sourceIds": [],
+        "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。"
+      },
+      {
+        "id": "POI-huihe-3-4",
+        "poiId": "huihetang",
+        "type": "huihetangHall",
+        "boxes": 406,
+        "width": 14,
+        "depth": 7.2,
+        "height": 6.4,
+        "bounds": {
+          "minX": -7.6000000000000005,
+          "maxX": 7.6000000000000005,
+          "minY": 0,
+          "maxY": 6.4,
+          "minZ": -4.2,
+          "maxZ": 4.4
+        },
+        "tags": [
+          "huihetang-courtyard-hall",
+          "timber-veranda",
+          "human-scale-open-door",
+          "grey-tile-roof",
+          "single-storey-hall"
+        ],
+        "baseY": 3,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 406,
+          "usedBoxes": 406,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 2436,
+          "inputBoxTriangles": 4872,
+          "dimensions": [
+            76,
+            32,
+            43
+          ],
+          "bounds": {
+            "min": [
+              -7.6,
+              0,
+              -4.2
+            ],
+            "max": [
+              7.6,
+              6.4,
+              4.4
+            ]
+          },
+          "allocatedVoxels": 104576,
+          "occupiedVoxels": 18992,
+          "occupiedVolume": 151.936,
+          "visibleUnitFaces": 25984,
+          "quads": 2387,
+          "triangles": 4774,
+          "surfaceArea": 1039.36,
+          "greedyUnitFaceReduction": 0.908135775862069,
+          "boxTriangleReduction": 0.02011494252873558,
+          "inputColors": 11,
+          "denseBytes": 418304,
+          "maskBytes": 13072,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0.20000004768371582,
+          "meshMs": 9.5,
+          "elapsedMs": 9.700000047683716
+        },
+        "sourceIds": [],
+        "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。"
+      },
+      {
+        "id": "POI-huihe-3-5",
+        "poiId": "huihetang",
+        "type": "huihetangHall",
+        "boxes": 406,
+        "width": 14,
+        "depth": 7.2,
+        "height": 6.4,
+        "bounds": {
+          "minX": -7.6000000000000005,
+          "maxX": 7.6000000000000005,
+          "minY": 0,
+          "maxY": 6.4,
+          "minZ": -4.2,
+          "maxZ": 4.4
+        },
+        "tags": [
+          "huihetang-courtyard-hall",
+          "timber-veranda",
+          "human-scale-open-door",
+          "grey-tile-roof",
+          "single-storey-hall"
+        ],
+        "baseY": 3,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 406,
+          "usedBoxes": 406,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 2436,
+          "inputBoxTriangles": 4872,
+          "dimensions": [
+            76,
+            32,
+            43
+          ],
+          "bounds": {
+            "min": [
+              -7.6,
+              0,
+              -4.2
+            ],
+            "max": [
+              7.6,
+              6.4,
+              4.4
+            ]
+          },
+          "allocatedVoxels": 104576,
+          "occupiedVoxels": 18992,
+          "occupiedVolume": 151.936,
+          "visibleUnitFaces": 25984,
+          "quads": 2387,
+          "triangles": 4774,
+          "surfaceArea": 1039.36,
+          "greedyUnitFaceReduction": 0.908135775862069,
+          "boxTriangleReduction": 0.02011494252873558,
+          "inputColors": 11,
+          "denseBytes": 418304,
+          "maskBytes": 13072,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0.40000009536743164,
+          "meshMs": 8.5,
+          "elapsedMs": 8.900000095367432
+        },
+        "sourceIds": [],
+        "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。"
+      },
+      {
+        "id": "POI-huihe-gate",
+        "poiId": "huihetang",
+        "type": "huihetangGate",
+        "boxes": 191,
+        "width": 12,
+        "depth": 2.4000000000000004,
+        "height": 5.2,
+        "bounds": {
+          "minX": -6.6000000000000005,
+          "maxX": 6.6000000000000005,
+          "minY": 0,
+          "maxY": 5.2,
+          "minZ": -1.8,
+          "maxZ": 1.8
+        },
+        "tags": [
+          "huihetang-entry",
+          "open-passage",
+          "white-wall-tile-cap",
+          "typological-unmeasured-gate"
+        ],
+        "baseY": 3,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 191,
+          "usedBoxes": 191,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 1146,
+          "inputBoxTriangles": 2292,
+          "dimensions": [
+            66,
+            26,
+            18
+          ],
+          "bounds": {
+            "min": [
+              -6.6,
+              0,
+              -1.8
+            ],
+            "max": [
+              6.6,
+              5.2,
+              1.8
+            ]
+          },
+          "allocatedVoxels": 30888,
+          "occupiedVoxels": 11496,
+          "occupiedVolume": 91.968,
+          "visibleUnitFaces": 8672,
+          "quads": 980,
+          "triangles": 1960,
+          "surfaceArea": 346.88,
+          "greedyUnitFaceReduction": 0.8869926199261993,
+          "boxTriangleReduction": 0.14485165794066313,
+          "inputColors": 8,
+          "denseBytes": 123552,
+          "maskBytes": 6864,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0.3999999761581421,
+          "meshMs": 4.100000023841858,
+          "elapsedMs": 4.5
+        },
+        "sourceIds": [],
+        "scaleBasis": "三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。"
+      },
+      {
+        "id": "POI-zishi-arch-1",
+        "poiId": "zishi-street",
+        "type": "stoneArchway",
+        "boxes": 188,
+        "width": 4.4,
+        "depth": 1.2000000000000002,
+        "height": 6.800000000000001,
+        "bounds": {
+          "minX": -3.4000000000000004,
+          "maxX": 3.2,
+          "minY": 0,
+          "maxY": 6.800000000000001,
+          "minZ": -1.2000000000000002,
+          "maxZ": 1.2000000000000002
+        },
+        "tags": [
+          "zishi-street-stone-archway",
+          "open-passage",
+          "three-rooflets",
+          "historic-lane-scale",
+          "interpretive-triplet-spacing"
+        ],
+        "baseY": 3,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 188,
+          "usedBoxes": 188,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 1128,
+          "inputBoxTriangles": 2256,
+          "dimensions": [
+            33,
+            34,
+            12
+          ],
+          "bounds": {
+            "min": [
+              -3.4,
+              0,
+              -1.2
+            ],
+            "max": [
+              3.2,
+              6.8,
+              1.2
+            ]
+          },
+          "allocatedVoxels": 13464,
+          "occupiedVoxels": 2711,
+          "occupiedVolume": 21.688,
+          "visibleUnitFaces": 3756,
+          "quads": 929,
+          "triangles": 1858,
+          "surfaceArea": 150.24,
+          "greedyUnitFaceReduction": 0.7526624068157615,
+          "boxTriangleReduction": 0.1764184397163121,
+          "inputColors": 9,
+          "denseBytes": 53856,
+          "maskBytes": 4488,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0.10000002384185791,
+          "meshMs": 1,
+          "elapsedMs": 1.100000023841858
+        },
+        "sourceIds": [],
+        "scaleBasis": "街宽显示2.8m；三座石坊各4.4m宽、1.2m深、高约6.6m，保持至少2.8m净通道，与一至两层民居对照。"
+      },
+      {
+        "id": "POI-zishi-arch-2",
+        "poiId": "zishi-street",
+        "type": "stoneArchway",
+        "boxes": 188,
+        "width": 4.4,
+        "depth": 1.2000000000000002,
+        "height": 6.800000000000001,
+        "bounds": {
+          "minX": -3.4000000000000004,
+          "maxX": 3.2,
+          "minY": 0,
+          "maxY": 6.800000000000001,
+          "minZ": -1.2000000000000002,
+          "maxZ": 1.2000000000000002
+        },
+        "tags": [
+          "zishi-street-stone-archway",
+          "open-passage",
+          "three-rooflets",
+          "historic-lane-scale",
+          "interpretive-triplet-spacing"
+        ],
+        "baseY": 2.6,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 188,
+          "usedBoxes": 188,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 1128,
+          "inputBoxTriangles": 2256,
+          "dimensions": [
+            33,
+            34,
+            12
+          ],
+          "bounds": {
+            "min": [
+              -3.4,
+              0,
+              -1.2
+            ],
+            "max": [
+              3.2,
+              6.8,
+              1.2
+            ]
+          },
+          "allocatedVoxels": 13464,
+          "occupiedVoxels": 2711,
+          "occupiedVolume": 21.688,
+          "visibleUnitFaces": 3756,
+          "quads": 929,
+          "triangles": 1858,
+          "surfaceArea": 150.24,
+          "greedyUnitFaceReduction": 0.7526624068157615,
+          "boxTriangleReduction": 0.1764184397163121,
+          "inputColors": 9,
+          "denseBytes": 53856,
+          "maskBytes": 4488,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0.10000002384185791,
+          "meshMs": 1.5,
+          "elapsedMs": 1.600000023841858
+        },
+        "sourceIds": [],
+        "scaleBasis": "街宽显示2.8m；三座石坊各4.4m宽、1.2m深、高约6.6m，保持至少2.8m净通道，与一至两层民居对照。"
+      },
+      {
+        "id": "POI-zishi-arch-3",
+        "poiId": "zishi-street",
+        "type": "stoneArchway",
+        "boxes": 188,
+        "width": 4.4,
+        "depth": 1.2000000000000002,
+        "height": 6.800000000000001,
+        "bounds": {
+          "minX": -3.4000000000000004,
+          "maxX": 3.2,
+          "minY": 0,
+          "maxY": 6.800000000000001,
+          "minZ": -1.2000000000000002,
+          "maxZ": 1.2000000000000002
+        },
+        "tags": [
+          "zishi-street-stone-archway",
+          "open-passage",
+          "three-rooflets",
+          "historic-lane-scale",
+          "interpretive-triplet-spacing"
+        ],
+        "baseY": 2.8,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 188,
+          "usedBoxes": 188,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 1128,
+          "inputBoxTriangles": 2256,
+          "dimensions": [
+            33,
+            34,
+            12
+          ],
+          "bounds": {
+            "min": [
+              -3.4,
+              0,
+              -1.2
+            ],
+            "max": [
+              3.2,
+              6.8,
+              1.2
+            ]
+          },
+          "allocatedVoxels": 13464,
+          "occupiedVoxels": 2711,
+          "occupiedVolume": 21.688,
+          "visibleUnitFaces": 3756,
+          "quads": 929,
+          "triangles": 1858,
+          "surfaceArea": 150.24,
+          "greedyUnitFaceReduction": 0.7526624068157615,
+          "boxTriangleReduction": 0.1764184397163121,
+          "inputColors": 9,
+          "denseBytes": 53856,
+          "maskBytes": 4488,
+          "maxInputGridErrorMetres": 1.4210854715202005e-15,
+          "voxelizeMs": 0.10000002384185791,
+          "meshMs": 1,
+          "elapsedMs": 1.100000023841858
+        },
+        "sourceIds": [],
+        "scaleBasis": "街宽显示2.8m；三座石坊各4.4m宽、1.2m深、高约6.6m，保持至少2.8m净通道，与一至两层民居对照。"
+      },
+      {
+        "id": "POI-hanshan-quay--1",
+        "poiId": "hanshan-port",
+        "type": "stoneQuay",
+        "boxes": 64,
+        "width": 18,
+        "depth": 1.6,
+        "height": 2.8000000000000003,
+        "bounds": {
+          "minX": -9,
+          "maxX": 9,
+          "minY": 0,
+          "maxY": 2.8000000000000003,
+          "minZ": -0.8,
+          "maxZ": 1
+        },
+        "tags": [
+          "stone-quay",
+          "waterfront-detail",
+          "interpretive-bank-section"
+        ],
+        "baseY": 0.8,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 64,
+          "usedBoxes": 64,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 384,
+          "inputBoxTriangles": 768,
+          "dimensions": [
+            90,
+            14,
+            9
+          ],
+          "bounds": {
+            "min": [
+              -9,
+              0,
+              -0.8
+            ],
+            "max": [
+              9,
+              2.8,
+              1
+            ]
+          },
+          "allocatedVoxels": 11340,
+          "occupiedVoxels": 7384,
+          "occupiedVolume": 59.072,
+          "visibleUnitFaces": 4438,
+          "quads": 439,
+          "triangles": 878,
+          "surfaceArea": 177.52,
+          "greedyUnitFaceReduction": 0.9010815682739973,
+          "boxTriangleReduction": -0.14322916666666674,
+          "inputColors": 4,
+          "denseBytes": 45360,
+          "maskBytes": 5040,
+          "maxInputGridErrorMetres": 2.842170943040401e-15,
+          "voxelizeMs": 0.20000004768371582,
+          "meshMs": 0.8999999761581421,
+          "elapsedMs": 1.100000023841858
+        },
+        "sourceIds": [],
+        "scaleBasis": "保留既有2.4m显示水道；新增两侧18m石驳岸、4m临水台阶和2m步道，采用与现有水岸相同米制。"
+      },
+      {
+        "id": "POI-hanshan-quay-1",
+        "poiId": "hanshan-port",
+        "type": "stoneQuay",
+        "boxes": 64,
+        "width": 18,
+        "depth": 1.6,
+        "height": 2.8000000000000003,
+        "bounds": {
+          "minX": -9,
+          "maxX": 9,
+          "minY": 0,
+          "maxY": 2.8000000000000003,
+          "minZ": -0.8,
+          "maxZ": 1
+        },
+        "tags": [
+          "stone-quay",
+          "waterfront-detail",
+          "interpretive-bank-section"
+        ],
+        "baseY": 0.8,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 64,
+          "usedBoxes": 64,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 384,
+          "inputBoxTriangles": 768,
+          "dimensions": [
+            90,
+            14,
+            9
+          ],
+          "bounds": {
+            "min": [
+              -9,
+              0,
+              -0.8
+            ],
+            "max": [
+              9,
+              2.8,
+              1
+            ]
+          },
+          "allocatedVoxels": 11340,
+          "occupiedVoxels": 7384,
+          "occupiedVolume": 59.072,
+          "visibleUnitFaces": 4438,
+          "quads": 439,
+          "triangles": 878,
+          "surfaceArea": 177.52,
+          "greedyUnitFaceReduction": 0.9010815682739973,
+          "boxTriangleReduction": -0.14322916666666674,
+          "inputColors": 4,
+          "denseBytes": 45360,
+          "maskBytes": 5040,
+          "maxInputGridErrorMetres": 2.842170943040401e-15,
+          "voxelizeMs": 0.10000002384185791,
+          "meshMs": 1,
+          "elapsedMs": 1.100000023841858
+        },
+        "sourceIds": [],
+        "scaleBasis": "保留既有2.4m显示水道；新增两侧18m石驳岸、4m临水台阶和2m步道，采用与现有水岸相同米制。"
+      },
+      {
+        "id": "POI-hanshan-steps",
+        "poiId": "hanshan-port",
+        "type": "quayStairs",
+        "boxes": 6,
+        "width": 4,
+        "depth": 3.2,
+        "height": 1.2000000000000002,
+        "bounds": {
+          "minX": -2,
+          "maxX": 2,
+          "minY": 0,
+          "maxY": 1.2000000000000002,
+          "minZ": -1.6,
+          "maxZ": 1.6
+        },
+        "tags": [
+          "water-access-stairs",
+          "waterfront-detail",
+          "interpretive-bank-section"
+        ],
+        "baseY": 1.2,
+        "meshing": {
+          "quantum": 0.2,
+          "exact": true,
+          "conservativeCoarseQuantization": false,
+          "inputBoxes": 6,
+          "usedBoxes": 6,
+          "skippedBoxes": 0,
+          "inputBoxQuads": 36,
+          "inputBoxTriangles": 72,
+          "dimensions": [
+            20,
+            6,
+            16
+          ],
+          "bounds": {
+            "min": [
+              -2,
+              0,
+              -1.6
+            ],
+            "max": [
+              2,
+              1.2,
+              1.6
+            ]
+          },
+          "allocatedVoxels": 1920,
+          "occupiedVoxels": 1120,
+          "occupiedVolume": 8.96,
+          "visibleUnitFaces": 992,
+          "quads": 31,
+          "triangles": 62,
+          "surfaceArea": 39.68,
+          "greedyUnitFaceReduction": 0.96875,
+          "boxTriangleReduction": 0.13888888888888884,
+          "inputColors": 2,
+          "denseBytes": 7680,
+          "maskBytes": 1280,
+          "maxInputGridErrorMetres": 1.7763568394002506e-16,
+          "voxelizeMs": 0.10000002384185791,
+          "meshMs": 0.09999990463256836,
+          "elapsedMs": 0.19999992847442627
+        },
+        "sourceIds": [],
+        "scaleBasis": "保留既有2.4m显示水道；新增两侧18m石驳岸、4m临水台阶和2m步道，采用与现有水岸相同米制。"
+      }
+    ],
+    "allPatchObjectsResident": true,
+    "removedGenericIdsAbsent": true,
+    "existingZones": [
+      "luxiang",
+      "dongshan-school",
+      "chunzailou-garden"
+    ],
+    "baselineCount": 159,
+    "trees": 6689,
+    "groundCover": 48417,
+    "version": "2026-10-24-eight-places"
+  },
+  "navigation": [
+    {
+      "id": "moli-middle-school",
+      "place": "moli-middle-school",
+      "view": "moli-middle-school",
+      "world": "53585a5d-ab3b-4765-9c7b-bbe26487ca6a",
+      "camera": {
+        "position": [
+          1162.6584215477267,
+          162.33833129801076,
+          -375.69098357281064
+        ],
+        "target": [
+          1075,
+          13.2,
+          -491
+        ],
+        "fov": 45,
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1,
+        "yaw": 0.65,
+        "pitch": 0.8,
+        "distance": 207.89999999999998
+      },
+      "active": "moli-middle-school"
+    },
+    {
+      "id": "moli-primary-school",
+      "place": "moli-primary-school",
+      "view": "moli-primary-school",
+      "world": "53585a5d-ab3b-4765-9c7b-bbe26487ca6a",
+      "camera": {
+        "position": [
+          1400.9615793481596,
+          129.13103009838966,
+          -145.65460574941815
+        ],
+        "target": [
+          1330,
+          8.4,
+          -239
+        ],
+        "fov": 45,
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1,
+        "yaw": 0.65,
+        "pitch": 0.8,
+        "distance": 168.29999999999998
+      },
+      "active": "moli-primary-school"
+    },
+    {
+      "id": "dongshan-bus-terminal",
+      "place": "dongshan-bus-terminal",
+      "view": "dongshan-bus-terminal",
+      "world": "53585a5d-ab3b-4765-9c7b-bbe26487ca6a",
+      "camera": {
+        "position": [
+          1329.48078967408,
+          68.96551504919483,
+          -462.32730287470906
+        ],
+        "target": [
+          1294,
+          8.6,
+          -509
+        ],
+        "fov": 45,
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1,
+        "yaw": 0.65,
+        "pitch": 0.8,
+        "distance": 84.14999999999999
+      },
+      "active": "dongshan-bus-terminal"
+    },
+    {
+      "id": "fahai-temple",
+      "place": "fahai-temple",
+      "view": "fahai-temple",
+      "world": "53585a5d-ab3b-4765-9c7b-bbe26487ca6a",
+      "camera": {
+        "position": [
+          925.3913920505354,
+          137.19807177809224,
+          -818.3361299204089
+        ],
+        "target": [
+          958,
+          94.2,
+          -866
+        ],
+        "fov": 45,
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1,
+        "yaw": -0.6,
+        "pitch": 0.64,
+        "distance": 72
+      },
+      "active": "fahai-temple"
+    },
+    {
+      "id": "moli-viewing-pavilion",
+      "place": "moli-viewing-pavilion",
+      "view": "moli-viewing-pavilion",
+      "world": "53585a5d-ab3b-4765-9c7b-bbe26487ca6a",
+      "camera": {
+        "position": [
+          884.0725439578822,
+          250.3909387496053,
+          -898.2812268993672
+        ],
+        "target": [
+          866.68,
+          220.8,
+          -921.16
+        ],
+        "fov": 45,
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1,
+        "yaw": 0.65,
+        "pitch": 0.8,
+        "distance": 41.25
+      },
+      "active": "moli-viewing-pavilion"
+    },
+    {
+      "id": "huihetang",
+      "place": "huihetang",
+      "view": "huihetang",
+      "world": "53585a5d-ab3b-4765-9c7b-bbe26487ca6a",
+      "camera": {
+        "position": [
+          290.4247156254006,
+          95.66951136244035,
+          86.47351195226241
+        ],
+        "target": [
+          233,
+          6,
+          21
+        ],
+        "fov": 45,
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1,
+        "yaw": 0.72,
+        "pitch": 0.8,
+        "distance": 125
+      },
+      "active": "huihetang"
+    },
+    {
+      "id": "zishi-street",
+      "place": "zishi-street",
+      "view": "zishi-street",
+      "world": "53585a5d-ab3b-4765-9c7b-bbe26487ca6a",
+      "camera": {
+        "position": [
+          195.27945101695505,
+          49.69655341112303,
+          111.39716593453278
+        ],
+        "target": [
+          184.5,
+          6.2,
+          22
+        ],
+        "fov": 45,
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1,
+        "yaw": 0.12,
+        "pitch": 0.45,
+        "distance": 100
+      },
+      "active": "zishi-street"
+    },
+    {
+      "id": "hanshan-port",
+      "place": "hanshan-port",
+      "view": "hanshan-port",
+      "world": "53585a5d-ab3b-4765-9c7b-bbe26487ca6a",
+      "camera": {
+        "position": [
+          54.04640374060217,
+          76.43461544906853,
+          0.9939045174934265
+        ],
+        "target": [
+          13,
+          6.6,
+          -53
+        ],
+        "fov": 45,
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1,
+        "yaw": 0.65,
+        "pitch": 0.8,
+        "distance": 97.35
+      },
+      "active": "hanshan-port"
+    }
+  ],
+  "evidence": {
+    "open": true,
+    "items": 8
+  },
+  "audit": {
+    "open": true,
+    "rows": 8,
+    "summary": "当前场景是分段压缩后的设计地图，距离和方位角有形变。八处场所已加入，其中三处陆巷节点采用文献相对示意，法海寺和观景亭保留候选身份说明。下表沿用四个原锚点；春在楼仍采用园区锚点，主楼具体落位缺实测总平面。",
+    "text": "1莫厘中学已加入场景 · 源校园锚点 · 代表楼群白墙灰瓦的三层教学楼围合庭院，校门面向南侧街道，东侧保留开敞的综合活动场。位置：使用档案校园质心与既有设施共同的C坐标变换；代表楼群向北避开人民街展示道路，校园边界并非源地块原比例。尺度：教学楼42×12m、每层3.2m，三层；运动区36×58m为综合活动场，非标准400m跑道。WGS84 120.3973049, 31.0842676 · 源面几何质心 ↗ · 资料档案 ↗ · 交叉资料 ↗2莫厘实验小学（紫金路校区）已加入场景 · 源校园锚点 · 紫金路校区紫金路校区以低层教学楼、带校名墙的入口和篮球场组织校园，教学庭院与活动草场相连。位置：采用紫金路校区源地块质心；只取本部校门、两栋代表楼与球场，未混入杨湾幼山校区外观。尺度：两层教学楼36×10m，层高3.2m；校门20×5.6m；28×15m篮球场与小型活动草场。WGS84 120.4017323, 31.0808522 · 源面几何质心 ↗ · 资料档案 ↗ · 交叉资料 ↗3东山首末站已加入场景 · 源公交场站锚点 · 类型综合小型站房、长条候车棚与三辆公交车围合停靠场，入口接入东山镇现有道路。位置：场站面质心进入C域后与既有道路转弯相挤；展示场地向东偏置以保留完整车辆与站房。站房立面尚无可靠照片，为现代公交类型综合。尺度：站房22×7.2m、车辆11.6×2.4m/高3.2m、候车棚16×2.8m，与两层民居同米制。WGS84 120.4056133, 31.0848407 · 源面几何质心 ↗ · 资料档案 ↗ · 交叉资料 ↗4法海寺已加入场景 · 候选点 · 寺址待核灰瓦殿宇、红褐门柱与小前院组成山间寺庙形制，山门和围墙沿轴线收拢。位置：按档案OSM候选节点进入C域；二手“西坡”记述与该点在峰顶东南的关系冲突，显示为候选寺庙形制，未把点位核定为文保本体。尺度：仅建20×12m单殿、12×3m山门与小前院；檐柱尺度参考当地一至两层传统建筑，未复原未经证实的大型寺院。WGS84 120.3918743, 31.0950032 · OSM点位 ↗ · 资料档案 ↗ · 交叉资料 ↗5莫厘峰观景亭已加入场景 · 候选观景点 · 八角亭类型八角亭立于近山顶的小台坪，开敞柱间朝向湖面，短步道穿过周边山林。位置：保留档案OSM观景点锚点；八角亭类型有报道与林相项目文字支持，但没有证实该节点与报道八角亭同一，也没有完整亭体实景。尺度：八角亭7.2×7.2m、高约6m，11×11m台坪；亭柱和人体通行尺度保持米制。WGS84 120.3872325, 31.0971525 · OSM点位 ↗ · 资料档案 ↗ · 交叉资料 ↗6惠和堂已加入场景 · 文献关系示意 · 坐标待核三路五进的白墙灰瓦宅院坐北面南，天井逐进串联，西路静观楼形成高低层次。位置：依据文献置于紫石街东侧、文宁巷附近并坐北面南；展示框选址用于容纳三路五进。未配准无CRS分布图，sourceWgs84保持null。尺度：三路五进占地示意约60×80m；厅堂14–16×7–8m、一至两层，与现有8.6–15.6m民居同构件尺度。5000㎡为文字资料，非展示图块测量。文献相对位置示意 · 未填可靠WGS84坐标 · 资料档案 ↗ · 交叉资料 ↗7紫石街及三元牌坊组已加入场景 · 街巷关系示意 · 三坊坐标待核紫灰石板街沿村落南北展开，解元、会元、探花三座石牌坊分别跨在街上。位置：在既有源路网北南街段作紫石街示意对应。保留源路折线，不把源路ID等同于已核定街名；三坊具体次序、位置和间距为设计。尺度：街宽显示2.8m；三座石坊各4.4m宽、1.2m深、高约6.6m，保持至少2.8m净通道，与一至两层民居对照。文献相对位置示意 · 未填可靠WGS84坐标 · 资料档案 ↗ · 交叉资料 ↗8寒山港已加入场景 · 北港道示意 · 全线与地名待核北部窄港穿过村落西侧，两岸石驳岸、沿水步道与下水石阶组成临水空间。位置：依据论文北部港道与紫石街、湖岸的相对关系，复用既有源港way/1104698619的中段表现寒山港；这条源渠的地名及全线尚未核定，未新增伪造的水道坐标或改动入湖接口。尺度：保留既有2.4m显示水道；新增两侧18m石驳岸、4m临水台阶和2m步道，采用与现有水岸相同米制。文献相对位置示意 · 未填可靠WGS84坐标 · 资料档案 ↗ · 交叉资料 ↗"
+  },
+  "mobile": {
+    "left": 27,
+    "right": 367,
+    "width": 390,
+    "bodyOverflow": false,
+    "items": 8
+  },
+  "screenshots": [
+    "poi-overview.png",
+    "poi-moli-middle-school.png",
+    "poi-moli-primary-school.png",
+    "poi-dongshan-bus-terminal.png",
+    "poi-fahai-temple.png",
+    "poi-moli-viewing-pavilion.png",
+    "poi-huihetang.png",
+    "poi-zishi-street.png",
+    "poi-hanshan-port.png",
+    "poi-evidence-dialog.png",
+    "poi-mobile-menu.png"
+  ],
+  "sourceFiles": [
+    {
+      "file": "collection_envelope.geojson",
+      "unchanged": true
+    },
+    {
+      "file": "landcover/derived/dongshan_envelope_worldcover_2021_v200_utm51n_10m.tif",
+      "unchanged": true
+    },
+    {
+      "file": "landcover/derived/dongshan_envelope_worldcover_2021_v200_wgs84.tif",
+      "unchanged": true
+    },
+    {
+      "file": "landcover/provenance/aws_registry_worldcover.html",
+      "unchanged": true
+    },
+    {
+      "file": "landcover/provenance/WorldCover_PUM_V2.0.pdf",
+      "unchanged": true
+    },
+    {
+      "file": "osm/layers/boundaries.geojson",
+      "unchanged": true
+    },
+    {
+      "file": "osm/layers/buildings.geojson",
+      "unchanged": true
+    },
+    {
+      "file": "osm/layers/landuse_natural.geojson",
+      "unchanged": true
+    },
+    {
+      "file": "osm/layers/other_tagged.geojson",
+      "unchanged": true
+    },
+    {
+      "file": "osm/layers/places_admin_poi.geojson",
+      "unchanged": true
+    },
+    {
+      "file": "osm/layers/road_points.geojson",
+      "unchanged": true
+    },
+    {
+      "file": "osm/layers/roads.geojson",
+      "unchanged": true
+    },
+    {
+      "file": "osm/layers/water_polygons.geojson",
+      "unchanged": true
+    },
+    {
+      "file": "osm/layers/waterways.geojson",
+      "unchanged": true
+    },
+    {
+      "file": "osm/raw/20261019/admin.json",
+      "unchanged": true
+    },
+    {
+      "file": "osm/raw/20261019/buildings.json",
+      "unchanged": true
+    },
+    {
+      "file": "osm/raw/20261019/landcover.json",
+      "unchanged": true
+    },
+    {
+      "file": "osm/raw/20261019/poi.json",
+      "unchanged": true
+    },
+    {
+      "file": "osm/raw/20261019/roads.json",
+      "unchanged": true
+    },
+    {
+      "file": "osm/raw/20261019/water.json",
+      "unchanged": true
+    },
+    {
+      "file": "overture/buildings_bbox_2026-09-23.1.geojson",
+      "unchanged": true
+    },
+    {
+      "file": "overture/raw/buildings_bbox_2026-09-23.1.parquet",
+      "unchanged": true
+    },
+    {
+      "file": "references/images/01-luxiang-setting.png",
+      "unchanged": true
+    },
+    {
+      "file": "references/images/02-luxiang-hanshan-port.png",
+      "unchanged": true
+    },
+    {
+      "file": "references/images/03-luxiang-huilaotang.png",
+      "unchanged": true
+    },
+    {
+      "file": "references/images/04-luxiang-zishi-street.png",
+      "unchanged": true
+    },
+    {
+      "file": "references/images/05-huihetang-garden.jpg",
+      "unchanged": true
+    },
+    {
+      "file": "references/images/06-huihetang-01.jpg",
+      "unchanged": true
+    },
+    {
+      "file": "references/images/07-huihetang-03.jpg",
+      "unchanged": true
+    },
+    {
+      "file": "references/images/08-huihetang-04.jpg",
+      "unchanged": true
+    },
+    {
+      "file": "references/images/09-qiyuan-4100.jpg",
+      "unchanged": true
+    },
+    {
+      "file": "references/images/10-qiyuan-4112.jpg",
+      "unchanged": true
+    },
+    {
+      "file": "references/images/11-qiyuan-4117.jpg",
+      "unchanged": true
+    },
+    {
+      "file": "references/images/12-chunzailou.jpg",
+      "unchanged": true
+    },
+    {
+      "file": "references/images/13-xuanyuangong.jpg",
+      "unchanged": true
+    },
+    {
+      "file": "references/images/14-daixinwan-bridge.jpg",
+      "unchanged": true
+    },
+    {
+      "file": "references/images/15-nanmuting.jpg",
+      "unchanged": true
+    },
+    {
+      "file": "references/images/16-huihetang-overview.jpg",
+      "unchanged": true
+    },
+    {
+      "file": "references/images/17-huihetang-plan.png",
+      "unchanged": true
+    },
+    {
+      "file": "references/images/18-huihetang-courtyard.png",
+      "unchanged": true
+    },
+    {
+      "file": "references/pages/dongshan-2019.html",
+      "unchanged": true
+    },
+    {
+      "file": "references/pages/dongshan-2019.txt",
+      "unchanged": true
+    },
+    {
+      "file": "references/pages/dongshan-2025.html",
+      "unchanged": true
+    },
+    {
+      "file": "references/pages/dongshan-2025.txt",
+      "unchanged": true
+    },
+    {
+      "file": "references/pages/dongshan-scenic.html",
+      "unchanged": true
+    },
+    {
+      "file": "references/pages/dongshan-scenic.txt",
+      "unchanged": true
+    },
+    {
+      "file": "references/pages/heritage-register.html",
+      "unchanged": true
+    },
+    {
+      "file": "references/pages/heritage-register.txt",
+      "unchanged": true
+    },
+    {
+      "file": "references/pages/huihetang.html",
+      "unchanged": true
+    },
+    {
+      "file": "references/pages/huihetang.txt",
+      "unchanged": true
+    },
+    {
+      "file": "references/pages/luxiang-2026.html",
+      "unchanged": true
+    },
+    {
+      "file": "references/pages/luxiang-2026.txt",
+      "unchanged": true
+    },
+    {
+      "file": "references/pages/museum-huihetang.html",
+      "unchanged": true
+    },
+    {
+      "file": "references/pages/museum-huihetang.txt",
+      "unchanged": true
+    },
+    {
+      "file": "references/pages/qiyuan.html",
+      "unchanged": true
+    },
+    {
+      "file": "references/pages/qiyuan.txt",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/derived/dongshan_envelope_glo30_2021_edm_utm51n_30m.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/derived/dongshan_envelope_glo30_2021_edm_wgs84.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/derived/dongshan_envelope_glo30_2021_flm_utm51n_30m.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/derived/dongshan_envelope_glo30_2021_flm_wgs84.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/derived/dongshan_envelope_glo30_2021_hem_utm51n_30m.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/derived/dongshan_envelope_glo30_2021_hem_wgs84.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/derived/dongshan_envelope_glo30_2021_utm51n_30m.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/derived/dongshan_envelope_glo30_2021_wbm_utm51n_30m.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/derived/dongshan_envelope_glo30_2021_wbm_wgs84.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/derived/dongshan_envelope_glo30_2021_wgs84.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/provenance/aws_copernicus_dem_readme.html",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/provenance/aws_registry_copernicus_dem.html",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/provenance/Copernicus_DEM_Product_Handbook_i5.0.pdf",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/provenance/Copernicus_DSM_COG_10_N30_00_E120_00_DEM_listing.xml",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/provenance/Copernicus_DSM_COG_10_N31_00_E120_00_DEM_listing.xml",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/provenance/copernicus_product_page.html",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/provenance/License-COPDEM-30.pdf",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N30_00_E120_00_DEM/AUXFILES/Copernicus_DSM_10_N30_00_E120_00_ACM.kml",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N30_00_E120_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N30_00_E120_00_EDM.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N30_00_E120_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N30_00_E120_00_FLM.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N30_00_E120_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N30_00_E120_00_HEM.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N30_00_E120_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N30_00_E120_00_WBM.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N30_00_E120_00_DEM/Copernicus_DSM_10_N30_00_E120_00.xml",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N30_00_E120_00_DEM/Copernicus_DSM_COG_10_N30_00_E120_00_DEM.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N30_00_E120_00_DEM/INFO/eula_F.pdf",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N30_00_E120_00_DEM/PREVIEW/Copernicus_DSM_10_N30_00_E120_00_DEM_ABS_QL.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N30_00_E120_00_DEM/PREVIEW/Copernicus_DSM_10_N30_00_E120_00_DEM_QL.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N30_00_E120_00_DEM/PREVIEW/Copernicus_DSM_10_N30_00_E120_00_EDM_QL.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N30_00_E120_00_DEM/PREVIEW/Copernicus_DSM_10_N30_00_E120_00_FLM_QL.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N30_00_E120_00_DEM/PREVIEW/Copernicus_DSM_10_N30_00_E120_00_HEM_QL.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N30_00_E120_00_DEM/PREVIEW/Copernicus_DSM_10_N30_00_E120_00_QL.kml",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N30_00_E120_00_DEM/PREVIEW/Copernicus_DSM_10_N30_00_E120_00_SRC.kml",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N30_00_E120_00_DEM/PREVIEW/Copernicus_DSM_10_N30_00_E120_00_WBM_QL.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N31_00_E120_00_DEM/AUXFILES/Copernicus_DSM_10_N31_00_E120_00_ACM.kml",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N31_00_E120_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N31_00_E120_00_EDM.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N31_00_E120_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N31_00_E120_00_FLM.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N31_00_E120_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N31_00_E120_00_HEM.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N31_00_E120_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N31_00_E120_00_WBM.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N31_00_E120_00_DEM/Copernicus_DSM_10_N31_00_E120_00.xml",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N31_00_E120_00_DEM/Copernicus_DSM_COG_10_N31_00_E120_00_DEM.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N31_00_E120_00_DEM/INFO/eula_F.pdf",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N31_00_E120_00_DEM/PREVIEW/Copernicus_DSM_10_N31_00_E120_00_DEM_ABS_QL.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N31_00_E120_00_DEM/PREVIEW/Copernicus_DSM_10_N31_00_E120_00_DEM_QL.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N31_00_E120_00_DEM/PREVIEW/Copernicus_DSM_10_N31_00_E120_00_EDM_QL.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N31_00_E120_00_DEM/PREVIEW/Copernicus_DSM_10_N31_00_E120_00_FLM_QL.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N31_00_E120_00_DEM/PREVIEW/Copernicus_DSM_10_N31_00_E120_00_HEM_QL.tif",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N31_00_E120_00_DEM/PREVIEW/Copernicus_DSM_10_N31_00_E120_00_QL.kml",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N31_00_E120_00_DEM/PREVIEW/Copernicus_DSM_10_N31_00_E120_00_SRC.kml",
+      "unchanged": true
+    },
+    {
+      "file": "terrain/raw/Copernicus_DSM_COG_10_N31_00_E120_00_DEM/PREVIEW/Copernicus_DSM_10_N31_00_E120_00_WBM_QL.tif",
+      "unchanged": true
+    },
+    {
+      "file": "working/dongshan_sources_utm51n.gpkg",
+      "unchanged": true
+    }
+  ]
+}

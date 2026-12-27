@@ -1,0 +1,54 @@
+{
+  "date": "2026-10-25",
+  "passed": true,
+  "method": "All actual emitted building local bounds transformed by the scene rotation, compared with convex clipping against full nominal canal width/2 swept rectangles and 16-gon node caps. Envelope candidates are narrowed to actual emitted solids intersecting the first 2.2m above each local building base. Full width is conservative because disconnected wetland heads taper in the rendered water model. Only explicitly modelled quays and water stairs qualify as waterfront exceptions.",
+  "buildingCount": 192,
+  "canalCount": 26,
+  "waterBandCount": 638,
+  "overlaps": [
+    {
+      "building": "POI-hanshan-quay--1",
+      "type": "stoneQuay",
+      "canal": "way/1104698619",
+      "envelopeOverlap": 3.541,
+      "nearGroundSolidOverlap": 3.541,
+      "example": {
+        "localSolid": {
+          "x": 0,
+          "y": 1.7000000000000002,
+          "z": 0.09999999999999998,
+          "w": 18,
+          "h": 0.19999999999999996,
+          "d": 1.8,
+          "color": 10659224
+        },
+        "waterSegment": 5,
+        "waterRole": "full-width rectangular segment"
+      }
+    }
+  ],
+  "exceptions": [
+    {
+      "building": "POI-hanshan-quay--1",
+      "type": "stoneQuay",
+      "canal": "way/1104698619",
+      "envelopeOverlap": 3.541,
+      "nearGroundSolidOverlap": 3.541,
+      "example": {
+        "localSolid": {
+          "x": 0,
+          "y": 1.7000000000000002,
+          "z": 0.09999999999999998,
+          "w": 18,
+          "h": 0.19999999999999996,
+          "d": 1.8,
+          "color": 10659224
+        },
+        "waterSegment": 5,
+        "waterRole": "full-width rectangular segment"
+      },
+      "reason": "explicit waterfront structure: stone quay / water access steps intentionally meet water"
+    }
+  ],
+  "conflicts": []
+}

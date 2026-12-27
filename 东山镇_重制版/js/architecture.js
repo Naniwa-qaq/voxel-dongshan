@@ -20,6 +20,7 @@
   };
   function emitter(builder) {
     let count = 0;
+    const windowOpenings = [];
     const bounds = { minX: Infinity, maxX: -Infinity, minY: Infinity, maxY: -Infinity, minZ: Infinity, maxZ: -Infinity };
     function box(x0, y0, z0, x1, y1, z1, color) {
       x0 = q(x0); y0 = q(y0); z0 = q(z0); x1 = q(x1); y1 = q(y1); z1 = q(z1);
@@ -30,14 +31,21 @@
       bounds.minZ = Math.min(bounds.minZ, z0); bounds.maxZ = Math.max(bounds.maxZ, z1);
       count++;
     }
+    box.opening = o => windowOpenings.push(o);
     function sub(tx, ty, tz, quarter) {
       const r = ((quarter || 0) % 4 + 4) % 4;
-      return function (x0, y0, z0, x1, y1, z1, c) {
+      const local = function (x0, y0, z0, x1, y1, z1, c) {
         const pts = [[x0, z0], [x1, z0], [x0, z1], [x1, z1]].map(([x, z]) => r === 0 ? [x, z] : r === 1 ? [z, -x] : r === 2 ? [-x, -z] : [-z, x]);
         box(tx + Math.min(...pts.map(p => p[0])), ty + y0, tz + Math.min(...pts.map(p => p[1])), tx + Math.max(...pts.map(p => p[0])), ty + y1, tz + Math.max(...pts.map(p => p[1])), c);
       };
+      local.opening = o => {
+        const turn = (x,z) => r===0?[x,z]:r===1?[z,-x]:r===2?[-x,-z]:[-z,x];
+        const [x,z]=turn(o.x,o.z),[nx,nz]=turn(o.axis==='x'?o.sign:0,o.axis==='z'?o.sign:0);
+        windowOpenings.push({...o,x:x+tx,y:o.y+ty,z:z+tz,axis:nx?'x':'z',sign:nx||nz});
+      };
+      return local;
     }
-    return { box, sub, bounds, count: () => count };
+    return { box, sub, bounds, windowOpenings, count: () => count };
   }
   /* Each facade is cut into horizontal bands and sorted solid spans. There is
      no wall box behind a door/window; the recessed panel is a separate solid. */
@@ -63,6 +71,7 @@
     for (const o of openings) {
       const l = q(o.x - o.w / 2), r = q(o.x + o.w / 2), b = o.y, t = q(o.y + o.h);
       const frame = modern ? P.modernFrame : P.wood;
+      if (!o.door && B.opening) B.opening({x:axis==='z'?o.x:sign*(face-.3),y:q(b+o.h/2),z:axis==='z'?sign*(face-.3):o.x,w:q(o.w-.4),h:q(o.h-.4),axis,sign,kind:modern?'glazed':'timber-screen'});
       // Board/pane sits at the inner half of the 0.4 m wall, leaving real reveals.
       emit(l, b, -.4, r, t, -.2, o.door ? P.woodDark : (modern ? P.glass : P.recess));
       emit(l, b, -.2, l + .2, t, 0, frame);
@@ -137,8 +146,18 @@
       }
       if (!opt.noGable) {
         const whiteDepth = Math.min(d / 2, Math.max(.2, inner));
-        B(-w / 2, yi, -whiteDepth, -w / 2 + .4, yi + .2, whiteDepth, P.wallShade);
-        B(w / 2 - .4, yi, -whiteDepth, w / 2, yi + .2, whiteDepth, P.wallLight);
+        // A small loft ventilator interrupts the otherwise blank gable. It is
+        // split through the masonry, with a recessed panel and louvred slots.
+        const vent = d >= 5.6 && yi >= y + .4 - .01 && yi < y + 1.2 - .01 && whiteDepth >= .6;
+        for (const side of [-1,1]) {
+          const xa=side>0?w/2-.4:-w/2,xb=side>0?w/2:-w/2+.4;
+          if(vent) {
+            B(xa,yi,-whiteDepth,xb,yi+.2,-.4,side>0?P.wallLight:P.wallShade);
+            B(xa,yi,.4,xb,yi+.2,whiteDepth,side>0?P.wallLight:P.wallShade);
+            B(side>0?w/2-.4:-w/2+.2,yi,-.4,side>0?w/2-.2:-w/2+.4,yi+.2,.4,P.recess);
+            if(i%2===0)B(side>0?w/2-.2:-w/2,yi,-.4,side>0?w/2:-w/2+.2,yi+.2,.4,P.woodDark);
+          } else B(xa,yi,-whiteDepth,xb,yi+.2,whiteDepth,side>0?P.wallLight:P.wallShade);
+        }
       }
     }
     const top = q(y + rise);
@@ -315,10 +334,35 @@
   // 0.2 m construction grid. Dimensions regenerate parts rather than scaling.
   function offsetBox(B, tx, ty, tz, quarter) {
     const r = ((quarter || 0) % 4 + 4) % 4;
-    return (x0, y0, z0, x1, y1, z1, c) => {
+    const fn=(x0, y0, z0, x1, y1, z1, c) => {
       const points = [[x0,z0],[x1,z0],[x0,z1],[x1,z1]].map(([x,z]) => r === 1 ? [z,-x] : r === 2 ? [-x,-z] : r === 3 ? [-z,x] : [x,z]);
       B(tx+Math.min(...points.map(p=>p[0])),ty+y0,tz+Math.min(...points.map(p=>p[1])),tx+Math.max(...points.map(p=>p[0])),ty+y1,tz+Math.max(...points.map(p=>p[1])),c);
     };
+    if(B.opening)fn.opening=o=>{const turn=(x,z)=>r===1?[z,-x]:r===2?[-x,-z]:r===3?[-z,x]:[x,z],p=turn(o.x,o.z),n=turn(o.axis==='x'?o.sign:0,o.axis==='z'?o.sign:0);B.opening({...o,x:p[0]+tx,y:o.y+ty,z:p[1]+tz,axis:n[0]?'x':'z',sign:n[0]||n[1]})};
+    return fn;
+  }
+  function weatheringAndServices(B,w,d,H,seed,modern) {
+    const hw=w/2,hd=d/2;
+    // Stone skirting is interrupted at the entrance, rather than painted over
+    // the doorway. Rainwater pipes and corner returns establish wall depth.
+    for(const sign of[-1,1])for(const span of[[-hw,-1.2],[1.2,hw]])if(span[1]>span[0])B(span[0],.4,sign>0?hd:-hd-.2,span[1],.8,sign>0?hd+.2:-hd,P.stoneDark);
+    for(const sign of[-1,1])B(sign>0?hw:-hw-.2,.4,-hd,sign>0?hw+.2:-hw,.8,hd,P.stoneDark);
+    for(const x of[-hw+.6,hw-.6]) {
+      B(x-.1,.8,-hd-.2,x+.1,H-.2,-hd,modern?P.modernFrame:P.stoneDark);
+      B(x-.1,.4,-hd-.4,x+.1,.8,-hd, P.stoneDark);
+    }
+    for(const sign of[-1,1]) {
+      B(-hw-.2,H-.4,sign>0?hd+.2:-hd-.4,hw+.2,H-.2,sign>0?hd+.4:-hd-.2,P.woodDark);
+      for(const x of[-hw,hw-.4]) B(x,.8,sign>0?hd:-hd-.2,x+.4,H-.4,sign>0?hd+.2:-hd,P.wallLight);
+    }
+    if(!modern&&w>=9.6) {
+      // Shallow fixed shutters beside the outer front windows use the same
+      // timber system as the documented village facades.
+      for(const x of[-q(w*.31),q(w*.31)]) for(const side of[-1,1]) {
+        const xx=q(x+side*.9);B(xx-.2,1.6,hd,xx+.2,2.8,hd+.2,P.wood);
+        for(let yy=1.8;yy<2.79;yy+=.4)B(xx-.2,yy,hd+.2,xx+.2,yy+.2,hd+.4,P.woodDark);
+      }
+    }
   }
   const wallTones = [0xe4e0d2, 0xd8d9d0, 0xd4cebc];
   function safeOpenings(list, length, H) {
@@ -368,7 +412,11 @@
         const xx=q((f+seed)%2 ? -d*.18 : d*.16);
         openings.push({x:xx,y:q(base+f*fh+1.6),w:1.0,h:1.0});
       }
+      else if(floors>1&&d>=6.4)openings.push({x:q(-d*.20),y:q(H-1.2),w:.8,h:.6});
       facade(B,d,hw,'x',sign,base,H,safeOpenings(openings,d,H),sign>0?tone:P.wallShade,modern);
+      // A closed neighbouring wall still has a stone foot, a restrained
+      // storey string course and a high ventilator; it is not a blank cube.
+      if(opt.closedSide===sign&&floors>1)B(sign>0?hw:-hw-.2,q(base+fh-.2),-hd,sign>0?hw+.2:-hw,q(base+fh),hd,P.wallShade);
     }
     for(let f=1;f<=floors;f++)B(-hw+.4,base+f*fh-.2,-hd+.4,hw-.4,base+f*fh,hd-.4,modern?P.stone:P.woodDark);
     if(floors>1&&modern)for(const sign of [-1,1])B(-hw,3.4,sign>0?hd:-hd-.2,hw,3.6,sign>0?hd+.2:-hd,P.stone);
@@ -376,6 +424,7 @@
       B(doorX-doorW/2-.2,0,hd,doorX+doorW/2+.2,.2,hd+.6,P.stone);
       B(doorX-doorW/2,.2,hd,doorX+doorW/2,.4,hd+.4,P.base);
     }
+    weatheringAndServices(B,w,d,H,seed,modern);
     const top=opt.ridgeAlongDepth?roof(offsetBox(B,0,0,0,1),d,w,H,seed,{simpleRidge:true}):roof(B,w,d,H,seed,{simpleRidge:true});
     return{width:w,depth:d,height:top,eaveHeight:H,floors,grid:Q,door:{x:doorX,y:base,z:hd+.6,width:doorW,facing:[0,0,1]}};
   }
@@ -538,10 +587,11 @@
     const spec = Object.assign({ type: 'house', seed: 1 }, specification || {}), E = emitter(builder);
     const constructors={courtyard, narrowHouse, rowHouse, sideCourt, workshop, villageHouse, schoolBlock, corridor};
     const info = constructors[spec.type] ? constructors[spec.type](E,spec) : spec.type === 'modern' ? modern(E.box, spec) : spec.type === 'pavilion' ? pavilion(E.box, spec) : ordinary(E.box, spec);
-    info.bounds = Object.assign({}, E.bounds); info.boxCount = E.count();
+    if(['house','shop','modern'].includes(spec.type))weatheringAndServices(E.box,info.width,info.depth,info.eaveHeight,spec.seed,spec.type==='modern');
+    info.bounds = Object.assign({}, E.bounds); info.boxCount = E.count(); info.windowOpenings=E.windowOpenings;
     if(!info.tags)info.tags=spec.type==='courtyard'?['multi-wing','open-courtyard']:spec.type==='modern'?['flat-roof','parapet','metal-frame-windows']:['traditional-gable','recessed-openings'];
     info.source = 'Dongshan local reference forms and Yunshan voxel construction; typological dimensions, not surveyed reconstruction';
     return info;
   }
-  global.DSArchitecture = Object.freeze({ build, palette: P, grid: Q, types:['house','shop','modern','courtyard','pavilion','narrowHouse','rowHouse','sideCourt','workshop','villageHouse','schoolBlock','corridor'], version: '2.1.0' });
+  global.DSArchitecture = Object.freeze({ build, palette: P, grid: Q, types:['house','shop','modern','courtyard','pavilion','narrowHouse','rowHouse','sideCourt','workshop','villageHouse','schoolBlock','corridor'], version: '2.2.0' });
 })(typeof window === 'undefined' ? globalThis : window);

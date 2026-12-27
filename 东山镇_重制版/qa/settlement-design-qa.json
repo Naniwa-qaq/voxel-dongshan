@@ -1,0 +1,44 @@
+{
+  "date": "2026-10-25",
+  "passed": true,
+  "idempotent": true,
+  "tracksSame": true,
+  "fields": [
+    {
+      "id": "dongshan-school::track",
+      "x": 975,
+      "z": -655,
+      "width": 62,
+      "depth": 120,
+      "rotation": 0.73
+    },
+    {
+      "id": "POI-moli-middle-activity",
+      "x": 1142,
+      "z": -474,
+      "width": 62,
+      "depth": 120,
+      "rotation": 0
+    }
+  ],
+  "violations": [],
+  "windowOpenings": 2124,
+  "windowErrors": [],
+  "modelCount": 192,
+  "gridErrors": [],
+  "landUse": {
+    "plots": 50,
+    "orchards": 7,
+    "allotments": 8,
+    "meadows": 0
+  },
+  "sourceRoadAvoidance": [
+    {
+      "id": "unified::way/343590974:0:0",
+      "reason": "同尺度校园田径区完整留空，沿校园南缘绕行后接回既有道路节点",
+      "sourceGeometryUnchanged": true,
+      "designOnly": true
+    }
+  ],
+  "method": "Actual emitted model bounds rotated into C; convex clipping against playing-field polygons and road/canal width strips; all window metadata and solid grid boundaries independently checked."
+}

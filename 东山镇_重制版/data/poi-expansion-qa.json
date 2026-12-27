@@ -1,0 +1,257 @@
+{
+  "version": "2026-10-24-eight-poi-1",
+  "passed": true,
+  "counts": {
+    "pois": 8,
+    "houses": 36,
+    "grounds": 21,
+    "walls": 4,
+    "roads": 12,
+    "sharedTerraces": 6,
+    "removeHouseIds": 12,
+    "removeRoadIds": 6,
+    "removeCompoundIds": 1,
+    "removeCourtyardWallIds": 5,
+    "removeTreeIds": 5
+  },
+  "conflicts": [],
+  "conflictCount": 0,
+  "placements": [
+    {
+      "id": "moli-middle-school",
+      "sourceWgs84": [
+        120.397304905,
+        31.08426756
+      ],
+      "mappedSourceAnchor": [
+        1075.0,
+        -449.07
+      ],
+      "center": [
+        1075.0,
+        -491.0
+      ],
+      "displayDisplacement": [
+        0.0,
+        -41.93
+      ],
+      "displayDisplacementMetres": 41.93,
+      "placementStatus": "source-parcel-representative",
+      "heightLevel": 10.2,
+      "geometryCount": 7
+    },
+    {
+      "id": "moli-primary-school",
+      "sourceWgs84": [
+        120.4017323,
+        31.080852189
+      ],
+      "mappedSourceAnchor": [
+        1326.32,
+        -236.49
+      ],
+      "center": [
+        1330.0,
+        -239.0
+      ],
+      "displayDisplacement": [
+        3.68,
+        -2.51
+      ],
+      "displayDisplacementMetres": 4.45,
+      "placementStatus": "source-parcel-representative",
+      "heightLevel": 5.4,
+      "geometryCount": 8
+    },
+    {
+      "id": "dongshan-bus-terminal",
+      "sourceWgs84": [
+        120.405613266,
+        31.084840747
+      ],
+      "mappedSourceAnchor": [
+        1255.29,
+        -496.93
+      ],
+      "center": [
+        1294.0,
+        -509.0
+      ],
+      "displayDisplacement": [
+        38.71,
+        -12.07
+      ],
+      "displayDisplacementMetres": 40.55,
+      "placementStatus": "source-parcel-representative",
+      "heightLevel": 5.6,
+      "geometryCount": 7
+    },
+    {
+      "id": "fahai-temple",
+      "sourceWgs84": [
+        120.3918743,
+        31.0950032
+      ],
+      "mappedSourceAnchor": [
+        957.75,
+        -862.18
+      ],
+      "center": [
+        958.0,
+        -862.0
+      ],
+      "displayDisplacement": [
+        0.25,
+        0.18
+      ],
+      "displayDisplacementMetres": 0.31,
+      "placementStatus": "candidate-location-conflict",
+      "heightLevel": 89.2,
+      "geometryCount": 4
+    },
+    {
+      "id": "moli-viewing-pavilion",
+      "sourceWgs84": [
+        120.3872325,
+        31.0971525
+      ],
+      "mappedSourceAnchor": [
+        866.68,
+        -921.16
+      ],
+      "center": [
+        866.68,
+        -921.16
+      ],
+      "displayDisplacement": [
+        0.0,
+        0.0
+      ],
+      "displayDisplacementMetres": 0.0,
+      "placementStatus": "candidate-identity",
+      "heightLevel": 217.8,
+      "geometryCount": 3
+    },
+    {
+      "id": "huihetang",
+      "sourceWgs84": null,
+      "mappedSourceAnchor": null,
+      "center": [
+        233.0,
+        21.0
+      ],
+      "displayDisplacement": null,
+      "displayDisplacementMetres": null,
+      "placementStatus": "literature-relative-schematic",
+      "heightLevel": 3.0,
+      "geometryCount": 32
+    },
+    {
+      "id": "zishi-street",
+      "sourceWgs84": null,
+      "mappedSourceAnchor": null,
+      "center": [
+        187.0,
+        38.0
+      ],
+      "displayDisplacement": null,
+      "displayDisplacementMetres": null,
+      "placementStatus": "literature-relative-schematic",
+      "heightLevel": 3.0,
+      "geometryCount": 3
+    },
+    {
+      "id": "hanshan-port",
+      "sourceWgs84": null,
+      "mappedSourceAnchor": null,
+      "center": [
+        13.0,
+        -53.0
+      ],
+      "displayDisplacement": null,
+      "displayDisplacementMetres": null,
+      "placementStatus": "literature-relative-schematic",
+      "heightLevel": 3.6,
+      "geometryCount": 5
+    }
+  ],
+  "removedGenericHouses": [
+    {
+      "id": "LX-021",
+      "replacedBy": "huihetang",
+      "type": "house"
+    },
+    {
+      "id": "LX-043",
+      "replacedBy": "huihetang",
+      "type": "house"
+    },
+    {
+      "id": "LX-045",
+      "replacedBy": "huihetang",
+      "type": "house"
+    },
+    {
+      "id": "LX-051",
+      "replacedBy": "huihetang",
+      "type": "house"
+    },
+    {
+      "id": "LX-054",
+      "replacedBy": "huihetang",
+      "type": "house"
+    },
+    {
+      "id": "LX-058",
+      "replacedBy": "huihetang",
+      "type": "house"
+    },
+    {
+      "id": "LX-090",
+      "replacedBy": "huihetang",
+      "type": "house"
+    },
+    {
+      "id": "LX-093",
+      "replacedBy": "huihetang",
+      "type": "house"
+    },
+    {
+      "id": "LX-098",
+      "replacedBy": "huihetang",
+      "type": "house"
+    },
+    {
+      "id": "LX-101",
+      "replacedBy": "huihetang",
+      "type": "house"
+    },
+    {
+      "id": "LX-102",
+      "replacedBy": "huihetang",
+      "type": "house"
+    },
+    {
+      "id": "LX-104",
+      "replacedBy": "huihetang",
+      "type": "house"
+    }
+  ],
+  "auditPolicy": "OGR polygon intersections in C metric domain. Initial design envelopes: ordinary buildings +1.2m, buses/quays/archways +0.2m; these are preliminary layout buffers, not guaranteed complete asset bounds. Exact generated and rotated solid envelopes are independently checked by 东山镇_重制版/scripts/qa-poi-layout-exact.cjs with results in work/poi-layout-exact-audit.json; that audit is the final building-intersection basis. Open entrance assets and archways intentionally span paths and are excluded from solid-building/road checks. Existing school and garden buildings/grounds are protected.",
+  "exactGeometryAudit": {
+    "script": "东山镇_重制版/scripts/qa-poi-layout-exact.cjs",
+    "report": "work/poi-layout-exact-audit.json",
+    "scope": "Actual DSPOIArchitecture and retained DSContent.varied model envelopes after C-plane rotation; rerun when model geometry changes"
+  },
+  "sourceHashes": {
+    "东山镇_重制版\\data\\unified-map.json": "49d5cb6ad6b43eb1c7613653b54cad9ce2d22110d830037bfd827f787628d3aa",
+    "东山镇_重制版\\js\\town-context.js": "1f5b4d9db93c455d1d8a5b30cc4a45f3d88a7763ef665ceb0c05146a464160a2",
+    "东山镇_资料储备\\2026-10-23_待建场所\\poi-reserve.json": "c021c3ad9f45f0fd121672270fff896ac56b8aa9ba21418878bafccdaf1c0baf"
+  },
+  "checks": {
+    "allEightHaveGeometry": true,
+    "unlocatedWgsRemainsNull": true,
+    "allComponentScaleOne": true,
+    "protectedFacilitiesNotRemoved": true
+  }
+}

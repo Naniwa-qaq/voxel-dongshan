@@ -1,0 +1,317 @@
+{
+  "date": "2026-10-25",
+  "passed": true,
+  "checks": [
+    {
+      "name": "restored 23 omitted source waterways",
+      "passed": true
+    },
+    {
+      "name": "configuration idempotent",
+      "passed": true
+    },
+    {
+      "name": "both source sides retained instead of dropping shorter split",
+      "passed": true
+    },
+    {
+      "name": "display water avoids current school and garden parcels",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "water profiles and widths finite",
+      "passed": true
+    },
+    {
+      "name": "canal bed shallow and near the local water level",
+      "passed": true
+    },
+    {
+      "name": "positive inland water elevation instead of forced lake zero",
+      "passed": true
+    },
+    {
+      "name": "riparian moisture falls away from water",
+      "passed": true
+    },
+    {
+      "name": "water and mainland geometries finite",
+      "passed": true
+    },
+    {
+      "name": "context contains both actual lake and land outside the frame",
+      "passed": true,
+      "detail": {
+        "landQuads": 91667,
+        "waterQuads": 55000,
+        "wallQuads": 18048,
+        "voxelContext": true,
+        "frameBlendMetres": 64,
+        "sharedWaterMesh": true,
+        "colorSpace": "THREE.Color(0x708e60) linear RGB",
+        "extent": {
+          "minX": -2600,
+          "maxX": 3600,
+          "minZ": -2800,
+          "maxZ": 2100
+        },
+        "source": "OSM lake / filtered DSM; out-of-source land is display continuation"
+      }
+    },
+    {
+      "name": "water geometry is masked instead of a world-covering plane",
+      "passed": true,
+      "detail": {
+        "lakeQuads": 1580,
+        "riverQuads": 73930,
+        "triangles": 151874
+      }
+    },
+    {
+      "name": "context shares core linear ground colour and one water draw",
+      "passed": true
+    },
+    {
+      "name": "background uses only horizontal tops and vertical walls",
+      "passed": true,
+      "detail": {
+        "slopedFaces": 0,
+        "wallQuads": 18048
+      }
+    },
+    {
+      "name": "real scene river water stays within .95m of local terrain",
+      "passed": true,
+      "detail": {
+        "maxBankToWater": 0.8923886355932309,
+        "worstSamples": [
+          {
+            "id": "water-network::way/1104624076:0",
+            "x": 1279.7346610169493,
+            "z": -362.84,
+            "natural": 6.7047819382203455,
+            "level": 5.812393302627115,
+            "cut": 0.8923886355932309
+          },
+          {
+            "id": "water-network::way/1104624076:0",
+            "x": 1280.4830084745763,
+            "z": -362.84,
+            "natural": 6.66856585597458,
+            "level": 5.8024631542796525,
+            "cut": 0.8661027016949276
+          },
+          {
+            "id": "water-network::way/1104624076:0",
+            "x": 1359.7671875,
+            "z": -147.54,
+            "natural": 4.2259737007812515,
+            "level": 3.3754473025669665,
+            "cut": 0.850526398214285
+          },
+          {
+            "id": "water-network::way/1104691358:0",
+            "x": 1187.254375,
+            "z": 379.93625,
+            "natural": 3.391856876679692,
+            "level": 2.5413907364453374,
+            "cut": 0.8504661402343547
+          },
+          {
+            "id": "water-network::way/1104624076:0",
+            "x": 1360.5166964285713,
+            "z": -147.54,
+            "natural": 4.210888199062511,
+            "level": 3.3616419700446474,
+            "cut": 0.8492462290178637
+          },
+          {
+            "id": "water-network::way/1104624076:0",
+            "x": 1278.9863135593223,
+            "z": -362.84,
+            "natural": 6.668517768771198,
+            "level": 5.822323450974576,
+            "cut": 0.8461943177966225
+          },
+          {
+            "id": "water-network::way/1104622237:0",
+            "x": 1359.89765625,
+            "z": -147.54,
+            "natural": 4.23236582148437,
+            "level": 3.38771790128349,
+            "cut": 0.8446479202008801
+          },
+          {
+            "id": "water-network::way/1104691358:0",
+            "x": 1186.9678124999998,
+            "z": 380.571875,
+            "natural": 3.383922615087908,
+            "level": 2.5542549733008126,
+            "cut": 0.8296676417870952
+          },
+          {
+            "id": "water-network::way/1104622237:0",
+            "x": 1359.1921874999998,
+            "z": -147.54,
+            "natural": 4.1978024382812364,
+            "level": 3.368978926004469,
+            "cut": 0.8288235122767675
+          },
+          {
+            "id": "water-network::way/1104624076:0",
+            "x": 1361.2662053571428,
+            "z": -147.54,
+            "natural": 4.17245975203126,
+            "level": 3.3478366375223283,
+            "cut": 0.824623114508932
+          }
+        ]
+      }
+    }
+  ],
+  "profile": {
+    "canals": 26,
+    "segments": 2289,
+    "profile": "display-shallow-graded",
+    "localBankToWaterLimit": 0.8,
+    "maxBankToWater": 0.6636699999999998
+  },
+  "actualProfile": {
+    "canals": 26,
+    "segments": 2289,
+    "profile": "display-shallow-graded",
+    "localBankToWaterLimit": 0.8,
+    "maxBankToWater": 0.8923886355932309
+  },
+  "riverCuts": {
+    "maxBankToWater": 0.8923886355932309,
+    "worstSamples": [
+      {
+        "id": "water-network::way/1104624076:0",
+        "x": 1279.7346610169493,
+        "z": -362.84,
+        "natural": 6.7047819382203455,
+        "level": 5.812393302627115,
+        "cut": 0.8923886355932309
+      },
+      {
+        "id": "water-network::way/1104624076:0",
+        "x": 1280.4830084745763,
+        "z": -362.84,
+        "natural": 6.66856585597458,
+        "level": 5.8024631542796525,
+        "cut": 0.8661027016949276
+      },
+      {
+        "id": "water-network::way/1104624076:0",
+        "x": 1359.7671875,
+        "z": -147.54,
+        "natural": 4.2259737007812515,
+        "level": 3.3754473025669665,
+        "cut": 0.850526398214285
+      },
+      {
+        "id": "water-network::way/1104691358:0",
+        "x": 1187.254375,
+        "z": 379.93625,
+        "natural": 3.391856876679692,
+        "level": 2.5413907364453374,
+        "cut": 0.8504661402343547
+      },
+      {
+        "id": "water-network::way/1104624076:0",
+        "x": 1360.5166964285713,
+        "z": -147.54,
+        "natural": 4.210888199062511,
+        "level": 3.3616419700446474,
+        "cut": 0.8492462290178637
+      },
+      {
+        "id": "water-network::way/1104624076:0",
+        "x": 1278.9863135593223,
+        "z": -362.84,
+        "natural": 6.668517768771198,
+        "level": 5.822323450974576,
+        "cut": 0.8461943177966225
+      },
+      {
+        "id": "water-network::way/1104622237:0",
+        "x": 1359.89765625,
+        "z": -147.54,
+        "natural": 4.23236582148437,
+        "level": 3.38771790128349,
+        "cut": 0.8446479202008801
+      },
+      {
+        "id": "water-network::way/1104691358:0",
+        "x": 1186.9678124999998,
+        "z": 380.571875,
+        "natural": 3.383922615087908,
+        "level": 2.5542549733008126,
+        "cut": 0.8296676417870952
+      },
+      {
+        "id": "water-network::way/1104622237:0",
+        "x": 1359.1921874999998,
+        "z": -147.54,
+        "natural": 4.1978024382812364,
+        "level": 3.368978926004469,
+        "cut": 0.8288235122767675
+      },
+      {
+        "id": "water-network::way/1104624076:0",
+        "x": 1361.2662053571428,
+        "z": -147.54,
+        "natural": 4.17245975203126,
+        "level": 3.3478366375223283,
+        "cut": 0.824623114508932
+      }
+    ]
+  },
+  "source": {
+    "file": "东山镇_数据/working/dongshan_sources_utm51n.gpkg",
+    "sha256": "09e81f7e043fb75a7b75c38acac8172e14761f85d6259169b4320ba7b83929b1"
+  },
+  "policy": {
+    "source": "东山镇_数据/working/dongshan_sources_utm51n.gpkg: osm_waterways / osm_water_polygons",
+    "sourceWaterbody": "relation/1126533",
+    "displayDesign": "河宽、水位、浅床、草坡为显示设计；上下游未调查处不补造事实支流。源线与设施冲突的显示避让写入 displayAvoidance。",
+    "sourceCanalCount": 3,
+    "restoredCanalCount": 23,
+    "unverifiedNames": "源河网未给出名称的段不强认寒山港。"
+  },
+  "displayAvoidances": [
+    {
+      "id": "water-network::way/1104622237:0",
+      "parcels": [
+        "chunzailou-garden + moli-primary-school + building:TC-51bc45c6"
+      ]
+    },
+    {
+      "id": "water-network::way/1104624055:0",
+      "parcels": [
+        "chunzailou-garden + moli-primary-school + building:TC-51bc45c6"
+      ]
+    },
+    {
+      "id": "water-network::way/1104624073:0",
+      "parcels": [
+        "dongshan-school + moli-middle-school + building:TC-9f2f7b2d",
+        "chunzailou-garden + moli-primary-school + building:TC-51bc45c6"
+      ]
+    },
+    {
+      "id": "water-network::way/1104624076:0",
+      "parcels": [
+        "chunzailou-garden + moli-primary-school + building:TC-51bc45c6"
+      ]
+    },
+    {
+      "id": "water-network::way/1104624078:0",
+      "parcels": [
+        "chunzailou-garden + moli-primary-school + building:TC-51bc45c6"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "version": "2026-10-24-day-night-1",
+  "passed": true,
+  "checks": [
+    {
+      "name": "all schedules finite and within the dimmer range",
+      "passed": true
+    },
+    {
+      "name": "residences mostly occupied in the evening, a minority awake late",
+      "passed": true,
+      "detail": {
+        "evening": 0.67333984375,
+        "late": 0.083740234375,
+        "deepNight": 0.02734375
+      }
+    },
+    {
+      "name": "morning residents differ from all-night occupancy",
+      "passed": true
+    },
+    {
+      "name": "classrooms close earlier than the bus terminal",
+      "passed": true,
+      "detail": {
+        "schoolAt21": 0.08837890625,
+        "transitAt21": 1
+      }
+    },
+    {
+      "name": "streetlights share one 18:15 / 06:00 dimmer",
+      "passed": true
+    },
+    {
+      "name": "night reaches a dark blue sky and midday reaches daylight",
+      "passed": true
+    },
+    {
+      "name": "fixed seeds reproduce occupancy across reloads",
+      "passed": true
+    },
+    {
+      "name": "all existing and newly added facade systems supply real recessed panes",
+      "passed": true,
+      "detail": {
+        "panes": 2128,
+        "kinds": [
+          "residential",
+          "commerce",
+          "school",
+          "heritage",
+          "transit"
+        ]
+      }
+    },
+    {
+      "name": "window emitters preserve actual room pane positions and facade depth",
+      "passed": true
+    },
+    {
+      "name": "no full-wall or whole-building emissive surface",
+      "passed": true
+    },
+    {
+      "name": "explicit facade openings take precedence over legacy pane solids",
+      "passed": true
+    },
+    {
+      "name": "lamps follow roads, avoid building interiors and water",
+      "passed": true,
+      "detail": {
+        "lamps": 143
+      }
+    },
+    {
+      "name": "nearby road segments do not duplicate lamp poles",
+      "passed": true
+    },
+    {
+      "name": "visible day/night state updates sky, sun and warm panes together",
+      "passed": true
+    },
+    {
+      "name": "real lights are bounded to four and all other fixtures are instanced",
+      "passed": true
+    },
+    {
+      "name": "all lighting instance transforms are finite",
+      "passed": true
+    },
+    {
+      "name": "ground pools follow ground and keep water clear",
+      "passed": true
+    },
+    {
+      "name": "time can play, pause and wrap continuously",
+      "passed": true
+    },
+    {
+      "name": "pause retains the selected time",
+      "passed": true
+    },
+    {
+      "name": "lighting can be disposed without removing the world",
+      "passed": true
+    }
+  ],
+  "profile": {
+    "residential": {
+      "0": 0.0693359375,
+      "3": 0.02734375,
+      "6": 0.241455078125,
+      "12": 0,
+      "19": 0.672119140625,
+      "21": 0.67333984375,
+      "23": 0.1962890625,
+      "5.5": 0.154541015625,
+      "6.1": 0.241455078125,
+      "17.5": 0.083984375,
+      "18.2": 0.355712890625,
+      "18.25": 0.37841796875,
+      "18.3": 0.398193359375,
+      "23.5": 0.083740234375
+    },
+    "school": {
+      "0": 0.045654296875,
+      "3": 0.045654296875,
+      "6": 0.3125,
+      "12": 0,
+      "19": 0.4384765625,
+      "21": 0.08837890625,
+      "23": 0.045654296875,
+      "5.5": 0.045654296875,
+      "6.1": 0.46337890625,
+      "17.5": 0.4775390625,
+      "18.2": 0.4775390625,
+      "18.25": 0.4775390625,
+      "18.3": 0.4775390625,
+      "23.5": 0.045654296875
+    },
+    "transit": {
+      "0": 0.158935546875,
+      "3": 0.158935546875,
+      "6": 1,
+      "12": 0,
+      "19": 1,
+      "21": 1,
+      "23": 0.158935546875,
+      "5.5": 1,
+      "6.1": 1,
+      "17.5": 1,
+      "18.2": 1,
+      "18.25": 1,
+      "18.3": 1,
+      "23.5": 0.158935546875
+    },
+    "commerce": {
+      "0": 0,
+      "3": 0,
+      "6": 0.119140625,
+      "12": 0,
+      "19": 1,
+      "21": 1,
+      "23": 0.306884765625,
+      "5.5": 0.119140625,
+      "6.1": 0.119140625,
+      "17.5": 0.582763671875,
+      "18.2": 1,
+      "18.25": 1,
+      "18.3": 1,
+      "23.5": 0.034423828125
+    },
+    "heritage": {
+      "0": 0.045654296875,
+      "3": 0.045654296875,
+      "6": 0,
+      "12": 0,
+      "19": 1,
+      "21": 0.518310546875,
+      "23": 0.045654296875,
+      "5.5": 0.045654296875,
+      "6.1": 0,
+      "17.5": 0.25146484375,
+      "18.2": 1,
+      "18.25": 1,
+      "18.3": 1,
+      "23.5": 0.045654296875
+    }
+  },
+  "captures": {
+    "3": {
+      "version": "2026-10-25-day-night-2",
+      "hour": 3,
+      "running": false,
+      "lamps": 143,
+      "windowPanes": 2128,
+      "litWindows": 29,
+      "streetlightFactor": 1,
+      "realLocalLights": 4,
+      "poolTiles": 13960,
+      "fixtureDrawCalls": 5,
+      "haloInstances": 143,
+      "windowByKind": {
+        "residential": 1364,
+        "commerce": 30,
+        "school": 526,
+        "heritage": 193,
+        "transit": 15
+      },
+      "windowByMethod": {
+        "window-opening": 2100,
+        "emitted-pane": 28
+      },
+      "schedulePolicy": "路灯18:15前后统一渐亮、06:00渐灭；住宅共用建筑作息，再由房间固定种子错峰，商业、公交、学校采用不同作息；时刻为设计示意。",
+      "windowPolicy": "优先使用模型真实窗洞元数据，发光薄片置于凹窗板外表面、木格与窗框之后；旧类型只识别实际发出的薄窗板，不猜测实墙位置。",
+      "night": 1,
+      "label": "深夜",
+      "litBuildings": 5,
+      "litWindowByKind": {
+        "residential": 20,
+        "heritage": 9
+      },
+      "sunOffset": [
+        -304.05591591021545,
+        18,
+        165
+      ],
+      "activeLocalLights": 4,
+      "sky": "14233d",
+      "sun": 0,
+      "ambient": 0.44
+    },
+    "12": {
+      "version": "2026-10-25-day-night-2",
+      "hour": 12,
+      "running": false,
+      "lamps": 143,
+      "windowPanes": 2128,
+      "litWindows": 0,
+      "streetlightFactor": 0,
+      "realLocalLights": 4,
+      "poolTiles": 13960,
+      "fixtureDrawCalls": 5,
+      "haloInstances": 143,
+      "windowByKind": {
+        "residential": 1364,
+        "commerce": 30,
+        "school": 526,
+        "heritage": 193,
+        "transit": 15
+      },
+      "windowByMethod": {
+        "window-opening": 2100,
+        "emitted-pane": 28
+      },
+      "schedulePolicy": "路灯18:15前后统一渐亮、06:00渐灭；住宅共用建筑作息，再由房间固定种子错峰，商业、公交、学校采用不同作息；时刻为设计示意。",
+      "windowPolicy": "优先使用模型真实窗洞元数据，发光薄片置于凹窗板外表面、木格与窗框之后；旧类型只识别实际发出的薄窗板，不猜测实墙位置。",
+      "night": 0,
+      "label": "正午",
+      "litBuildings": 0,
+      "litWindowByKind": {},
+      "sunOffset": [
+        -2.6329906181668095e-14,
+        490,
+        165
+      ],
+      "activeLocalLights": 0,
+      "sky": "b1c9d0",
+      "sun": 2.45,
+      "ambient": 1.5
+    },
+    "19": {
+      "version": "2026-10-25-day-night-2",
+      "hour": 19,
+      "running": false,
+      "lamps": 143,
+      "windowPanes": 2128,
+      "litWindows": 1087,
+      "streetlightFactor": 1,
+      "realLocalLights": 4,
+      "poolTiles": 13960,
+      "fixtureDrawCalls": 5,
+      "haloInstances": 143,
+      "windowByKind": {
+        "residential": 1364,
+        "commerce": 30,
+        "school": 526,
+        "heritage": 193,
+        "transit": 15
+      },
+      "windowByMethod": {
+        "window-opening": 2100,
+        "emitted-pane": 28
+      },
+      "schedulePolicy": "路灯18:15前后统一渐亮、06:00渐灭；住宅共用建筑作息，再由房间固定种子错峰，商业、公交、学校采用不同作息；时刻为设计示意。",
+      "windowPolicy": "优先使用模型真实窗洞元数据，发光薄片置于凹窗板外表面、木格与窗框之后；旧类型只识别实际发出的薄窗板，不猜测实墙位置。",
+      "night": 1,
+      "label": "夜晚",
+      "litBuildings": 131,
+      "litWindowByKind": {
+        "residential": 715,
+        "commerce": 26,
+        "school": 194,
+        "heritage": 143,
+        "transit": 9
+      },
+      "sunOffset": [
+        415.3481053042994,
+        18,
+        165
+      ],
+      "activeLocalLights": 4,
+      "sky": "1c2740",
+      "sun": 0,
+      "ambient": 0.44
+    },
+    "21": {
+      "version": "2026-10-25-day-night-2",
+      "hour": 21,
+      "running": false,
+      "lamps": 143,
+      "windowPanes": 2128,
+      "litWindows": 803,
+      "streetlightFactor": 1,
+      "realLocalLights": 4,
+      "poolTiles": 13960,
+      "fixtureDrawCalls": 5,
+      "haloInstances": 143,
+      "windowByKind": {
+        "residential": 1364,
+        "commerce": 30,
+        "school": 526,
+        "heritage": 193,
+        "transit": 15
+      },
+      "windowByMethod": {
+        "window-opening": 2100,
+        "emitted-pane": 28
+      },
+      "schedulePolicy": "路灯18:15前后统一渐亮、06:00渐灭；住宅共用建筑作息，再由房间固定种子错峰，商业、公交、学校采用不同作息；时刻为设计示意。",
+      "windowPolicy": "优先使用模型真实窗洞元数据，发光薄片置于凹窗板外表面、木格与窗框之后；旧类型只识别实际发出的薄窗板，不猜测实墙位置。",
+      "night": 1,
+      "label": "夜晚",
+      "litBuildings": 116,
+      "litWindowByKind": {
+        "residential": 702,
+        "commerce": 26,
+        "school": 5,
+        "heritage": 61,
+        "transit": 9
+      },
+      "sunOffset": [
+        304.0559159102155,
+        18,
+        165
+      ],
+      "activeLocalLights": 4,
+      "sky": "14233d",
+      "sun": 0,
+      "ambient": 0.44
+    },
+    "23.5": {
+      "version": "2026-10-25-day-night-2",
+      "hour": 23.5,
+      "running": false,
+      "lamps": 143,
+      "windowPanes": 2128,
+      "litWindows": 100,
+      "streetlightFactor": 1,
+      "realLocalLights": 4,
+      "poolTiles": 13960,
+      "fixtureDrawCalls": 5,
+      "haloInstances": 143,
+      "windowByKind": {
+        "residential": 1364,
+        "commerce": 30,
+        "school": 526,
+        "heritage": 193,
+        "transit": 15
+      },
+      "windowByMethod": {
+        "window-opening": 2100,
+        "emitted-pane": 28
+      },
+      "schedulePolicy": "路灯18:15前后统一渐亮、06:00渐灭；住宅共用建筑作息，再由房间固定种子错峰，商业、公交、学校采用不同作息；时刻为设计示意。",
+      "windowPolicy": "优先使用模型真实窗洞元数据，发光薄片置于凹窗板外表面、木格与窗框之后；旧类型只识别实际发出的薄窗板，不猜测实墙位置。",
+      "night": 1,
+      "label": "深夜",
+      "litBuildings": 16,
+      "litWindowByKind": {
+        "residential": 90,
+        "commerce": 1,
+        "heritage": 9
+      },
+      "sunOffset": [
+        56.1262626546222,
+        18,
+        165
+      ],
+      "activeLocalLights": 4,
+      "sky": "14233d",
+      "sun": 0,
+      "ambient": 0.44
+    },
+    "5.5": {
+      "version": "2026-10-25-day-night-2",
+      "hour": 5.5,
+      "running": false,
+      "lamps": 143,
+      "windowPanes": 2128,
+      "litWindows": 145,
+      "streetlightFactor": 1,
+      "realLocalLights": 4,
+      "poolTiles": 13960,
+      "fixtureDrawCalls": 5,
+      "haloInstances": 143,
+      "windowByKind": {
+        "residential": 1364,
+        "commerce": 30,
+        "school": 526,
+        "heritage": 193,
+        "transit": 15
+      },
+      "windowByMethod": {
+        "window-opening": 2100,
+        "emitted-pane": 28
+      },
+      "schedulePolicy": "路灯18:15前后统一渐亮、06:00渐灭；住宅共用建筑作息，再由房间固定种子错峰，商业、公交、学校采用不同作息；时刻为设计示意。",
+      "windowPolicy": "优先使用模型真实窗洞元数据，发光薄片置于凹窗板外表面、木格与窗框之后；旧类型只识别实际发出的薄窗板，不猜测实墙位置。",
+      "night": 1,
+      "label": "拂晓",
+      "litBuildings": 25,
+      "litWindowByKind": {
+        "residential": 127,
+        "heritage": 9,
+        "transit": 9
+      },
+      "sunOffset": [
+        -426.32129039073845,
+        18,
+        165
+      ],
+      "activeLocalLights": 4,
+      "sky": "43455c",
+      "sun": 0,
+      "ambient": 0.44
+    }
+  }
+}

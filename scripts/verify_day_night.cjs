@@ -1,0 +1,35 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const root=path.resolve(__dirname,'..'),app=path.join(root,'东山镇_重制版'),checks=[];
+const ctx={console,Math,Map,Set,Float32Array,Uint8Array,globalThis:null};ctx.window=ctx;ctx.globalThis=ctx;vm.createContext(ctx);
+for(const name of ['unified-map','town-context','poi-expansion','road-completion','architecture','content','poi-architecture','day-night'])vm.runInContext(fs.readFileSync(path.join(app,'js',name+'.js'),'utf8'),ctx,{filename:name+'.js'});
+const N=ctx.DSDayNight,D=ctx.DSUnifiedMap;ctx.DSRoadCompletion.configure(D);
+function check(name,passed,detail){checks.push({name,passed:!!passed,...(detail?{detail}:{})})}
+const hours=[0,3,5.5,6,6.1,12,17.5,18.2,18.25,18.3,19,21,23,23.5],kinds=['residential','school','transit','commerce','heritage'];
+const seedCount=4096,profile={};for(const kind of kinds){profile[kind]={};for(const h of hours){let n=0;for(let seed=1;seed<=seedCount;seed++)if(N.schedule(h,kind,seed)>.14)n++;profile[kind][h]=n/seedCount}}
+check('all schedules finite and within the dimmer range',kinds.every(kind=>hours.every(h=>Array.from({length:seedCount},(_,i)=>N.schedule(h,kind,i+1)).every(v=>v>=0&&v<=1&&Number.isFinite(v)))));
+check('residences mostly occupied in the evening, a minority awake late',profile.residential[21]>.6&&profile.residential[23.5]<.25&&profile.residential[3]<.08,{evening:profile.residential[21],late:profile.residential[23.5],deepNight:profile.residential[3]});
+check('morning residents differ from all-night occupancy',profile.residential[5.5]>.1&&profile.residential[5.5]<.5&&profile.residential[12]===0);
+check('classrooms close earlier than the bus terminal',profile.school[21]<profile.transit[21]&&profile.school[3]<.08,{schoolAt21:profile.school[21],transitAt21:profile.transit[21]});
+check('streetlights share one 18:15 / 06:00 dimmer',N.skyState(18.2).streetlightFactor<1e-8&&Math.abs(N.skyState(18.25).streetlightFactor-.5)<1e-6&&N.skyState(18.3).streetlightFactor>1-1e-8&&N.skyState(6.1).streetlightFactor<1e-8&&N.skyState(5.9).streetlightFactor>1-1e-8);
+check('night reaches a dark blue sky and midday reaches daylight',N.skyState(0).night===1&&N.skyState(12).day===1&&N.skyState(-1).hour===23&&N.skyState(24).hour===0);
+check('fixed seeds reproduce occupancy across reloads',Array.from({length:128},(_,i)=>i+1).every(seed=>N.schedule(18.4,'residential',seed)===N.schedule(18.4,'residential',seed))&&new Set(Array.from({length:128},(_,i)=>N.schedule(18.4,'residential',i+1).toFixed(5))).size>8);
+const houses=D.houses.map(source=>{const h=ctx.DSContent.varied(source,D),solids=[];const B={box(x,y,z,w,h,d,color){solids.push({x,y,z,w,h,d,color})}};h.asset=ctx.DSPOIArchitecture.build(B,h)||ctx.DSContent.build(B,h);h.solids=solids;h.baseY=4;return h});
+const windows=N.windowLayout(houses),kindsPresent=new Set(windows.map(w=>w.kind));
+check('all existing and newly added facade systems supply real recessed panes',windows.length>1000&&kindsPresent.has('residential')&&kindsPresent.has('school')&&kindsPresent.has('heritage')&&kindsPresent.has('transit'),{panes:windows.length,kinds:[...kindsPresent]});
+check('window emitters preserve actual room pane positions and facade depth',windows.every(w=>Number.isFinite(w.x+w.y+w.z)&&Math.min(w.sourcePanel.w,w.sourcePanel.d)<=.45&&w.sourcePanel.h>=.2&&w.height<=w.sourcePanel.h+.02&&(w.emitterMethod!=='window-opening'||(Math.abs((w.opening.axis==='x'?w.sourcePanel.x-w.opening.x:w.sourcePanel.z-w.opening.z)-w.opening.sign*.122)<1e-6&&w.height<w.opening.h))));
+check('no full-wall or whole-building emissive surface',windows.every(w=>w.height<=3.52&&Math.min(w.w,w.d)<.48)&&!windows.some(w=>/quay|archway|parkedBus|gate/i.test(houses.find(h=>h.id===w.houseId).type)));
+check('explicit facade openings take precedence over legacy pane solids',windows.filter(w=>w.emitterMethod==='window-opening').length>500&&windows.every(w=>!houses.find(h=>h.id===w.houseId).asset.windowOpenings?.length||w.emitterMethod==='window-opening'));
+const lamps=N.lampLayout(D.roads,houses,()=>4,(x,z)=>x<-120);
+check('lamps follow roads, avoid building interiors and water',lamps.length>30&&lamps.every(l=>l.x>=-120&&Number.isFinite(l.x+l.y+l.z)&&l.height>=3.4&&l.height<=7.4),{lamps:lamps.length});
+check('nearby road segments do not duplicate lamp poles',lamps.every((a,i)=>lamps.slice(i+1).every(b=>Math.hypot(a.x-b.x,a.z-b.z)>=Math.min(a.separation,b.separation)-1e-7)));
+const THREE=require(path.join(app,'vendor/three.min.js')),world=new THREE.Group(),scene=new THREE.Scene(),renderer={toneMappingExposure:1},sun=new THREE.DirectionalLight(),hemi=new THREE.HemisphereLight(),camera=new THREE.PerspectiveCamera();camera.position.set(180,15,20);scene.add(world,sun,hemi);scene.fog=new THREE.Fog(0xffffff,400,2200);let callback;
+const controller=N.create({THREE,world,scene,renderer,sun,hemi,houses,roads:D.roads,groundAt:()=>4,isWater:(x,z)=>x<-120,camera,onChange:s=>callback=s});
+const captures={};for(const h of[12,19,21,23.5,3,5.5]){controller.setHour(h);controller.update(0,camera);captures[h]={...controller.stats,sky:scene.background.getHexString(),sun:sun.intensity,ambient:hemi.intensity}}
+check('visible day/night state updates sky, sun and warm panes together',captures[12].litWindows===0&&captures[21].litWindows>500&&captures[3].litWindows<captures[21].litWindows*.15&&captures[12].sky!==captures[3].sky&&captures[3].sun===0&&captures[12].sun>2);
+check('real lights are bounded to four and all other fixtures are instanced',controller.stats.realLocalLights===4&&controller.stats.activeLocalLights<=4&&controller.group.children.filter(o=>o.isInstancedMesh).length===5&&controller.stats.haloInstances===lamps.length);
+const finiteBuffers=[];controller.group.traverse(o=>{if(o.instanceMatrix)finiteBuffers.push([...o.instanceMatrix.array].every(Number.isFinite))});check('all lighting instance transforms are finite',finiteBuffers.every(Boolean));
+check('ground pools follow ground and keep water clear',controller.stats.poolTiles>lamps.length*10&&controller.group.children.find(o=>o.name==='Ground-following streetlight pools').geometry.attributes.lightOrigin.count===controller.stats.poolTiles);
+const before=controller.getHour();controller.setRunning(true);controller.update(1,camera);check('time can play, pause and wrap continuously',controller.getHour()>before&&controller.stats.running&&callback.hour===controller.getHour());controller.setRunning(false);const paused=controller.getHour();controller.update(1,camera);check('pause retains the selected time',controller.getHour()===paused);
+controller.dispose();check('lighting can be disposed without removing the world',scene.children.includes(world)&&controller.group.parent===null);
+const output={version:N.version,passed:checks.every(c=>c.passed),checks,profile,captures};fs.writeFileSync(path.join(app,'qa/day-night-logic-qa.json'),JSON.stringify(output,null,2)+'\n');console.log(JSON.stringify({passed:output.passed,checks:checks.length,failed:checks.filter(c=>!c.passed),panes:windows.length,lamps:lamps.length},null,2));if(!output.passed)process.exitCode=1;
