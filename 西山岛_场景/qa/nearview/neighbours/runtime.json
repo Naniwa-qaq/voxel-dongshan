@@ -1,0 +1,3640 @@
+{
+  "date": "2026-12-24T18:46:28.765Z",
+  "chrome": "159.0.8154.110",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "software": false,
+  "checks": [
+    {
+      "name": "Source fingerprints match",
+      "pass": true
+    },
+    {
+      "name": "Config and sample fingerprints match",
+      "pass": true
+    },
+    {
+      "name": "Ground edits observe water and source road protection",
+      "pass": true
+    },
+    {
+      "name": "Outer coast display obeys the 2 m source-mask grid",
+      "pass": true
+    },
+    {
+      "name": "mingyuewan shore grading leaves every dry source road probe intact",
+      "pass": true,
+      "detail": {
+        "probes": 5784,
+        "peakCellStepMetres": 0.2,
+        "maxEditMetres": 0
+      }
+    },
+    {
+      "name": "Both reaches of the Mingyuewan canal meet the lake without an artificial drop",
+      "pass": true,
+      "detail": {
+        "linked": 2,
+        "cells": 285,
+        "mm": 25
+      }
+    },
+    {
+      "name": "jiangdong shore grading leaves every dry source road probe intact",
+      "pass": true,
+      "detail": {
+        "probes": 32,
+        "peakCellStepMetres": 0.2,
+        "maxEditMetres": 0
+      }
+    },
+    {
+      "name": "Display cover restores vegetation on exposed land and keeps water and hard surfaces",
+      "pass": true
+    },
+    {
+      "name": "Samples carry exposed-ground class weights at the original raster scale",
+      "pass": true
+    },
+    {
+      "name": "Mingyuewan forest and roadside pixels shed the coarse gray spill",
+      "pass": true,
+      "detail": [
+        {
+          "x": -325,
+          "z": 4651,
+          "source": 5,
+          "display": 1,
+          "wanted": 1,
+          "hard": false
+        },
+        {
+          "x": -317,
+          "z": 4662,
+          "source": 5,
+          "display": 1,
+          "wanted": 1,
+          "hard": false
+        },
+        {
+          "x": -365,
+          "z": 4825,
+          "source": 5,
+          "display": 1,
+          "wanted": 1,
+          "hard": false
+        },
+        {
+          "x": -351,
+          "z": 4855,
+          "source": 5,
+          "display": 1,
+          "wanted": 1,
+          "hard": false
+        },
+        {
+          "x": -320,
+          "z": 4656,
+          "source": 5,
+          "display": 5,
+          "wanted": 5,
+          "hard": true
+        },
+        {
+          "x": -357,
+          "z": 4827,
+          "source": 5,
+          "display": 5,
+          "wanted": 5,
+          "hard": true
+        }
+      ]
+    },
+    {
+      "name": "All material pairs feather continuously between source pixels",
+      "pass": true,
+      "detail": {
+        "pairs": 28,
+        "axes": 2,
+        "maximumWeightChangePer2m": 0.07491669058799744
+      }
+    },
+    {
+      "name": "The type roof preserves a synthetic source courtyard ring",
+      "pass": true
+    },
+    {
+      "name": "mingyuewan draws terrain with its material texture offline",
+      "pass": true,
+      "detail": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "name": "mingyuewan-street has visible still lifes and recovers the same frame after switching density",
+      "pass": true,
+      "detail": {
+        "changed": true,
+        "restored": true
+      }
+    },
+    {
+      "name": "mingyuewan contains its local scenes",
+      "pass": true,
+      "detail": {
+        "groups": 58,
+        "items": {
+          "stall": 1,
+          "vendorSeat": 1,
+          "bicycle": 3,
+          "vine": 2,
+          "tea": 1,
+          "jar": 11,
+          "laundry": 1,
+          "trellis": 1,
+          "beds": 2,
+          "fence": 1,
+          "washing": 1,
+          "duck": 1,
+          "ducklings": 1,
+          "stool": 11,
+          "crate": 7,
+          "basket": 10,
+          "firewood": 4
+        },
+        "extra": {
+          "scale": 1,
+          "crateStack": 3,
+          "fallenFruit": 2,
+          "groceries": 1,
+          "flowerpots": 16,
+          "fruitRack": 7,
+          "basketPair": 10,
+          "restStop": 8,
+          "washTub": 14,
+          "broom": 15,
+          "pump": 7,
+          "streetLamp": 1,
+          "hangingHarvest": 19,
+          "windowBox": 12,
+          "sillPole": 17,
+          "teaBreak": 1,
+          "dryingTea": 16,
+          "boots": 11,
+          "folding": 13,
+          "bucket": 2,
+          "tools": 12,
+          "pickingLadder": 2,
+          "poleBundle": 1,
+          "crocks": 11,
+          "drapedRail": 1,
+          "creel": 1,
+          "coil": 1,
+          "netRack": 1,
+          "trailingLeaves": 3,
+          "lilies": 1,
+          "garlic": 21,
+          "wovenTrays": 18,
+          "jar": 8,
+          "tea": 3,
+          "laundry": 3
+        },
+        "active": 22,
+        "boxes": 11260,
+        "spread": {
+          "homes": 113,
+          "orchards": 4,
+          "woods": 0
+        },
+        "density": 1
+      }
+    },
+    {
+      "name": "mingyuewan starts with still lifes in and beyond the close-up views",
+      "pass": true,
+      "detail": {
+        "extra": {
+          "scale": 1,
+          "crateStack": 3,
+          "fallenFruit": 2,
+          "groceries": 1,
+          "flowerpots": 16,
+          "fruitRack": 7,
+          "basketPair": 10,
+          "restStop": 8,
+          "washTub": 14,
+          "broom": 15,
+          "pump": 7,
+          "streetLamp": 1,
+          "hangingHarvest": 19,
+          "windowBox": 12,
+          "sillPole": 17,
+          "teaBreak": 1,
+          "dryingTea": 16,
+          "boots": 11,
+          "folding": 13,
+          "bucket": 2,
+          "tools": 12,
+          "pickingLadder": 2,
+          "poleBundle": 1,
+          "crocks": 11,
+          "drapedRail": 1,
+          "creel": 1,
+          "coil": 1,
+          "netRack": 1,
+          "trailingLeaves": 3,
+          "lilies": 1,
+          "garlic": 21,
+          "wovenTrays": 18,
+          "jar": 8,
+          "tea": 3,
+          "laundry": 3
+        },
+        "spread": {
+          "homes": 113,
+          "orchards": 4,
+          "woods": 0
+        }
+      }
+    },
+    {
+      "name": "mingyuewan-lifeView has visible still lifes and recovers the same frame after switching density",
+      "pass": true,
+      "detail": {
+        "changed": true,
+        "restored": true
+      }
+    },
+    {
+      "name": "mingyuewan density restores earlier details in place and switches back without a rebuild",
+      "pass": true,
+      "detail": {
+        "rich": [
+          1,
+          22,
+          1309626,
+          101942544,
+          "{\"target\":[-279.37,8.24,4757.44],\"distance\":5.24,\"bearing\":0.53,\"pitch\":0.21}",
+          666639435
+        ],
+        "old": [
+          0,
+          10,
+          1278186,
+          101942544,
+          "{\"target\":[-279.37,8.24,4757.44],\"distance\":5.24,\"bearing\":0.53,\"pitch\":0.21}",
+          666639435
+        ],
+        "restored": [
+          1,
+          22,
+          1309626,
+          101942544,
+          "{\"target\":[-279.37,8.24,4757.44],\"distance\":5.24,\"bearing\":0.53,\"pitch\":0.21}",
+          666639435
+        ]
+      }
+    },
+    {
+      "name": "mingyuewan details toggle preserves view, vegetation and mesh residency",
+      "pass": true,
+      "detail": [
+        101942544,
+        101942544,
+        101942544
+      ]
+    },
+    {
+      "name": "mingyuewan-stillView has visible still lifes and recovers the same frame after switching density",
+      "pass": true,
+      "detail": {
+        "changed": true,
+        "restored": true
+      }
+    },
+    {
+      "name": "mingyuewan links to the matching still-life comparison",
+      "pass": true
+    },
+    {
+      "name": "Both plant LODs have voxel vertices, axial normals and ground-connected cells",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "samples": {
+          "broadleaf": 6089,
+          "broadleafNear": 6109,
+          "pine": 2371,
+          "pineNear": 2376,
+          "fruit": 4049,
+          "fruitNear": 4088,
+          "tea": 1432,
+          "teaNear": 1450,
+          "shrub": 528,
+          "shrubNear": 537,
+          "reed": 127,
+          "reedNear": 127
+        }
+      }
+    },
+    {
+      "name": "Street slabs have raised geometry",
+      "pass": true,
+      "detail": 13778
+    },
+    {
+      "name": "Instanced street details match separate geometry at pedestrian height",
+      "pass": true,
+      "detail": {
+        "meanChannelDifference": 0.04398674242424242,
+        "significantPixelFraction": 0.00045454545454545455
+      }
+    },
+    {
+      "name": "mingyuewan meadow includes open soil, fringes and overlapping stands",
+      "pass": true,
+      "detail": {
+        "sparse": 2487,
+        "partial": 6129,
+        "dense": 2810,
+        "tufts": 175370
+      }
+    },
+    {
+      "name": "mingyuewan grass, shade foliage and three flower forms",
+      "pass": true,
+      "detail": {
+        "shore": {
+          "cells": 3,
+          "clumps": 30,
+          "flowers": 0
+        },
+        "bank": {
+          "cells": 319,
+          "clumps": 6414,
+          "flowers": 205
+        },
+        "wood": {
+          "cells": 4817,
+          "clumps": 93085,
+          "flowers": 1038
+        },
+        "verge": {
+          "cells": 1173,
+          "clumps": 16181,
+          "flowers": 471
+        },
+        "open": {
+          "cells": 5114,
+          "clumps": 64815,
+          "flowers": 902
+        }
+      }
+    },
+    {
+      "name": "mingyuewan all generated openings and coordinates agree across LODs",
+      "pass": true,
+      "detail": {
+        "doors": 163,
+        "windows": 1492,
+        "bad": 0
+      }
+    },
+    {
+      "name": "mingyuewan varied roof, door and window kits",
+      "pass": true,
+      "detail": {
+        "cap": [
+          "short",
+          "stepped",
+          "swept",
+          "plain",
+          "straight"
+        ],
+        "door": [
+          "plank",
+          "portal",
+          "light",
+          "shed",
+          "red"
+        ],
+        "finish": [
+          "rail",
+          "screen",
+          "stone",
+          "board",
+          "shutter"
+        ]
+      }
+    },
+    {
+      "name": "mingyuewan-detail has visible still lifes and recovers the same frame after switching density",
+      "pass": true,
+      "detail": {
+        "changed": true,
+        "restored": true
+      }
+    },
+    {
+      "name": "yard-low has visible still lifes and recovers the same frame after switching density",
+      "pass": true,
+      "detail": {
+        "changed": true,
+        "restored": true
+      }
+    },
+    {
+      "name": "mingyuewan inspect four habitat layers",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "mingyuewan mixes canopy and ground cover",
+      "pass": true,
+      "detail": {
+        "broadleaf": 781,
+        "pine": 153,
+        "fruit": 61,
+        "tea": 162,
+        "shrub": 384,
+        "reed": 1
+      }
+    },
+    {
+      "name": "mingyuewan dresses the shore",
+      "pass": true,
+      "detail": {
+        "waterCells": 285,
+        "lakeCells": 285,
+        "bankEdges": 170,
+        "rocks": 675,
+        "floatingLeaves": 0,
+        "reflection": false,
+        "waterMapBytes": 16384,
+        "mirrorPixels": 0
+      }
+    },
+    {
+      "name": "Garden boundaries and lane lights are present",
+      "pass": true,
+      "detail": {
+        "fenceBays": 300,
+        "wallBays": 197,
+        "gardenPlants": 330,
+        "planters": 74,
+        "lamps": 32
+      }
+    },
+    {
+      "name": "Both stone bridges and the street and entrance courses are built",
+      "pass": true,
+      "detail": {
+        "streetLamps": 28,
+        "roadLamps": 4,
+        "stoneBridges": 2,
+        "stoneCells": 12374,
+        "accessCells": 13758,
+        "asphaltCells": 4391,
+        "concreteCells": 1793,
+        "trackCells": 0,
+        "pavingQuads": 14442,
+        "raisedSlabs": 13778
+      }
+    },
+    {
+      "name": "mingyuewan twilight keeps camera position and lamp anchors",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "mingyuewan-dusk has visible still lifes and recovers the same frame after switching density",
+      "pass": true,
+      "detail": {
+        "changed": true,
+        "restored": true
+      }
+    },
+    {
+      "name": "mingyuewan-walk has visible still lifes and recovers the same frame after switching density",
+      "pass": true,
+      "detail": {
+        "changed": true,
+        "restored": true
+      }
+    },
+    {
+      "name": "mingyuewan clay mode omits illustrative objects",
+      "pass": true
+    },
+    {
+      "name": "mingyuewan ground cover remains anchored across terrain and colour variants",
+      "pass": true
+    },
+    {
+      "name": "mingyuewan comparison uses the same camera",
+      "pass": true
+    },
+    {
+      "name": "mingyuewan legacy colour contains palette data",
+      "pass": true
+    },
+    {
+      "name": "mingyuewan block mode omits illustrative objects",
+      "pass": true
+    },
+    {
+      "name": "mingyuewan maintains house IDs and adds openings",
+      "pass": true,
+      "detail": {
+        "houses": 163,
+        "doors": 163,
+        "windows": 1492
+      }
+    },
+    {
+      "name": "mingyuewan raycasts find adjacent surfaces at tile boundaries",
+      "pass": true,
+      "detail": {
+        "samples": 168,
+        "misses": 0
+      }
+    },
+    {
+      "name": "mingyuewan overview culls nearby props",
+      "pass": true
+    },
+    {
+      "name": "mingyuewan mesh optimization preserves appearance",
+      "pass": true,
+      "detail": {
+        "meanChannelDifference": 0.0014820075757575758,
+        "significantPixelFraction": 0.00011363636363636364
+      }
+    },
+    {
+      "name": "mingyuewan merged batches reduce surface quads",
+      "pass": true
+    },
+    {
+      "name": "mingyuewan activates and hides close LOD",
+      "pass": true
+    },
+    {
+      "name": "southwest-shore draws terrain with its material texture offline",
+      "pass": true,
+      "detail": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "name": "southwest-shore-near has visible still lifes and recovers the same frame after switching density",
+      "pass": true,
+      "detail": {
+        "changed": true,
+        "restored": true
+      }
+    },
+    {
+      "name": "southwest-shore contains its local scenes",
+      "pass": true,
+      "detail": {
+        "groups": 13,
+        "items": {
+          "skiff": 1,
+          "perch": 1,
+          "piling": 1,
+          "duck": 1,
+          "chick": 3
+        },
+        "extra": {
+          "netRack": 1,
+          "creel": 3,
+          "coil": 1,
+          "lakeside": 1,
+          "poleBundle": 1,
+          "bucket": 1,
+          "floats": 1,
+          "lilies": 2,
+          "log": 3,
+          "mushrooms": 19,
+          "restStop": 1,
+          "basketPair": 4,
+          "crateStack": 2
+        },
+        "active": 4,
+        "boxes": 1562,
+        "spread": {
+          "homes": 0,
+          "orchards": 6,
+          "woods": 17
+        },
+        "density": 1
+      }
+    },
+    {
+      "name": "southwest-shore starts with still lifes in and beyond the close-up views",
+      "pass": true,
+      "detail": {
+        "extra": {
+          "netRack": 1,
+          "creel": 3,
+          "coil": 1,
+          "lakeside": 1,
+          "poleBundle": 1,
+          "bucket": 1,
+          "floats": 1,
+          "lilies": 2,
+          "log": 3,
+          "mushrooms": 19,
+          "restStop": 1,
+          "basketPair": 4,
+          "crateStack": 2
+        },
+        "spread": {
+          "homes": 0,
+          "orchards": 6,
+          "woods": 17
+        }
+      }
+    },
+    {
+      "name": "southwest-shore-lifeView has visible still lifes and recovers the same frame after switching density",
+      "pass": true,
+      "detail": {
+        "changed": true,
+        "restored": true
+      }
+    },
+    {
+      "name": "southwest-shore density restores earlier details in place and switches back without a rebuild",
+      "pass": true,
+      "detail": {
+        "rich": [
+          1,
+          5,
+          848238,
+          6781584,
+          "{\"target\":[-3035.41,0.76,4237.55],\"distance\":9.4,\"bearing\":-0.82,\"pitch\":0.23}",
+          3574623124
+        ],
+        "old": [
+          0,
+          1,
+          839370,
+          6781584,
+          "{\"target\":[-3035.41,0.76,4237.55],\"distance\":9.4,\"bearing\":-0.82,\"pitch\":0.23}",
+          3574623124
+        ],
+        "restored": [
+          1,
+          5,
+          848238,
+          6781584,
+          "{\"target\":[-3035.41,0.76,4237.55],\"distance\":9.4,\"bearing\":-0.82,\"pitch\":0.23}",
+          3574623124
+        ]
+      }
+    },
+    {
+      "name": "southwest-shore details toggle preserves view, vegetation and mesh residency",
+      "pass": true,
+      "detail": [
+        6781584,
+        6781584,
+        6781584
+      ]
+    },
+    {
+      "name": "southwest-shore-stillView has visible still lifes and recovers the same frame after switching density",
+      "pass": true,
+      "detail": {
+        "changed": true,
+        "restored": true
+      }
+    },
+    {
+      "name": "southwest-shore links to the matching still-life comparison",
+      "pass": true
+    },
+    {
+      "name": "southwest-shore meadow includes open soil, fringes and overlapping stands",
+      "pass": true,
+      "detail": {
+        "sparse": 596,
+        "partial": 2664,
+        "dense": 1931,
+        "tufts": 99562
+      }
+    },
+    {
+      "name": "southwest-shore grass, shade foliage and three flower forms",
+      "pass": true,
+      "detail": {
+        "shore": {
+          "cells": 909,
+          "clumps": 23466,
+          "flowers": 741
+        },
+        "bank": {
+          "cells": 1,
+          "clumps": 21,
+          "flowers": 0
+        },
+        "wood": {
+          "cells": 2958,
+          "clumps": 58340,
+          "flowers": 624
+        },
+        "verge": {
+          "cells": 0,
+          "clumps": 0,
+          "flowers": 0
+        },
+        "open": {
+          "cells": 1323,
+          "clumps": 20814,
+          "flowers": 217
+        }
+      }
+    },
+    {
+      "name": "southwest-shore-detail has visible still lifes and recovers the same frame after switching density",
+      "pass": true,
+      "detail": {
+        "changed": true,
+        "restored": true
+      }
+    },
+    {
+      "name": "southwest-shore inspect four habitat layers",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "southwest-shore mixes canopy and ground cover",
+      "pass": true,
+      "detail": {
+        "broadleaf": 394,
+        "pine": 44,
+        "fruit": 46,
+        "tea": 125,
+        "shrub": 87,
+        "reed": 324
+      }
+    },
+    {
+      "name": "southwest-shore dresses the shore",
+      "pass": true,
+      "detail": {
+        "waterCells": 11193,
+        "lakeCells": 10821,
+        "bankEdges": 467,
+        "rocks": 1123,
+        "floatingLeaves": 549,
+        "reflection": true,
+        "waterMapBytes": 16384,
+        "mirrorPixels": 245760
+      }
+    },
+    {
+      "name": "Lake reflects actual shoreline geometry",
+      "pass": true
+    },
+    {
+      "name": "southwest-shore twilight keeps camera position and lamp anchors",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "southwest-shore-walk has visible still lifes and recovers the same frame after switching density",
+      "pass": true,
+      "detail": {
+        "changed": true,
+        "restored": true
+      }
+    },
+    {
+      "name": "Breeze animates the shore, reuses reflection and returns to a fixed comparison frame",
+      "pass": true
+    },
+    {
+      "name": "southwest-shore clay mode omits illustrative objects",
+      "pass": true
+    },
+    {
+      "name": "southwest-shore ground cover remains anchored across terrain and colour variants",
+      "pass": true
+    },
+    {
+      "name": "southwest-shore comparison uses the same camera",
+      "pass": true
+    },
+    {
+      "name": "southwest-shore legacy colour contains palette data",
+      "pass": true
+    },
+    {
+      "name": "southwest-shore raycasts find adjacent surfaces at tile boundaries",
+      "pass": true,
+      "detail": {
+        "samples": 168,
+        "misses": 0
+      }
+    },
+    {
+      "name": "southwest-shore overview culls nearby props",
+      "pass": true
+    },
+    {
+      "name": "southwest-shore mesh optimization preserves appearance",
+      "pass": true,
+      "detail": {
+        "meanChannelDifference": 0.0012073863636363636,
+        "significantPixelFraction": 0.00011363636363636364
+      }
+    },
+    {
+      "name": "southwest-shore merged batches reduce surface quads",
+      "pass": true
+    },
+    {
+      "name": "jiangdong draws terrain with its material texture offline",
+      "pass": true,
+      "detail": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "name": "jiangdong-near has visible still lifes and recovers the same frame after switching density",
+      "pass": true,
+      "detail": {
+        "changed": true,
+        "restored": true
+      }
+    },
+    {
+      "name": "jiangdong contains its local scenes",
+      "pass": true,
+      "detail": {
+        "groups": 123,
+        "items": {
+          "trellis": 1,
+          "beds": 4,
+          "fence": 3,
+          "harvest": 1,
+          "laundry": 2,
+          "firewood": 12,
+          "jar": 9,
+          "bicycle": 8,
+          "vine": 1,
+          "sorting": 1,
+          "helper": 1,
+          "basket": 14,
+          "stool": 10,
+          "crate": 12
+        },
+        "extra": {
+          "hangingHarvest": 15,
+          "streetLamp": 1,
+          "cart": 2,
+          "fallenFruit": 2,
+          "flowerpots": 24,
+          "crateStack": 24,
+          "tools": 18,
+          "fruitRack": 8,
+          "pickingLadder": 19,
+          "pump": 13,
+          "basketPair": 63,
+          "restStop": 10,
+          "windowBox": 13,
+          "sillPole": 12,
+          "folding": 18,
+          "boots": 6,
+          "chessTable": 1,
+          "broom": 22,
+          "groceries": 1,
+          "dryingTea": 13,
+          "poleBundle": 1,
+          "bucket": 1,
+          "fence": 1,
+          "beds": 1,
+          "laundry": 5,
+          "tea": 12,
+          "garlic": 15,
+          "washTub": 16,
+          "jar": 9,
+          "crocks": 9,
+          "wovenTrays": 14
+        },
+        "active": 11,
+        "boxes": 17300,
+        "spread": {
+          "homes": 113,
+          "orchards": 84,
+          "woods": 0
+        },
+        "density": 1
+      }
+    },
+    {
+      "name": "jiangdong starts with still lifes in and beyond the close-up views",
+      "pass": true,
+      "detail": {
+        "extra": {
+          "hangingHarvest": 15,
+          "streetLamp": 1,
+          "cart": 2,
+          "fallenFruit": 2,
+          "flowerpots": 24,
+          "crateStack": 24,
+          "tools": 18,
+          "fruitRack": 8,
+          "pickingLadder": 19,
+          "pump": 13,
+          "basketPair": 63,
+          "restStop": 10,
+          "windowBox": 13,
+          "sillPole": 12,
+          "folding": 18,
+          "boots": 6,
+          "chessTable": 1,
+          "broom": 22,
+          "groceries": 1,
+          "dryingTea": 13,
+          "poleBundle": 1,
+          "bucket": 1,
+          "fence": 1,
+          "beds": 1,
+          "laundry": 5,
+          "tea": 12,
+          "garlic": 15,
+          "washTub": 16,
+          "jar": 9,
+          "crocks": 9,
+          "wovenTrays": 14
+        },
+        "spread": {
+          "homes": 113,
+          "orchards": 84,
+          "woods": 0
+        }
+      }
+    },
+    {
+      "name": "jiangdong-lifeView has visible still lifes and recovers the same frame after switching density",
+      "pass": true,
+      "detail": {
+        "changed": true,
+        "restored": true
+      }
+    },
+    {
+      "name": "jiangdong density restores earlier details in place and switches back without a rebuild",
+      "pass": true,
+      "detail": {
+        "rich": [
+          1,
+          12,
+          1652026,
+          62139080,
+          "{\"target\":[6211.8,4.44,-2267.6],\"distance\":8.4,\"bearing\":-0.43,\"pitch\":0.215}",
+          2393911604
+        ],
+        "old": [
+          0,
+          2,
+          1635202,
+          62139080,
+          "{\"target\":[6211.8,4.44,-2267.6],\"distance\":8.4,\"bearing\":-0.43,\"pitch\":0.215}",
+          2393911604
+        ],
+        "restored": [
+          1,
+          12,
+          1652026,
+          62139080,
+          "{\"target\":[6211.8,4.44,-2267.6],\"distance\":8.4,\"bearing\":-0.43,\"pitch\":0.215}",
+          2393911604
+        ]
+      }
+    },
+    {
+      "name": "jiangdong details toggle preserves view, vegetation and mesh residency",
+      "pass": true,
+      "detail": [
+        62139080,
+        62139080,
+        62139080
+      ]
+    },
+    {
+      "name": "jiangdong-stillView has visible still lifes and recovers the same frame after switching density",
+      "pass": true,
+      "detail": {
+        "changed": true,
+        "restored": true
+      }
+    },
+    {
+      "name": "jiangdong links to the matching still-life comparison",
+      "pass": true
+    },
+    {
+      "name": "jiangdong meadow includes open soil, fringes and overlapping stands",
+      "pass": true,
+      "detail": {
+        "sparse": 8448,
+        "partial": 16317,
+        "dense": 6525,
+        "tufts": 435902
+      }
+    },
+    {
+      "name": "jiangdong grass, shade foliage and three flower forms",
+      "pass": true,
+      "detail": {
+        "shore": {
+          "cells": 0,
+          "clumps": 0,
+          "flowers": 0
+        },
+        "bank": {
+          "cells": 0,
+          "clumps": 0,
+          "flowers": 0
+        },
+        "wood": {
+          "cells": 11157,
+          "clumps": 217706,
+          "flowers": 2209
+        },
+        "verge": {
+          "cells": 9,
+          "clumps": 132,
+          "flowers": 8
+        },
+        "open": {
+          "cells": 20124,
+          "clumps": 228116,
+          "flowers": 2888
+        }
+      }
+    },
+    {
+      "name": "jiangdong all generated openings and coordinates agree across LODs",
+      "pass": true,
+      "detail": {
+        "doors": 130,
+        "windows": 1470,
+        "bad": 0
+      }
+    },
+    {
+      "name": "jiangdong varied roof, door and window kits",
+      "pass": true,
+      "detail": {
+        "cap": [
+          "straight",
+          "short",
+          "stepped",
+          "swept",
+          "plain"
+        ],
+        "door": [
+          "plank",
+          "portal",
+          "light",
+          "red",
+          "shed"
+        ],
+        "finish": [
+          "shutter",
+          "rail",
+          "screen",
+          "stone",
+          "board"
+        ]
+      }
+    },
+    {
+      "name": "jiangdong-detail has visible still lifes and recovers the same frame after switching density",
+      "pass": true,
+      "detail": {
+        "changed": true,
+        "restored": true
+      }
+    },
+    {
+      "name": "jiangdong inspect four habitat layers",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "jiangdong mixes canopy and ground cover",
+      "pass": true,
+      "detail": {
+        "broadleaf": 1206,
+        "pine": 39,
+        "fruit": 487,
+        "tea": 1201,
+        "shrub": 689,
+        "reed": 0
+      }
+    },
+    {
+      "name": "jiangdong twilight keeps camera position and lamp anchors",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "name": "jiangdong-walk has visible still lifes and recovers the same frame after switching density",
+      "pass": true,
+      "detail": {
+        "changed": true,
+        "restored": true
+      }
+    },
+    {
+      "name": "jiangdong clay mode omits illustrative objects",
+      "pass": true
+    },
+    {
+      "name": "jiangdong ground cover remains anchored across terrain and colour variants",
+      "pass": true
+    },
+    {
+      "name": "jiangdong comparison uses the same camera",
+      "pass": true
+    },
+    {
+      "name": "jiangdong legacy colour contains palette data",
+      "pass": true
+    },
+    {
+      "name": "jiangdong block mode omits illustrative objects",
+      "pass": true
+    },
+    {
+      "name": "jiangdong maintains house IDs and adds openings",
+      "pass": true,
+      "detail": {
+        "houses": 130,
+        "doors": 130,
+        "windows": 1470
+      }
+    },
+    {
+      "name": "jiangdong raycasts find adjacent surfaces at tile boundaries",
+      "pass": true,
+      "detail": {
+        "samples": 430,
+        "misses": 0
+      }
+    },
+    {
+      "name": "jiangdong overview culls nearby props",
+      "pass": true
+    },
+    {
+      "name": "jiangdong mesh optimization preserves appearance",
+      "pass": true,
+      "detail": {
+        "meanChannelDifference": 0.0031770833333333334,
+        "significantPixelFraction": 0.0001846590909090909
+      }
+    },
+    {
+      "name": "jiangdong merged batches reduce surface quads",
+      "pass": true
+    },
+    {
+      "name": "jiangdong activates and hides close LOD",
+      "pass": true
+    },
+    {
+      "name": "Mobile layout stays within the viewport",
+      "pass": true
+    },
+    {
+      "name": "Switching from the village to the shore removes village lights and houses",
+      "pass": true
+    },
+    {
+      "name": "Existing lab links to the near-view samples",
+      "pass": true
+    },
+    {
+      "name": "Lab link opens the ready offline experiment",
+      "pass": true
+    },
+    {
+      "name": "No HTTP runtime requests or browser errors",
+      "pass": true,
+      "detail": {
+        "remote": [],
+        "errors": []
+      }
+    },
+    {
+      "name": "Every still-life comparison has a new pair of frames",
+      "pass": true,
+      "detail": 17
+    }
+  ],
+  "measurements": {
+    "mingyuewan": {
+      "first": {
+        "houses": 163,
+        "doors": 163,
+        "windows": 1492,
+        "nearTiles": 8,
+        "tiles": 16,
+        "surfaceQuads": 16214,
+        "roadCells": 32316,
+        "activeLights": 0,
+        "triangles": 1409470,
+        "calls": 100,
+        "geometries": 353,
+        "textures": 5,
+        "meshBytes": 66764556,
+        "terrainMapHasColor": true,
+        "vegetation": {
+          "broadleaf": 781,
+          "pine": 153,
+          "fruit": 61,
+          "tea": 162,
+          "shrub": 384,
+          "reed": 1
+        },
+        "streets": {
+          "streetLamps": 28,
+          "roadLamps": 4,
+          "stoneBridges": 2,
+          "stoneCells": 12374,
+          "accessCells": 13758,
+          "asphaltCells": 4391,
+          "concreteCells": 1793,
+          "trackCells": 0,
+          "pavingQuads": 14442,
+          "raisedSlabs": 13778
+        },
+        "lamps": 32,
+        "gardens": {
+          "fenceBays": 300,
+          "wallBays": 197,
+          "gardenPlants": 330,
+          "planters": 74
+        },
+        "life": {
+          "groups": 58,
+          "items": {
+            "stall": 1,
+            "vendorSeat": 1,
+            "bicycle": 3,
+            "vine": 2,
+            "tea": 1,
+            "jar": 11,
+            "laundry": 1,
+            "trellis": 1,
+            "beds": 2,
+            "fence": 1,
+            "washing": 1,
+            "duck": 1,
+            "ducklings": 1,
+            "stool": 11,
+            "crate": 7,
+            "basket": 10,
+            "firewood": 4
+          },
+          "extra": {
+            "scale": 1,
+            "crateStack": 3,
+            "fallenFruit": 2,
+            "groceries": 1,
+            "flowerpots": 16,
+            "fruitRack": 7,
+            "basketPair": 10,
+            "restStop": 8,
+            "washTub": 14,
+            "broom": 15,
+            "pump": 7,
+            "streetLamp": 1,
+            "hangingHarvest": 19,
+            "windowBox": 12,
+            "sillPole": 17,
+            "teaBreak": 1,
+            "dryingTea": 16,
+            "boots": 11,
+            "folding": 13,
+            "bucket": 2,
+            "tools": 12,
+            "pickingLadder": 2,
+            "poleBundle": 1,
+            "crocks": 11,
+            "drapedRail": 1,
+            "creel": 1,
+            "coil": 1,
+            "netRack": 1,
+            "trailingLeaves": 3,
+            "lilies": 1,
+            "garlic": 21,
+            "wovenTrays": 18,
+            "jar": 8,
+            "tea": 3,
+            "laundry": 3
+          },
+          "active": 22,
+          "boxes": 11260,
+          "spread": {
+            "homes": 113,
+            "orchards": 4,
+            "woods": 0
+          },
+          "density": 1
+        },
+        "meadow": {
+          "zones": {
+            "shore": {
+              "cells": 3,
+              "clumps": 30,
+              "flowers": 0
+            },
+            "bank": {
+              "cells": 319,
+              "clumps": 6414,
+              "flowers": 205
+            },
+            "wood": {
+              "cells": 4817,
+              "clumps": 93085,
+              "flowers": 1038
+            },
+            "verge": {
+              "cells": 1173,
+              "clumps": 16181,
+              "flowers": 471
+            },
+            "open": {
+              "cells": 5114,
+              "clumps": 64815,
+              "flowers": 902
+            }
+          },
+          "counts": {
+            "tuft": 175370,
+            "fern": 2539,
+            "daisy": 1041,
+            "gold": 965,
+            "violet": 610
+          },
+          "coverage": {
+            "sparse": 2487,
+            "partial": 6129,
+            "dense": 2810
+          },
+          "fingerprint": 666639435,
+          "maskBytes": 262144
+        },
+        "lake": {
+          "waterCells": 285,
+          "lakeCells": 285,
+          "bankEdges": 170,
+          "rocks": 675,
+          "floatingLeaves": 0,
+          "reflection": false,
+          "waterMapBytes": 16384,
+          "mirrorPixels": 0
+        },
+        "sample": "mingyuewan",
+        "stats": {
+          "houses": 163,
+          "sourceCourtyardRings": 0,
+          "floorBasis": {
+            "one/two-storey regional design": 163
+          },
+          "sourceRoadsWithContext": 17,
+          "connectedEntrances": 138,
+          "approachPaths": 128,
+          "unresolvedEntrances": 25,
+          "rejectedTiesWithContext": {},
+          "pavedDisturbedCells": 0,
+          "roadbedDisturbedCells": 0,
+          "wetDisturbedCells": 0,
+          "editedCells": 4952,
+          "maxCutMetres": 2.4,
+          "maxFillMetres": 1.2,
+          "shore": {
+            "edgeSamples": 0,
+            "p95Metres": null,
+            "maxMetres": null
+          },
+          "footprintMatchesWithContext": {
+            "smallOrInvalidParts": 2,
+            "osmAttributeMatches": 157
+          },
+          "appliedBrushes": [],
+          "inlandWaterIds": [
+            17,
+            257
+          ],
+          "connectedWaterLevels": {
+            "way/805401063": 0.025,
+            "way/805401062": 0.025
+          },
+          "coverSourceCells": {
+            "1": 7105,
+            "2": 3475,
+            "3": 108,
+            "5": 5411
+          },
+          "coverDisplayCells": {
+            "1": 8028,
+            "2": 3775,
+            "3": 108,
+            "5": 4188
+          },
+          "coverRecoveredVegetationCells": 1223
+        },
+        "options": {
+          "sample": "mingyuewan",
+          "terrain": "sculpt",
+          "surface": "material",
+          "building": "type",
+          "light": "sun",
+          "mesh": "merged",
+          "life": "on",
+          "density": "1"
+        },
+        "waveTime": 0,
+        "camera": {
+          "target": [
+            -277.04,
+            8.129999999999999,
+            4750.73
+          ],
+          "distance": 12.728346318356461,
+          "bearing": -0.017321102208705388,
+          "pitch": 0.06446778353393015
+        },
+        "width": 1064,
+        "height": 730,
+        "dpr": 1,
+        "renderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "160",
+        "sampleMs": 1897.7000000476837,
+        "coldReadyMs": 2570.3
+      },
+      "streetComparison": {
+        "meanChannelDifference": 0.04398674242424242,
+        "significantPixelFraction": 0.00045454545454545455
+      },
+      "seams": {
+        "samples": 168,
+        "misses": 0
+      },
+      "sameImage": {
+        "meanChannelDifference": 0.0014820075757575758,
+        "significantPixelFraction": 0.00011363636363636364
+      },
+      "merged": {
+        "snapshot": {
+          "houses": 163,
+          "doors": 163,
+          "windows": 1492,
+          "nearTiles": 0,
+          "tiles": 16,
+          "surfaceQuads": 16214,
+          "roadCells": 32316,
+          "activeLights": 0,
+          "triangles": 1298990,
+          "calls": 145,
+          "geometries": 362,
+          "textures": 5,
+          "meshBytes": 101785296,
+          "terrainMapHasColor": true,
+          "vegetation": {
+            "broadleaf": 781,
+            "pine": 153,
+            "fruit": 61,
+            "tea": 162,
+            "shrub": 384,
+            "reed": 1
+          },
+          "streets": {
+            "streetLamps": 28,
+            "roadLamps": 4,
+            "stoneBridges": 2,
+            "stoneCells": 12374,
+            "accessCells": 13758,
+            "asphaltCells": 4391,
+            "concreteCells": 1793,
+            "trackCells": 0,
+            "pavingQuads": 14442,
+            "raisedSlabs": 13778
+          },
+          "lamps": 32,
+          "gardens": {
+            "fenceBays": 300,
+            "wallBays": 197,
+            "gardenPlants": 330,
+            "planters": 74
+          },
+          "life": {
+            "groups": 58,
+            "items": {
+              "stall": 1,
+              "vendorSeat": 1,
+              "bicycle": 3,
+              "vine": 2,
+              "tea": 1,
+              "jar": 11,
+              "laundry": 1,
+              "trellis": 1,
+              "beds": 2,
+              "fence": 1,
+              "washing": 1,
+              "duck": 1,
+              "ducklings": 1,
+              "stool": 11,
+              "crate": 7,
+              "basket": 10,
+              "firewood": 4
+            },
+            "extra": {
+              "scale": 1,
+              "crateStack": 3,
+              "fallenFruit": 2,
+              "groceries": 1,
+              "flowerpots": 16,
+              "fruitRack": 7,
+              "basketPair": 10,
+              "restStop": 8,
+              "washTub": 14,
+              "broom": 15,
+              "pump": 7,
+              "streetLamp": 1,
+              "hangingHarvest": 19,
+              "windowBox": 12,
+              "sillPole": 17,
+              "teaBreak": 1,
+              "dryingTea": 16,
+              "boots": 11,
+              "folding": 13,
+              "bucket": 2,
+              "tools": 12,
+              "pickingLadder": 2,
+              "poleBundle": 1,
+              "crocks": 11,
+              "drapedRail": 1,
+              "creel": 1,
+              "coil": 1,
+              "netRack": 1,
+              "trailingLeaves": 3,
+              "lilies": 1,
+              "garlic": 21,
+              "wovenTrays": 18,
+              "jar": 8,
+              "tea": 3,
+              "laundry": 3
+            },
+            "active": 0,
+            "boxes": 11260,
+            "spread": {
+              "homes": 113,
+              "orchards": 4,
+              "woods": 0
+            },
+            "density": 1
+          },
+          "meadow": {
+            "zones": {
+              "shore": {
+                "cells": 3,
+                "clumps": 30,
+                "flowers": 0
+              },
+              "bank": {
+                "cells": 319,
+                "clumps": 6414,
+                "flowers": 205
+              },
+              "wood": {
+                "cells": 4817,
+                "clumps": 93085,
+                "flowers": 1038
+              },
+              "verge": {
+                "cells": 1173,
+                "clumps": 16181,
+                "flowers": 471
+              },
+              "open": {
+                "cells": 5114,
+                "clumps": 64815,
+                "flowers": 902
+              }
+            },
+            "counts": {
+              "tuft": 175370,
+              "fern": 2539,
+              "daisy": 1041,
+              "gold": 965,
+              "violet": 610
+            },
+            "coverage": {
+              "sparse": 2487,
+              "partial": 6129,
+              "dense": 2810
+            },
+            "fingerprint": 666639435,
+            "maskBytes": 262144
+          },
+          "lake": {
+            "waterCells": 285,
+            "lakeCells": 285,
+            "bankEdges": 170,
+            "rocks": 675,
+            "floatingLeaves": 0,
+            "reflection": false,
+            "waterMapBytes": 16384,
+            "mirrorPixels": 0
+          },
+          "sample": "mingyuewan",
+          "stats": {
+            "houses": 163,
+            "sourceCourtyardRings": 0,
+            "floorBasis": {
+              "one/two-storey regional design": 163
+            },
+            "sourceRoadsWithContext": 17,
+            "connectedEntrances": 138,
+            "approachPaths": 128,
+            "unresolvedEntrances": 25,
+            "rejectedTiesWithContext": {},
+            "pavedDisturbedCells": 0,
+            "roadbedDisturbedCells": 0,
+            "wetDisturbedCells": 0,
+            "editedCells": 4952,
+            "maxCutMetres": 2.4,
+            "maxFillMetres": 1.2,
+            "shore": {
+              "edgeSamples": 0,
+              "p95Metres": null,
+              "maxMetres": null
+            },
+            "footprintMatchesWithContext": {
+              "smallOrInvalidParts": 2,
+              "osmAttributeMatches": 157
+            },
+            "appliedBrushes": [],
+            "inlandWaterIds": [
+              17,
+              257
+            ],
+            "connectedWaterLevels": {
+              "way/805401063": 0.025,
+              "way/805401062": 0.025
+            },
+            "coverSourceCells": {
+              "1": 7105,
+              "2": 3475,
+              "3": 108,
+              "5": 5411
+            },
+            "coverDisplayCells": {
+              "1": 8028,
+              "2": 3775,
+              "3": 108,
+              "5": 4188
+            },
+            "coverRecoveredVegetationCells": 1223
+          },
+          "options": {
+            "sample": "mingyuewan",
+            "terrain": "sculpt",
+            "surface": "material",
+            "building": "type",
+            "light": "sun",
+            "mesh": "merged",
+            "life": "on",
+            "density": "1"
+          },
+          "waveTime": 0,
+          "camera": {
+            "target": [
+              -256,
+              8.8,
+              4736
+            ],
+            "distance": 384,
+            "bearing": 2.3,
+            "pitch": 0.72
+          },
+          "width": 1064,
+          "height": 730,
+          "dpr": 1,
+          "renderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "version": "160",
+          "sampleMs": 1897.7000000476837,
+          "rebuildMs": 1164.3999999761581
+        },
+        "trail": {
+          "frameMs": {
+            "median": 8.4,
+            "p95": 66.6
+          },
+          "drawSubmitMs": {
+            "median": 2.7,
+            "p95": 70.9
+          },
+          "nearTiles": [
+            8,
+            8,
+            9,
+            9,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            9,
+            8,
+            8,
+            8,
+            7,
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "peakMeshBytes": 101785296,
+          "peakGeometries": 362
+        }
+      },
+      "faces": {
+        "snapshot": {
+          "houses": 163,
+          "doors": 163,
+          "windows": 1492,
+          "nearTiles": 0,
+          "tiles": 16,
+          "surfaceQuads": 28432,
+          "roadCells": 32316,
+          "activeLights": 0,
+          "triangles": 1321814,
+          "calls": 1609,
+          "geometries": 375,
+          "textures": 5,
+          "meshBytes": 107824604,
+          "terrainMapHasColor": true,
+          "vegetation": {
+            "broadleaf": 781,
+            "pine": 153,
+            "fruit": 61,
+            "tea": 162,
+            "shrub": 384,
+            "reed": 1
+          },
+          "streets": {
+            "streetLamps": 28,
+            "roadLamps": 4,
+            "stoneBridges": 2,
+            "stoneCells": 12374,
+            "accessCells": 13758,
+            "asphaltCells": 4391,
+            "concreteCells": 1793,
+            "trackCells": 0,
+            "pavingQuads": 14442,
+            "raisedSlabs": 13778
+          },
+          "lamps": 32,
+          "gardens": {
+            "fenceBays": 300,
+            "wallBays": 197,
+            "gardenPlants": 330,
+            "planters": 74
+          },
+          "life": {
+            "groups": 58,
+            "items": {
+              "stall": 1,
+              "vendorSeat": 1,
+              "bicycle": 3,
+              "vine": 2,
+              "tea": 1,
+              "jar": 11,
+              "laundry": 1,
+              "trellis": 1,
+              "beds": 2,
+              "fence": 1,
+              "washing": 1,
+              "duck": 1,
+              "ducklings": 1,
+              "stool": 11,
+              "crate": 7,
+              "basket": 10,
+              "firewood": 4
+            },
+            "extra": {
+              "scale": 1,
+              "crateStack": 3,
+              "fallenFruit": 2,
+              "groceries": 1,
+              "flowerpots": 16,
+              "fruitRack": 7,
+              "basketPair": 10,
+              "restStop": 8,
+              "washTub": 14,
+              "broom": 15,
+              "pump": 7,
+              "streetLamp": 1,
+              "hangingHarvest": 19,
+              "windowBox": 12,
+              "sillPole": 17,
+              "teaBreak": 1,
+              "dryingTea": 16,
+              "boots": 11,
+              "folding": 13,
+              "bucket": 2,
+              "tools": 12,
+              "pickingLadder": 2,
+              "poleBundle": 1,
+              "crocks": 11,
+              "drapedRail": 1,
+              "creel": 1,
+              "coil": 1,
+              "netRack": 1,
+              "trailingLeaves": 3,
+              "lilies": 1,
+              "garlic": 21,
+              "wovenTrays": 18,
+              "jar": 8,
+              "tea": 3,
+              "laundry": 3
+            },
+            "active": 0,
+            "boxes": 11260,
+            "spread": {
+              "homes": 113,
+              "orchards": 4,
+              "woods": 0
+            },
+            "density": 1
+          },
+          "meadow": {
+            "zones": {
+              "shore": {
+                "cells": 3,
+                "clumps": 30,
+                "flowers": 0
+              },
+              "bank": {
+                "cells": 319,
+                "clumps": 6414,
+                "flowers": 205
+              },
+              "wood": {
+                "cells": 4817,
+                "clumps": 93085,
+                "flowers": 1038
+              },
+              "verge": {
+                "cells": 1173,
+                "clumps": 16181,
+                "flowers": 471
+              },
+              "open": {
+                "cells": 5114,
+                "clumps": 64815,
+                "flowers": 902
+              }
+            },
+            "counts": {
+              "tuft": 175370,
+              "fern": 2539,
+              "daisy": 1041,
+              "gold": 965,
+              "violet": 610
+            },
+            "coverage": {
+              "sparse": 2487,
+              "partial": 6129,
+              "dense": 2810
+            },
+            "fingerprint": 666639435,
+            "maskBytes": 262144
+          },
+          "lake": {
+            "waterCells": 285,
+            "lakeCells": 285,
+            "bankEdges": 170,
+            "rocks": 675,
+            "floatingLeaves": 0,
+            "reflection": false,
+            "waterMapBytes": 16384,
+            "mirrorPixels": 0
+          },
+          "sample": "mingyuewan",
+          "stats": {
+            "houses": 163,
+            "sourceCourtyardRings": 0,
+            "floorBasis": {
+              "one/two-storey regional design": 163
+            },
+            "sourceRoadsWithContext": 17,
+            "connectedEntrances": 138,
+            "approachPaths": 128,
+            "unresolvedEntrances": 25,
+            "rejectedTiesWithContext": {},
+            "pavedDisturbedCells": 0,
+            "roadbedDisturbedCells": 0,
+            "wetDisturbedCells": 0,
+            "editedCells": 4952,
+            "maxCutMetres": 2.4,
+            "maxFillMetres": 1.2,
+            "shore": {
+              "edgeSamples": 0,
+              "p95Metres": null,
+              "maxMetres": null
+            },
+            "footprintMatchesWithContext": {
+              "smallOrInvalidParts": 2,
+              "osmAttributeMatches": 157
+            },
+            "appliedBrushes": [],
+            "inlandWaterIds": [
+              17,
+              257
+            ],
+            "connectedWaterLevels": {
+              "way/805401063": 0.025,
+              "way/805401062": 0.025
+            },
+            "coverSourceCells": {
+              "1": 7105,
+              "2": 3475,
+              "3": 108,
+              "5": 5411
+            },
+            "coverDisplayCells": {
+              "1": 8028,
+              "2": 3775,
+              "3": 108,
+              "5": 4188
+            },
+            "coverRecoveredVegetationCells": 1223
+          },
+          "options": {
+            "sample": "mingyuewan",
+            "terrain": "sculpt",
+            "surface": "material",
+            "building": "type",
+            "light": "sun",
+            "mesh": "faces",
+            "life": "on",
+            "density": "1"
+          },
+          "waveTime": 0,
+          "camera": {
+            "target": [
+              -256,
+              8.8,
+              4736
+            ],
+            "distance": 384,
+            "bearing": 2.3,
+            "pitch": 0.72
+          },
+          "width": 1064,
+          "height": 730,
+          "dpr": 1,
+          "renderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "version": "160",
+          "sampleMs": 1897.7000000476837,
+          "rebuildMs": 1024.3999999761581
+        },
+        "trail": {
+          "frameMs": {
+            "median": 8.4,
+            "p95": 32.9
+          },
+          "drawSubmitMs": {
+            "median": 4.3,
+            "p95": 36.2
+          },
+          "nearTiles": [
+            8,
+            8,
+            9,
+            9,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            9,
+            8,
+            8,
+            8,
+            7,
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "peakMeshBytes": 107824604,
+          "peakGeometries": 375
+        }
+      }
+    },
+    "southwest-shore": {
+      "first": {
+        "houses": 0,
+        "doors": 0,
+        "windows": 0,
+        "nearTiles": 0,
+        "tiles": 16,
+        "surfaceQuads": 4031,
+        "roadCells": 0,
+        "activeLights": 0,
+        "triangles": 550722,
+        "calls": 54,
+        "geometries": 74,
+        "textures": 7,
+        "meshBytes": 6781584,
+        "terrainMapHasColor": true,
+        "vegetation": {
+          "broadleaf": 394,
+          "pine": 44,
+          "fruit": 46,
+          "tea": 125,
+          "shrub": 87,
+          "reed": 324
+        },
+        "streets": {
+          "streetLamps": 0,
+          "roadLamps": 0,
+          "stoneBridges": 0,
+          "stoneCells": 0,
+          "accessCells": 0,
+          "asphaltCells": 0,
+          "concreteCells": 0,
+          "trackCells": 0,
+          "pavingQuads": 0,
+          "raisedSlabs": 0
+        },
+        "lamps": 0,
+        "gardens": {
+          "fenceBays": 0,
+          "wallBays": 0,
+          "gardenPlants": 0,
+          "planters": 0
+        },
+        "life": {
+          "groups": 13,
+          "items": {
+            "skiff": 1,
+            "perch": 1,
+            "piling": 1,
+            "duck": 1,
+            "chick": 3
+          },
+          "extra": {
+            "netRack": 1,
+            "creel": 3,
+            "coil": 1,
+            "lakeside": 1,
+            "poleBundle": 1,
+            "bucket": 1,
+            "floats": 1,
+            "lilies": 2,
+            "log": 3,
+            "mushrooms": 19,
+            "restStop": 1,
+            "basketPair": 4,
+            "crateStack": 2
+          },
+          "active": 4,
+          "boxes": 1562,
+          "spread": {
+            "homes": 0,
+            "orchards": 6,
+            "woods": 17
+          },
+          "density": 1
+        },
+        "meadow": {
+          "zones": {
+            "shore": {
+              "cells": 909,
+              "clumps": 23466,
+              "flowers": 741
+            },
+            "bank": {
+              "cells": 1,
+              "clumps": 21,
+              "flowers": 0
+            },
+            "wood": {
+              "cells": 2958,
+              "clumps": 58340,
+              "flowers": 624
+            },
+            "verge": {
+              "cells": 0,
+              "clumps": 0,
+              "flowers": 0
+            },
+            "open": {
+              "cells": 1323,
+              "clumps": 20814,
+              "flowers": 217
+            }
+          },
+          "counts": {
+            "tuft": 99562,
+            "fern": 1497,
+            "daisy": 609,
+            "gold": 270,
+            "violet": 703
+          },
+          "coverage": {
+            "sparse": 596,
+            "partial": 2664,
+            "dense": 1931
+          },
+          "fingerprint": 3574623124,
+          "maskBytes": 262144
+        },
+        "lake": {
+          "waterCells": 11193,
+          "lakeCells": 10821,
+          "bankEdges": 467,
+          "rocks": 1123,
+          "floatingLeaves": 549,
+          "reflection": true,
+          "waterMapBytes": 16384,
+          "mirrorPixels": 245760
+        },
+        "sample": "southwest-shore",
+        "stats": {
+          "houses": 0,
+          "sourceCourtyardRings": 0,
+          "floorBasis": {},
+          "sourceRoadsWithContext": 0,
+          "connectedEntrances": 0,
+          "approachPaths": 0,
+          "unresolvedEntrances": 0,
+          "rejectedTiesWithContext": {},
+          "pavedDisturbedCells": 0,
+          "roadbedDisturbedCells": 0,
+          "wetDisturbedCells": 0,
+          "editedCells": 96,
+          "maxCutMetres": 1,
+          "maxFillMetres": 0.6,
+          "shore": {
+            "edgeSamples": 186,
+            "p95Metres": 0.863,
+            "maxMetres": 0.977
+          },
+          "footprintMatchesWithContext": {},
+          "appliedBrushes": [
+            {
+              "id": "shore-toe",
+              "center": [
+                -3029,
+                4227
+              ],
+              "radiusMetres": 8,
+              "offsetMetres": 0.6,
+              "purpose": "在岸坡脚试做一层向内陆衰减的土台，供观察局部填补与边缘过渡",
+              "editedCells": 21
+            }
+          ],
+          "inlandWaterIds": [
+            23
+          ],
+          "connectedWaterLevels": {},
+          "coverSourceCells": {
+            "1": 4718,
+            "2": 118,
+            "3": 285,
+            "4": 69,
+            "6": 1
+          },
+          "coverDisplayCells": {
+            "1": 4718,
+            "2": 118,
+            "3": 285,
+            "4": 69,
+            "6": 1
+          },
+          "coverRecoveredVegetationCells": 0
+        },
+        "options": {
+          "sample": "southwest-shore",
+          "terrain": "sculpt",
+          "surface": "material",
+          "building": "type",
+          "light": "sun",
+          "mesh": "merged",
+          "life": "on",
+          "density": "1"
+        },
+        "waveTime": 0,
+        "camera": {
+          "target": [
+            -3026,
+            1.4000000000000001,
+            4235
+          ],
+          "bearing": -1.1907963267948967,
+          "pitch": 0.21,
+          "distance": 38
+        },
+        "width": 1064,
+        "height": 730,
+        "dpr": 1,
+        "renderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "160",
+        "sampleMs": 400.1999999284744,
+        "coldReadyMs": 536.73
+      },
+      "seams": {
+        "samples": 168,
+        "misses": 0
+      },
+      "sameImage": {
+        "meanChannelDifference": 0.0012073863636363636,
+        "significantPixelFraction": 0.00011363636363636364
+      },
+      "merged": {
+        "snapshot": {
+          "houses": 0,
+          "doors": 0,
+          "windows": 0,
+          "nearTiles": 0,
+          "tiles": 16,
+          "surfaceQuads": 4031,
+          "roadCells": 0,
+          "activeLights": 0,
+          "triangles": 562604,
+          "calls": 81,
+          "geometries": 69,
+          "textures": 5,
+          "meshBytes": 6624336,
+          "terrainMapHasColor": true,
+          "vegetation": {
+            "broadleaf": 394,
+            "pine": 44,
+            "fruit": 46,
+            "tea": 125,
+            "shrub": 87,
+            "reed": 324
+          },
+          "streets": {
+            "streetLamps": 0,
+            "roadLamps": 0,
+            "stoneBridges": 0,
+            "stoneCells": 0,
+            "accessCells": 0,
+            "asphaltCells": 0,
+            "concreteCells": 0,
+            "trackCells": 0,
+            "pavingQuads": 0,
+            "raisedSlabs": 0
+          },
+          "lamps": 0,
+          "gardens": {
+            "fenceBays": 0,
+            "wallBays": 0,
+            "gardenPlants": 0,
+            "planters": 0
+          },
+          "life": {
+            "groups": 13,
+            "items": {
+              "skiff": 1,
+              "perch": 1,
+              "piling": 1,
+              "duck": 1,
+              "chick": 3
+            },
+            "extra": {
+              "netRack": 1,
+              "creel": 3,
+              "coil": 1,
+              "lakeside": 1,
+              "poleBundle": 1,
+              "bucket": 1,
+              "floats": 1,
+              "lilies": 2,
+              "log": 3,
+              "mushrooms": 19,
+              "restStop": 1,
+              "basketPair": 4,
+              "crateStack": 2
+            },
+            "active": 0,
+            "boxes": 1562,
+            "spread": {
+              "homes": 0,
+              "orchards": 6,
+              "woods": 17
+            },
+            "density": 1
+          },
+          "meadow": {
+            "zones": {
+              "shore": {
+                "cells": 909,
+                "clumps": 23466,
+                "flowers": 741
+              },
+              "bank": {
+                "cells": 1,
+                "clumps": 21,
+                "flowers": 0
+              },
+              "wood": {
+                "cells": 2958,
+                "clumps": 58340,
+                "flowers": 624
+              },
+              "verge": {
+                "cells": 0,
+                "clumps": 0,
+                "flowers": 0
+              },
+              "open": {
+                "cells": 1323,
+                "clumps": 20814,
+                "flowers": 217
+              }
+            },
+            "counts": {
+              "tuft": 99562,
+              "fern": 1497,
+              "daisy": 609,
+              "gold": 270,
+              "violet": 703
+            },
+            "coverage": {
+              "sparse": 596,
+              "partial": 2664,
+              "dense": 1931
+            },
+            "fingerprint": 3574623124,
+            "maskBytes": 262144
+          },
+          "lake": {
+            "waterCells": 11193,
+            "lakeCells": 10821,
+            "bankEdges": 467,
+            "rocks": 1123,
+            "floatingLeaves": 549,
+            "reflection": false,
+            "waterMapBytes": 16384,
+            "mirrorPixels": 0
+          },
+          "sample": "southwest-shore",
+          "stats": {
+            "houses": 0,
+            "sourceCourtyardRings": 0,
+            "floorBasis": {},
+            "sourceRoadsWithContext": 0,
+            "connectedEntrances": 0,
+            "approachPaths": 0,
+            "unresolvedEntrances": 0,
+            "rejectedTiesWithContext": {},
+            "pavedDisturbedCells": 0,
+            "roadbedDisturbedCells": 0,
+            "wetDisturbedCells": 0,
+            "editedCells": 96,
+            "maxCutMetres": 1,
+            "maxFillMetres": 0.6,
+            "shore": {
+              "edgeSamples": 186,
+              "p95Metres": 0.863,
+              "maxMetres": 0.977
+            },
+            "footprintMatchesWithContext": {},
+            "appliedBrushes": [
+              {
+                "id": "shore-toe",
+                "center": [
+                  -3029,
+                  4227
+                ],
+                "radiusMetres": 8,
+                "offsetMetres": 0.6,
+                "purpose": "在岸坡脚试做一层向内陆衰减的土台，供观察局部填补与边缘过渡",
+                "editedCells": 21
+              }
+            ],
+            "inlandWaterIds": [
+              23
+            ],
+            "connectedWaterLevels": {},
+            "coverSourceCells": {
+              "1": 4718,
+              "2": 118,
+              "3": 285,
+              "4": 69,
+              "6": 1
+            },
+            "coverDisplayCells": {
+              "1": 4718,
+              "2": 118,
+              "3": 285,
+              "4": 69,
+              "6": 1
+            },
+            "coverRecoveredVegetationCells": 0
+          },
+          "options": {
+            "sample": "southwest-shore",
+            "terrain": "sculpt",
+            "surface": "material",
+            "building": "type",
+            "light": "sun",
+            "mesh": "merged",
+            "life": "on",
+            "density": "1"
+          },
+          "waveTime": 0,
+          "camera": {
+            "target": [
+              -3072,
+              1.025,
+              4224
+            ],
+            "distance": 384,
+            "bearing": 2.4,
+            "pitch": 0.72
+          },
+          "width": 1064,
+          "height": 730,
+          "dpr": 1,
+          "renderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "version": "160",
+          "sampleMs": 400.1999999284744,
+          "rebuildMs": 178.09999990463257
+        },
+        "trail": {
+          "frameMs": {
+            "median": 8.3,
+            "p95": 8.6
+          },
+          "drawSubmitMs": {
+            "median": 2.2,
+            "p95": 5.6
+          },
+          "nearTiles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "peakMeshBytes": 6624336,
+          "peakGeometries": 69
+        }
+      },
+      "faces": {
+        "snapshot": {
+          "houses": 0,
+          "doors": 0,
+          "windows": 0,
+          "nearTiles": 0,
+          "tiles": 16,
+          "surfaceQuads": 19400,
+          "roadCells": 0,
+          "activeLights": 0,
+          "triangles": 590538,
+          "calls": 1050,
+          "geometries": 69,
+          "textures": 5,
+          "meshBytes": 8329620,
+          "terrainMapHasColor": true,
+          "vegetation": {
+            "broadleaf": 394,
+            "pine": 44,
+            "fruit": 46,
+            "tea": 125,
+            "shrub": 87,
+            "reed": 324
+          },
+          "streets": {
+            "streetLamps": 0,
+            "roadLamps": 0,
+            "stoneBridges": 0,
+            "stoneCells": 0,
+            "accessCells": 0,
+            "asphaltCells": 0,
+            "concreteCells": 0,
+            "trackCells": 0,
+            "pavingQuads": 0,
+            "raisedSlabs": 0
+          },
+          "lamps": 0,
+          "gardens": {
+            "fenceBays": 0,
+            "wallBays": 0,
+            "gardenPlants": 0,
+            "planters": 0
+          },
+          "life": {
+            "groups": 13,
+            "items": {
+              "skiff": 1,
+              "perch": 1,
+              "piling": 1,
+              "duck": 1,
+              "chick": 3
+            },
+            "extra": {
+              "netRack": 1,
+              "creel": 3,
+              "coil": 1,
+              "lakeside": 1,
+              "poleBundle": 1,
+              "bucket": 1,
+              "floats": 1,
+              "lilies": 2,
+              "log": 3,
+              "mushrooms": 19,
+              "restStop": 1,
+              "basketPair": 4,
+              "crateStack": 2
+            },
+            "active": 0,
+            "boxes": 1562,
+            "spread": {
+              "homes": 0,
+              "orchards": 6,
+              "woods": 17
+            },
+            "density": 1
+          },
+          "meadow": {
+            "zones": {
+              "shore": {
+                "cells": 909,
+                "clumps": 23466,
+                "flowers": 741
+              },
+              "bank": {
+                "cells": 1,
+                "clumps": 21,
+                "flowers": 0
+              },
+              "wood": {
+                "cells": 2958,
+                "clumps": 58340,
+                "flowers": 624
+              },
+              "verge": {
+                "cells": 0,
+                "clumps": 0,
+                "flowers": 0
+              },
+              "open": {
+                "cells": 1323,
+                "clumps": 20814,
+                "flowers": 217
+              }
+            },
+            "counts": {
+              "tuft": 99562,
+              "fern": 1497,
+              "daisy": 609,
+              "gold": 270,
+              "violet": 703
+            },
+            "coverage": {
+              "sparse": 596,
+              "partial": 2664,
+              "dense": 1931
+            },
+            "fingerprint": 3574623124,
+            "maskBytes": 262144
+          },
+          "lake": {
+            "waterCells": 11193,
+            "lakeCells": 10821,
+            "bankEdges": 467,
+            "rocks": 1123,
+            "floatingLeaves": 549,
+            "reflection": false,
+            "waterMapBytes": 16384,
+            "mirrorPixels": 0
+          },
+          "sample": "southwest-shore",
+          "stats": {
+            "houses": 0,
+            "sourceCourtyardRings": 0,
+            "floorBasis": {},
+            "sourceRoadsWithContext": 0,
+            "connectedEntrances": 0,
+            "approachPaths": 0,
+            "unresolvedEntrances": 0,
+            "rejectedTiesWithContext": {},
+            "pavedDisturbedCells": 0,
+            "roadbedDisturbedCells": 0,
+            "wetDisturbedCells": 0,
+            "editedCells": 96,
+            "maxCutMetres": 1,
+            "maxFillMetres": 0.6,
+            "shore": {
+              "edgeSamples": 186,
+              "p95Metres": 0.863,
+              "maxMetres": 0.977
+            },
+            "footprintMatchesWithContext": {},
+            "appliedBrushes": [
+              {
+                "id": "shore-toe",
+                "center": [
+                  -3029,
+                  4227
+                ],
+                "radiusMetres": 8,
+                "offsetMetres": 0.6,
+                "purpose": "在岸坡脚试做一层向内陆衰减的土台，供观察局部填补与边缘过渡",
+                "editedCells": 21
+              }
+            ],
+            "inlandWaterIds": [
+              23
+            ],
+            "connectedWaterLevels": {},
+            "coverSourceCells": {
+              "1": 4718,
+              "2": 118,
+              "3": 285,
+              "4": 69,
+              "6": 1
+            },
+            "coverDisplayCells": {
+              "1": 4718,
+              "2": 118,
+              "3": 285,
+              "4": 69,
+              "6": 1
+            },
+            "coverRecoveredVegetationCells": 0
+          },
+          "options": {
+            "sample": "southwest-shore",
+            "terrain": "sculpt",
+            "surface": "material",
+            "building": "type",
+            "light": "sun",
+            "mesh": "faces",
+            "life": "on",
+            "density": "1"
+          },
+          "waveTime": 0,
+          "camera": {
+            "target": [
+              -3072,
+              1.025,
+              4224
+            ],
+            "distance": 384,
+            "bearing": 2.4,
+            "pitch": 0.72
+          },
+          "width": 1064,
+          "height": 730,
+          "dpr": 1,
+          "renderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "version": "160",
+          "sampleMs": 400.1999999284744,
+          "rebuildMs": 177.79999995231628
+        },
+        "trail": {
+          "frameMs": {
+            "median": 8.3,
+            "p95": 8.6
+          },
+          "drawSubmitMs": {
+            "median": 2.2,
+            "p95": 3.9
+          },
+          "nearTiles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "peakMeshBytes": 8329620,
+          "peakGeometries": 69
+        }
+      }
+    },
+    "jiangdong": {
+      "first": {
+        "houses": 130,
+        "doors": 130,
+        "windows": 1470,
+        "nearTiles": 2,
+        "tiles": 36,
+        "surfaceQuads": 12805,
+        "roadCells": 692,
+        "activeLights": 0,
+        "triangles": 777980,
+        "calls": 55,
+        "geometries": 377,
+        "textures": 5,
+        "meshBytes": 44105168,
+        "terrainMapHasColor": true,
+        "vegetation": {
+          "broadleaf": 1206,
+          "pine": 39,
+          "fruit": 487,
+          "tea": 1201,
+          "shrub": 689,
+          "reed": 0
+        },
+        "streets": {
+          "streetLamps": 0,
+          "roadLamps": 1,
+          "stoneBridges": 0,
+          "stoneCells": 0,
+          "accessCells": 433,
+          "asphaltCells": 259,
+          "concreteCells": 0,
+          "trackCells": 0,
+          "pavingQuads": 311,
+          "raisedSlabs": 281
+        },
+        "lamps": 1,
+        "gardens": {
+          "fenceBays": 0,
+          "wallBays": 0,
+          "gardenPlants": 0,
+          "planters": 78
+        },
+        "life": {
+          "groups": 123,
+          "items": {
+            "trellis": 1,
+            "beds": 4,
+            "fence": 3,
+            "harvest": 1,
+            "laundry": 2,
+            "firewood": 12,
+            "jar": 9,
+            "bicycle": 8,
+            "vine": 1,
+            "sorting": 1,
+            "helper": 1,
+            "basket": 14,
+            "stool": 10,
+            "crate": 12
+          },
+          "extra": {
+            "hangingHarvest": 15,
+            "streetLamp": 1,
+            "cart": 2,
+            "fallenFruit": 2,
+            "flowerpots": 24,
+            "crateStack": 24,
+            "tools": 18,
+            "fruitRack": 8,
+            "pickingLadder": 19,
+            "pump": 13,
+            "basketPair": 63,
+            "restStop": 10,
+            "windowBox": 13,
+            "sillPole": 12,
+            "folding": 18,
+            "boots": 6,
+            "chessTable": 1,
+            "broom": 22,
+            "groceries": 1,
+            "dryingTea": 13,
+            "poleBundle": 1,
+            "bucket": 1,
+            "fence": 1,
+            "beds": 1,
+            "laundry": 5,
+            "tea": 12,
+            "garlic": 15,
+            "washTub": 16,
+            "jar": 9,
+            "crocks": 9,
+            "wovenTrays": 14
+          },
+          "active": 11,
+          "boxes": 17300,
+          "spread": {
+            "homes": 113,
+            "orchards": 84,
+            "woods": 0
+          },
+          "density": 1
+        },
+        "meadow": {
+          "zones": {
+            "shore": {
+              "cells": 0,
+              "clumps": 0,
+              "flowers": 0
+            },
+            "bank": {
+              "cells": 0,
+              "clumps": 0,
+              "flowers": 0
+            },
+            "wood": {
+              "cells": 11157,
+              "clumps": 217706,
+              "flowers": 2209
+            },
+            "verge": {
+              "cells": 9,
+              "clumps": 132,
+              "flowers": 8
+            },
+            "open": {
+              "cells": 20124,
+              "clumps": 228116,
+              "flowers": 2888
+            }
+          },
+          "counts": {
+            "tuft": 435902,
+            "fern": 4947,
+            "daisy": 2088,
+            "gold": 1952,
+            "violet": 1065
+          },
+          "coverage": {
+            "sparse": 8448,
+            "partial": 16317,
+            "dense": 6525
+          },
+          "fingerprint": 2393911604,
+          "maskBytes": 589824
+        },
+        "lake": {
+          "waterCells": 0,
+          "lakeCells": 0,
+          "bankEdges": 0,
+          "rocks": 0,
+          "floatingLeaves": 0,
+          "reflection": false,
+          "waterMapBytes": 0,
+          "mirrorPixels": 0
+        },
+        "sample": "jiangdong",
+        "stats": {
+          "houses": 130,
+          "sourceCourtyardRings": 0,
+          "floorBasis": {
+            "one/two-storey regional design": 130
+          },
+          "sourceRoadsWithContext": 1,
+          "connectedEntrances": 2,
+          "approachPaths": 2,
+          "unresolvedEntrances": 128,
+          "rejectedTiesWithContext": {},
+          "pavedDisturbedCells": 0,
+          "roadbedDisturbedCells": 0,
+          "wetDisturbedCells": 0,
+          "editedCells": 5002,
+          "maxCutMetres": 1.6,
+          "maxFillMetres": 0.6,
+          "shore": {
+            "edgeSamples": 0,
+            "p95Metres": null,
+            "maxMetres": null
+          },
+          "footprintMatchesWithContext": {
+            "smallOrInvalidParts": 3,
+            "belowDisplaySize": 1
+          },
+          "appliedBrushes": [],
+          "inlandWaterIds": [],
+          "connectedWaterLevels": {},
+          "coverSourceCells": {
+            "1": 9524,
+            "2": 6544,
+            "3": 5548,
+            "4": 640,
+            "5": 14608
+          },
+          "coverDisplayCells": {
+            "1": 10011,
+            "2": 6977,
+            "3": 5577,
+            "4": 640,
+            "5": 13659
+          },
+          "coverRecoveredVegetationCells": 949
+        },
+        "options": {
+          "sample": "jiangdong",
+          "terrain": "sculpt",
+          "surface": "material",
+          "building": "type",
+          "light": "sun",
+          "mesh": "merged",
+          "life": "on",
+          "density": "1"
+        },
+        "waveTime": 0,
+        "camera": {
+          "target": [
+            6379.75,
+            5.449999999999999,
+            -2207.65
+          ],
+          "distance": 14,
+          "bearing": 2.128133149074566,
+          "pitch": 0.13
+        },
+        "width": 1064,
+        "height": 730,
+        "dpr": 1,
+        "renderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "160",
+        "sampleMs": 1046.6999999284744,
+        "coldReadyMs": 1184.05
+      },
+      "seams": {
+        "samples": 430,
+        "misses": 0
+      },
+      "sameImage": {
+        "meanChannelDifference": 0.0031770833333333334,
+        "significantPixelFraction": 0.0001846590909090909
+      },
+      "merged": {
+        "snapshot": {
+          "houses": 130,
+          "doors": 130,
+          "windows": 1470,
+          "nearTiles": 0,
+          "tiles": 36,
+          "surfaceQuads": 12805,
+          "roadCells": 692,
+          "activeLights": 0,
+          "triangles": 2029820,
+          "calls": 224,
+          "geometries": 394,
+          "textures": 4,
+          "meshBytes": 101758484,
+          "terrainMapHasColor": true,
+          "vegetation": {
+            "broadleaf": 1206,
+            "pine": 39,
+            "fruit": 487,
+            "tea": 1201,
+            "shrub": 689,
+            "reed": 0
+          },
+          "streets": {
+            "streetLamps": 0,
+            "roadLamps": 1,
+            "stoneBridges": 0,
+            "stoneCells": 0,
+            "accessCells": 433,
+            "asphaltCells": 259,
+            "concreteCells": 0,
+            "trackCells": 0,
+            "pavingQuads": 311,
+            "raisedSlabs": 281
+          },
+          "lamps": 1,
+          "gardens": {
+            "fenceBays": 0,
+            "wallBays": 0,
+            "gardenPlants": 0,
+            "planters": 78
+          },
+          "life": {
+            "groups": 123,
+            "items": {
+              "trellis": 1,
+              "beds": 4,
+              "fence": 3,
+              "harvest": 1,
+              "laundry": 2,
+              "firewood": 12,
+              "jar": 9,
+              "bicycle": 8,
+              "vine": 1,
+              "sorting": 1,
+              "helper": 1,
+              "basket": 14,
+              "stool": 10,
+              "crate": 12
+            },
+            "extra": {
+              "hangingHarvest": 15,
+              "streetLamp": 1,
+              "cart": 2,
+              "fallenFruit": 2,
+              "flowerpots": 24,
+              "crateStack": 24,
+              "tools": 18,
+              "fruitRack": 8,
+              "pickingLadder": 19,
+              "pump": 13,
+              "basketPair": 63,
+              "restStop": 10,
+              "windowBox": 13,
+              "sillPole": 12,
+              "folding": 18,
+              "boots": 6,
+              "chessTable": 1,
+              "broom": 22,
+              "groceries": 1,
+              "dryingTea": 13,
+              "poleBundle": 1,
+              "bucket": 1,
+              "fence": 1,
+              "beds": 1,
+              "laundry": 5,
+              "tea": 12,
+              "garlic": 15,
+              "washTub": 16,
+              "jar": 9,
+              "crocks": 9,
+              "wovenTrays": 14
+            },
+            "active": 0,
+            "boxes": 17300,
+            "spread": {
+              "homes": 113,
+              "orchards": 84,
+              "woods": 0
+            },
+            "density": 1
+          },
+          "meadow": {
+            "zones": {
+              "shore": {
+                "cells": 0,
+                "clumps": 0,
+                "flowers": 0
+              },
+              "bank": {
+                "cells": 0,
+                "clumps": 0,
+                "flowers": 0
+              },
+              "wood": {
+                "cells": 11157,
+                "clumps": 217706,
+                "flowers": 2209
+              },
+              "verge": {
+                "cells": 9,
+                "clumps": 132,
+                "flowers": 8
+              },
+              "open": {
+                "cells": 20124,
+                "clumps": 228116,
+                "flowers": 2888
+              }
+            },
+            "counts": {
+              "tuft": 435902,
+              "fern": 4947,
+              "daisy": 2088,
+              "gold": 1952,
+              "violet": 1065
+            },
+            "coverage": {
+              "sparse": 8448,
+              "partial": 16317,
+              "dense": 6525
+            },
+            "fingerprint": 2393911604,
+            "maskBytes": 589824
+          },
+          "lake": {
+            "waterCells": 0,
+            "lakeCells": 0,
+            "bankEdges": 0,
+            "rocks": 0,
+            "floatingLeaves": 0,
+            "reflection": false,
+            "waterMapBytes": 0,
+            "mirrorPixels": 0
+          },
+          "sample": "jiangdong",
+          "stats": {
+            "houses": 130,
+            "sourceCourtyardRings": 0,
+            "floorBasis": {
+              "one/two-storey regional design": 130
+            },
+            "sourceRoadsWithContext": 1,
+            "connectedEntrances": 2,
+            "approachPaths": 2,
+            "unresolvedEntrances": 128,
+            "rejectedTiesWithContext": {},
+            "pavedDisturbedCells": 0,
+            "roadbedDisturbedCells": 0,
+            "wetDisturbedCells": 0,
+            "editedCells": 5002,
+            "maxCutMetres": 1.6,
+            "maxFillMetres": 0.6,
+            "shore": {
+              "edgeSamples": 0,
+              "p95Metres": null,
+              "maxMetres": null
+            },
+            "footprintMatchesWithContext": {
+              "smallOrInvalidParts": 3,
+              "belowDisplaySize": 1
+            },
+            "appliedBrushes": [],
+            "inlandWaterIds": [],
+            "connectedWaterLevels": {},
+            "coverSourceCells": {
+              "1": 9524,
+              "2": 6544,
+              "3": 5548,
+              "4": 640,
+              "5": 14608
+            },
+            "coverDisplayCells": {
+              "1": 10011,
+              "2": 6977,
+              "3": 5577,
+              "4": 640,
+              "5": 13659
+            },
+            "coverRecoveredVegetationCells": 949
+          },
+          "options": {
+            "sample": "jiangdong",
+            "terrain": "sculpt",
+            "surface": "material",
+            "building": "type",
+            "light": "sun",
+            "mesh": "merged",
+            "life": "on",
+            "density": "1"
+          },
+          "waveTime": 0,
+          "camera": {
+            "target": [
+              6208,
+              6,
+              -2368
+            ],
+            "distance": 576,
+            "bearing": 2.3,
+            "pitch": 0.72
+          },
+          "width": 1064,
+          "height": 730,
+          "dpr": 1,
+          "renderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "version": "160",
+          "sampleMs": 1046.6999999284744,
+          "rebuildMs": 753.7000000476837
+        },
+        "trail": {
+          "frameMs": {
+            "median": 8.3,
+            "p95": 8.6
+          },
+          "drawSubmitMs": {
+            "median": 2,
+            "p95": 3.5
+          },
+          "nearTiles": [
+            8,
+            8,
+            9,
+            9,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            9,
+            7,
+            7,
+            7,
+            6,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "peakMeshBytes": 101758484,
+          "peakGeometries": 394
+        }
+      },
+      "faces": {
+        "snapshot": {
+          "houses": 130,
+          "doors": 130,
+          "windows": 1470,
+          "nearTiles": 0,
+          "tiles": 36,
+          "surfaceQuads": 46055,
+          "roadCells": 692,
+          "activeLights": 0,
+          "triangles": 2086874,
+          "calls": 3671,
+          "geometries": 395,
+          "textures": 4,
+          "meshBytes": 108327688,
+          "terrainMapHasColor": true,
+          "vegetation": {
+            "broadleaf": 1206,
+            "pine": 39,
+            "fruit": 487,
+            "tea": 1201,
+            "shrub": 689,
+            "reed": 0
+          },
+          "streets": {
+            "streetLamps": 0,
+            "roadLamps": 1,
+            "stoneBridges": 0,
+            "stoneCells": 0,
+            "accessCells": 433,
+            "asphaltCells": 259,
+            "concreteCells": 0,
+            "trackCells": 0,
+            "pavingQuads": 311,
+            "raisedSlabs": 281
+          },
+          "lamps": 1,
+          "gardens": {
+            "fenceBays": 0,
+            "wallBays": 0,
+            "gardenPlants": 0,
+            "planters": 78
+          },
+          "life": {
+            "groups": 123,
+            "items": {
+              "trellis": 1,
+              "beds": 4,
+              "fence": 3,
+              "harvest": 1,
+              "laundry": 2,
+              "firewood": 12,
+              "jar": 9,
+              "bicycle": 8,
+              "vine": 1,
+              "sorting": 1,
+              "helper": 1,
+              "basket": 14,
+              "stool": 10,
+              "crate": 12
+            },
+            "extra": {
+              "hangingHarvest": 15,
+              "streetLamp": 1,
+              "cart": 2,
+              "fallenFruit": 2,
+              "flowerpots": 24,
+              "crateStack": 24,
+              "tools": 18,
+              "fruitRack": 8,
+              "pickingLadder": 19,
+              "pump": 13,
+              "basketPair": 63,
+              "restStop": 10,
+              "windowBox": 13,
+              "sillPole": 12,
+              "folding": 18,
+              "boots": 6,
+              "chessTable": 1,
+              "broom": 22,
+              "groceries": 1,
+              "dryingTea": 13,
+              "poleBundle": 1,
+              "bucket": 1,
+              "fence": 1,
+              "beds": 1,
+              "laundry": 5,
+              "tea": 12,
+              "garlic": 15,
+              "washTub": 16,
+              "jar": 9,
+              "crocks": 9,
+              "wovenTrays": 14
+            },
+            "active": 0,
+            "boxes": 17300,
+            "spread": {
+              "homes": 113,
+              "orchards": 84,
+              "woods": 0
+            },
+            "density": 1
+          },
+          "meadow": {
+            "zones": {
+              "shore": {
+                "cells": 0,
+                "clumps": 0,
+                "flowers": 0
+              },
+              "bank": {
+                "cells": 0,
+                "clumps": 0,
+                "flowers": 0
+              },
+              "wood": {
+                "cells": 11157,
+                "clumps": 217706,
+                "flowers": 2209
+              },
+              "verge": {
+                "cells": 9,
+                "clumps": 132,
+                "flowers": 8
+              },
+              "open": {
+                "cells": 20124,
+                "clumps": 228116,
+                "flowers": 2888
+              }
+            },
+            "counts": {
+              "tuft": 435902,
+              "fern": 4947,
+              "daisy": 2088,
+              "gold": 1952,
+              "violet": 1065
+            },
+            "coverage": {
+              "sparse": 8448,
+              "partial": 16317,
+              "dense": 6525
+            },
+            "fingerprint": 2393911604,
+            "maskBytes": 589824
+          },
+          "lake": {
+            "waterCells": 0,
+            "lakeCells": 0,
+            "bankEdges": 0,
+            "rocks": 0,
+            "floatingLeaves": 0,
+            "reflection": false,
+            "waterMapBytes": 0,
+            "mirrorPixels": 0
+          },
+          "sample": "jiangdong",
+          "stats": {
+            "houses": 130,
+            "sourceCourtyardRings": 0,
+            "floorBasis": {
+              "one/two-storey regional design": 130
+            },
+            "sourceRoadsWithContext": 1,
+            "connectedEntrances": 2,
+            "approachPaths": 2,
+            "unresolvedEntrances": 128,
+            "rejectedTiesWithContext": {},
+            "pavedDisturbedCells": 0,
+            "roadbedDisturbedCells": 0,
+            "wetDisturbedCells": 0,
+            "editedCells": 5002,
+            "maxCutMetres": 1.6,
+            "maxFillMetres": 0.6,
+            "shore": {
+              "edgeSamples": 0,
+              "p95Metres": null,
+              "maxMetres": null
+            },
+            "footprintMatchesWithContext": {
+              "smallOrInvalidParts": 3,
+              "belowDisplaySize": 1
+            },
+            "appliedBrushes": [],
+            "inlandWaterIds": [],
+            "connectedWaterLevels": {},
+            "coverSourceCells": {
+              "1": 9524,
+              "2": 6544,
+              "3": 5548,
+              "4": 640,
+              "5": 14608
+            },
+            "coverDisplayCells": {
+              "1": 10011,
+              "2": 6977,
+              "3": 5577,
+              "4": 640,
+              "5": 13659
+            },
+            "coverRecoveredVegetationCells": 949
+          },
+          "options": {
+            "sample": "jiangdong",
+            "terrain": "sculpt",
+            "surface": "material",
+            "building": "type",
+            "light": "sun",
+            "mesh": "faces",
+            "life": "on",
+            "density": "1"
+          },
+          "waveTime": 0,
+          "camera": {
+            "target": [
+              6208,
+              6,
+              -2368
+            ],
+            "distance": 576,
+            "bearing": 2.3,
+            "pitch": 0.72
+          },
+          "width": 1064,
+          "height": 730,
+          "dpr": 1,
+          "renderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "version": "160",
+          "sampleMs": 1046.6999999284744,
+          "rebuildMs": 1299.3000000715256
+        },
+        "trail": {
+          "frameMs": {
+            "median": 8.4,
+            "p95": 16.7
+          },
+          "drawSubmitMs": {
+            "median": 4.1,
+            "p95": 15.6
+          },
+          "nearTiles": [
+            8,
+            8,
+            9,
+            9,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            9,
+            7,
+            7,
+            7,
+            6,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "peakMeshBytes": 108327688,
+          "peakGeometries": 395
+        }
+      }
+    }
+  },
+  "shots": [
+    "mingyuewan-near.png",
+    "mingyuewan-street.png",
+    "previous/mingyuewan-street.png",
+    "mingyuewan-lifeView.png",
+    "previous/mingyuewan-lifeView.png",
+    "mingyuewan-lifeView-before.png",
+    "mingyuewan-lifeView-dusk.png",
+    "mingyuewan-stillView.png",
+    "previous/mingyuewan-stillView.png",
+    "mingyuewan-detail.png",
+    "previous/mingyuewan-detail.png",
+    "mingyuewan-detail-dusk.png",
+    "yard-after.png",
+    "yard-low.png",
+    "previous/yard-low.png",
+    "mingyuewan-roof.png",
+    "mingyuewan-moisture.png",
+    "mingyuewan-shade.png",
+    "mingyuewan-margin.png",
+    "mingyuewan-density.png",
+    "mingyuewan-dusk.png",
+    "previous/mingyuewan-dusk.png",
+    "mingyuewan-walk-dusk.png",
+    "mingyuewan-walk.png",
+    "previous/mingyuewan-walk.png",
+    "mingyuewan-cover-overview.png",
+    "mingyuewan-white-sculpt.png",
+    "mingyuewan-white-base.png",
+    "mingyuewan-legacy-colour.png",
+    "mingyuewan-block.png",
+    "mingyuewan-source.png",
+    "mingyuewan-overview.png",
+    "southwest-shore-near.png",
+    "previous/southwest-shore-near.png",
+    "southwest-shore-lifeView.png",
+    "previous/southwest-shore-lifeView.png",
+    "southwest-shore-lifeView-before.png",
+    "southwest-shore-lifeView-dusk.png",
+    "southwest-shore-stillView.png",
+    "previous/southwest-shore-stillView.png",
+    "southwest-shore-detail.png",
+    "previous/southwest-shore-detail.png",
+    "southwest-shore-detail-dusk.png",
+    "southwest-shore-roof.png",
+    "southwest-shore-moisture.png",
+    "southwest-shore-shade.png",
+    "southwest-shore-margin.png",
+    "southwest-shore-density.png",
+    "southwest-shore-dusk.png",
+    "southwest-shore-walk-dusk.png",
+    "southwest-shore-walk.png",
+    "previous/southwest-shore-walk.png",
+    "southwest-shore-white-sculpt.png",
+    "southwest-shore-white-base.png",
+    "southwest-shore-legacy-colour.png",
+    "southwest-shore-source.png",
+    "southwest-shore-overview.png",
+    "jiangdong-near.png",
+    "previous/jiangdong-near.png",
+    "jiangdong-lifeView.png",
+    "previous/jiangdong-lifeView.png",
+    "jiangdong-lifeView-before.png",
+    "jiangdong-lifeView-dusk.png",
+    "jiangdong-stillView.png",
+    "previous/jiangdong-stillView.png",
+    "jiangdong-detail.png",
+    "previous/jiangdong-detail.png",
+    "jiangdong-detail-dusk.png",
+    "jiangdong-roof.png",
+    "jiangdong-moisture.png",
+    "jiangdong-shade.png",
+    "jiangdong-margin.png",
+    "jiangdong-density.png",
+    "jiangdong-dusk.png",
+    "jiangdong-walk-dusk.png",
+    "jiangdong-walk.png",
+    "previous/jiangdong-walk.png",
+    "jiangdong-white-sculpt.png",
+    "jiangdong-white-base.png",
+    "jiangdong-legacy-colour.png",
+    "jiangdong-block.png",
+    "jiangdong-source.png",
+    "jiangdong-overview.png",
+    "mobile.png",
+    "mobile-life.png"
+  ]
+}

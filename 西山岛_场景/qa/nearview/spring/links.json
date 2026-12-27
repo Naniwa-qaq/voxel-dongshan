@@ -1,0 +1,26 @@
+{
+  "gallery": {
+    "routes": 72,
+    "tiles": 68,
+    "links": [
+      "../../../lab/nearview.html?camera=-166.7740243652035,10.15,4739.924564662638,10.04041831797859,-3.018685883953793,0.08975817418995057#mingyuewan",
+      "../../../lab/nearview.html?camera=6249.863031211946,5.95,-2340.2309998260375,10.060318086422518,2.926234953892055,0.1095595267739444#jiangdong",
+      "../../../lab/nearview.html?camera=-3012.3103526837754,3.3500000000000005,4145.432941462472,10.04041831797859,-2.408777551803287,0.08975817418995047#southwest-shore"
+    ]
+  },
+  "comparisons": {
+    "spring": 18,
+    "season": 17,
+    "neighbours": 17,
+    "life": 12,
+    "grass": 10,
+    "habitat": 8,
+    "voxel": 8
+  },
+  "offline": [
+    "mingyuewan",
+    "jiangdong",
+    "southwest-shore"
+  ],
+  "errors": []
+}

@@ -1,0 +1,28 @@
+{
+  "tileMetres": 64,
+  "contextMetres": 32,
+  "shore": {"reachMetres": 14, "risePerMetre": 0.24, "maximumCutMetres": 2.4},
+  "approachCostLimit": 38,
+  "samples": [
+    {
+      "id": "mingyuewan", "title": "明月湾 · 石板街", "use": "校准样区",
+      "bounds": [-384, 4608, -128, 4864], "focus": [-277.04, 4750.73],
+      "eye": [-277.26, 4763.43], "bearing": 2.3,
+      "existing": "../index.html#mingyuewan/street"
+    },
+    {
+      "id": "southwest-shore", "title": "西南岸 · 湾口与缓坡", "use": "岸坡样区",
+      "bounds": [-3200, 4096, -2944, 4352], "focus": [-3032.61, 4237.17],
+      "bearing": 2.4, "existing": "../qa/island-coast-closeup.png",
+      "brushes": [
+        {"id": "shore-toe", "center": [-3029, 4227], "radiusMetres": 8, "offsetMetres": 0.6,
+          "purpose": "在岸坡脚试做一层向内陆衰减的土台，供观察局部填补与边缘过渡"}
+      ]
+    },
+    {
+      "id": "jiangdong", "title": "蒋东村 · 村落与田边", "use": "留出样区",
+      "bounds": [6016, -2560, 6400, -2176], "focus": [6226.73, -2367.06],
+      "bearing": 2.3
+    }
+  ]
+}

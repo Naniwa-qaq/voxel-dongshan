@@ -1,0 +1,1176 @@
+{
+  "date": "2026-12-10T08:47:19.995Z",
+  "chrome": "158.0.8127.108",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "software": false,
+  "checks": [
+    {
+      "name": "Source fingerprints match",
+      "pass": true
+    },
+    {
+      "name": "Config and sample fingerprints match",
+      "pass": true
+    },
+    {
+      "name": "Ground edits observe water and source road protection",
+      "pass": true
+    },
+    {
+      "name": "Outer coast display obeys the 2 m source-mask grid",
+      "pass": true
+    },
+    {
+      "name": "The type roof preserves a synthetic source courtyard ring",
+      "pass": true
+    },
+    {
+      "name": "mingyuewan draws triangles offline",
+      "pass": true,
+      "detail": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "name": "mingyuewan comparison uses the same camera",
+      "pass": true
+    },
+    {
+      "name": "mingyuewan legacy colour contains palette data",
+      "pass": true
+    },
+    {
+      "name": "mingyuewan maintains house IDs and adds openings",
+      "pass": true,
+      "detail": {
+        "houses": 163,
+        "doors": 163,
+        "windows": 809
+      }
+    },
+    {
+      "name": "mingyuewan raycasts find adjacent surfaces at tile boundaries",
+      "pass": true,
+      "detail": {
+        "samples": 168,
+        "misses": 0
+      }
+    },
+    {
+      "name": "mingyuewan mesh optimization preserves appearance",
+      "pass": true,
+      "detail": {
+        "meanChannelDifference": 0.01097064393939394,
+        "significantPixelFraction": 0.001846590909090909
+      }
+    },
+    {
+      "name": "mingyuewan merged batches reduce surface quads",
+      "pass": true
+    },
+    {
+      "name": "mingyuewan activates and releases close LOD",
+      "pass": true
+    },
+    {
+      "name": "southwest-shore draws triangles offline",
+      "pass": true,
+      "detail": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "name": "southwest-shore comparison uses the same camera",
+      "pass": true
+    },
+    {
+      "name": "southwest-shore legacy colour contains palette data",
+      "pass": true
+    },
+    {
+      "name": "southwest-shore raycasts find adjacent surfaces at tile boundaries",
+      "pass": true,
+      "detail": {
+        "samples": 168,
+        "misses": 0
+      }
+    },
+    {
+      "name": "southwest-shore mesh optimization preserves appearance",
+      "pass": true,
+      "detail": {
+        "meanChannelDifference": 0.00625,
+        "significantPixelFraction": 0.001065340909090909
+      }
+    },
+    {
+      "name": "southwest-shore merged batches reduce surface quads",
+      "pass": true
+    },
+    {
+      "name": "jiangdong draws triangles offline",
+      "pass": true,
+      "detail": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "name": "jiangdong comparison uses the same camera",
+      "pass": true
+    },
+    {
+      "name": "jiangdong legacy colour contains palette data",
+      "pass": true
+    },
+    {
+      "name": "jiangdong maintains house IDs and adds openings",
+      "pass": true,
+      "detail": {
+        "houses": 130,
+        "doors": 130,
+        "windows": 720
+      }
+    },
+    {
+      "name": "jiangdong raycasts find adjacent surfaces at tile boundaries",
+      "pass": true,
+      "detail": {
+        "samples": 430,
+        "misses": 0
+      }
+    },
+    {
+      "name": "jiangdong mesh optimization preserves appearance",
+      "pass": true,
+      "detail": {
+        "meanChannelDifference": 0.017481060606060608,
+        "significantPixelFraction": 0.0029545454545454545
+      }
+    },
+    {
+      "name": "jiangdong merged batches reduce surface quads",
+      "pass": true
+    },
+    {
+      "name": "jiangdong activates and releases close LOD",
+      "pass": true
+    },
+    {
+      "name": "Mobile layout stays within the viewport",
+      "pass": true
+    },
+    {
+      "name": "Existing lab links to the near-view samples",
+      "pass": true
+    },
+    {
+      "name": "Lab link opens the ready offline experiment",
+      "pass": true
+    },
+    {
+      "name": "No HTTP runtime requests or browser errors",
+      "pass": true,
+      "detail": {
+        "remote": [],
+        "errors": []
+      }
+    }
+  ],
+  "measurements": {
+    "mingyuewan": {
+      "first": {
+        "houses": 163,
+        "doors": 163,
+        "windows": 809,
+        "nearTiles": 8,
+        "tiles": 16,
+        "surfaceQuads": 15930,
+        "roadCells": 10056,
+        "triangles": 88068,
+        "calls": 28,
+        "geometries": 230,
+        "textures": 2,
+        "meshBytes": 11798320,
+        "terrainMapHasColor": true,
+        "sample": "mingyuewan",
+        "stats": {
+          "houses": 163,
+          "sourceCourtyardRings": 0,
+          "floorBasis": {
+            "one/two-storey regional design": 163
+          },
+          "sourceRoadsWithContext": 17,
+          "connectedEntrances": 138,
+          "approachPaths": 128,
+          "unresolvedEntrances": 25,
+          "rejectedTiesWithContext": {},
+          "pavedDisturbedCells": 0,
+          "wetDisturbedCells": 0,
+          "editedCells": 4893,
+          "maxCutMetres": 2.6,
+          "maxFillMetres": 1.2,
+          "shore": {
+            "edgeSamples": 0,
+            "p95Metres": null,
+            "maxMetres": null
+          },
+          "footprintMatchesWithContext": {
+            "smallOrInvalidParts": 2,
+            "osmAttributeMatches": 157
+          },
+          "appliedBrushes": [],
+          "inlandWaterIds": [
+            17,
+            257
+          ],
+          "coverSourceCells": {
+            "1": 7105,
+            "2": 3475,
+            "3": 108,
+            "5": 5411
+          }
+        },
+        "options": {
+          "sample": "mingyuewan",
+          "terrain": "sculpt",
+          "surface": "material",
+          "building": "type",
+          "light": "sun",
+          "mesh": "merged"
+        },
+        "camera": {
+          "target": [
+            -277.04,
+            8.129999999999999,
+            4750.73
+          ],
+          "distance": 12.728346318356461,
+          "bearing": -0.017321102208705388,
+          "pitch": 0.06446778353393015
+        },
+        "width": 1064,
+        "height": 730,
+        "dpr": 1,
+        "renderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "160",
+        "sampleMs": 863.5999999940395,
+        "coldReadyMs": 1407.24
+      },
+      "seams": {
+        "samples": 168,
+        "misses": 0
+      },
+      "sameImage": {
+        "meanChannelDifference": 0.01097064393939394,
+        "significantPixelFraction": 0.001846590909090909
+      },
+      "merged": {
+        "snapshot": {
+          "houses": 163,
+          "doors": 163,
+          "windows": 809,
+          "nearTiles": 0,
+          "tiles": 16,
+          "surfaceQuads": 15930,
+          "roadCells": 10056,
+          "triangles": 192074,
+          "calls": 82,
+          "geometries": 230,
+          "textures": 2,
+          "meshBytes": 10881196,
+          "terrainMapHasColor": true,
+          "sample": "mingyuewan",
+          "stats": {
+            "houses": 163,
+            "sourceCourtyardRings": 0,
+            "floorBasis": {
+              "one/two-storey regional design": 163
+            },
+            "sourceRoadsWithContext": 17,
+            "connectedEntrances": 138,
+            "approachPaths": 128,
+            "unresolvedEntrances": 25,
+            "rejectedTiesWithContext": {},
+            "pavedDisturbedCells": 0,
+            "wetDisturbedCells": 0,
+            "editedCells": 4893,
+            "maxCutMetres": 2.6,
+            "maxFillMetres": 1.2,
+            "shore": {
+              "edgeSamples": 0,
+              "p95Metres": null,
+              "maxMetres": null
+            },
+            "footprintMatchesWithContext": {
+              "smallOrInvalidParts": 2,
+              "osmAttributeMatches": 157
+            },
+            "appliedBrushes": [],
+            "inlandWaterIds": [
+              17,
+              257
+            ],
+            "coverSourceCells": {
+              "1": 7105,
+              "2": 3475,
+              "3": 108,
+              "5": 5411
+            }
+          },
+          "options": {
+            "sample": "mingyuewan",
+            "terrain": "sculpt",
+            "surface": "material",
+            "building": "type",
+            "light": "sun",
+            "mesh": "merged"
+          },
+          "camera": {
+            "target": [
+              -256,
+              8.8,
+              4736
+            ],
+            "distance": 384,
+            "bearing": 2.3,
+            "pitch": 0.72
+          },
+          "width": 1064,
+          "height": 730,
+          "dpr": 1,
+          "renderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "version": "160",
+          "sampleMs": 863.5999999940395,
+          "rebuildMs": 820.5999999940395
+        },
+        "trail": {
+          "frameMs": {
+            "median": 8.4,
+            "p95": 50
+          },
+          "drawSubmitMs": {
+            "median": 4.6,
+            "p95": 45.2
+          },
+          "nearTiles": [
+            8,
+            8,
+            9,
+            9,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            9,
+            8,
+            8,
+            8,
+            7,
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "peakMeshBytes": 11982556,
+          "peakGeometries": 230
+        }
+      },
+      "faces": {
+        "snapshot": {
+          "houses": 163,
+          "doors": 163,
+          "windows": 809,
+          "nearTiles": 0,
+          "tiles": 16,
+          "surfaceQuads": 28227,
+          "roadCells": 10056,
+          "triangles": 216524,
+          "calls": 863,
+          "geometries": 230,
+          "textures": 2,
+          "meshBytes": 13133000,
+          "terrainMapHasColor": true,
+          "sample": "mingyuewan",
+          "stats": {
+            "houses": 163,
+            "sourceCourtyardRings": 0,
+            "floorBasis": {
+              "one/two-storey regional design": 163
+            },
+            "sourceRoadsWithContext": 17,
+            "connectedEntrances": 138,
+            "approachPaths": 128,
+            "unresolvedEntrances": 25,
+            "rejectedTiesWithContext": {},
+            "pavedDisturbedCells": 0,
+            "wetDisturbedCells": 0,
+            "editedCells": 4893,
+            "maxCutMetres": 2.6,
+            "maxFillMetres": 1.2,
+            "shore": {
+              "edgeSamples": 0,
+              "p95Metres": null,
+              "maxMetres": null
+            },
+            "footprintMatchesWithContext": {
+              "smallOrInvalidParts": 2,
+              "osmAttributeMatches": 157
+            },
+            "appliedBrushes": [],
+            "inlandWaterIds": [
+              17,
+              257
+            ],
+            "coverSourceCells": {
+              "1": 7105,
+              "2": 3475,
+              "3": 108,
+              "5": 5411
+            }
+          },
+          "options": {
+            "sample": "mingyuewan",
+            "terrain": "sculpt",
+            "surface": "material",
+            "building": "type",
+            "light": "sun",
+            "mesh": "faces"
+          },
+          "camera": {
+            "target": [
+              -256,
+              8.8,
+              4736
+            ],
+            "distance": 384,
+            "bearing": 2.3,
+            "pitch": 0.72
+          },
+          "width": 1064,
+          "height": 730,
+          "dpr": 1,
+          "renderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "version": "160",
+          "sampleMs": 863.5999999940395,
+          "rebuildMs": 644.8000000119209
+        },
+        "trail": {
+          "frameMs": {
+            "median": 8.4,
+            "p95": 41.6
+          },
+          "drawSubmitMs": {
+            "median": 5.4,
+            "p95": 42.2
+          },
+          "nearTiles": [
+            8,
+            8,
+            9,
+            9,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            9,
+            8,
+            8,
+            8,
+            7,
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "peakMeshBytes": 14234360,
+          "peakGeometries": 230
+        }
+      }
+    },
+    "southwest-shore": {
+      "first": {
+        "houses": 0,
+        "doors": 0,
+        "windows": 0,
+        "nearTiles": 0,
+        "tiles": 16,
+        "surfaceQuads": 4031,
+        "roadCells": 0,
+        "triangles": 31776,
+        "calls": 19,
+        "geometries": 29,
+        "textures": 2,
+        "meshBytes": 880716,
+        "terrainMapHasColor": true,
+        "sample": "southwest-shore",
+        "stats": {
+          "houses": 0,
+          "sourceCourtyardRings": 0,
+          "floorBasis": {},
+          "sourceRoadsWithContext": 0,
+          "connectedEntrances": 0,
+          "approachPaths": 0,
+          "unresolvedEntrances": 0,
+          "rejectedTiesWithContext": {},
+          "pavedDisturbedCells": 0,
+          "wetDisturbedCells": 0,
+          "editedCells": 96,
+          "maxCutMetres": 1,
+          "maxFillMetres": 0.6,
+          "shore": {
+            "edgeSamples": 186,
+            "p95Metres": 0.863,
+            "maxMetres": 0.977
+          },
+          "footprintMatchesWithContext": {},
+          "appliedBrushes": [
+            {
+              "id": "shore-toe",
+              "center": [
+                -3029,
+                4227
+              ],
+              "radiusMetres": 8,
+              "offsetMetres": 0.6,
+              "purpose": "在岸坡脚试做一层向内陆衰减的土台，供观察局部填补与边缘过渡",
+              "editedCells": 21
+            }
+          ],
+          "inlandWaterIds": [
+            23
+          ],
+          "coverSourceCells": {
+            "1": 4718,
+            "2": 118,
+            "3": 285,
+            "4": 69,
+            "6": 1
+          }
+        },
+        "options": {
+          "sample": "southwest-shore",
+          "terrain": "sculpt",
+          "surface": "material",
+          "building": "type",
+          "light": "sun",
+          "mesh": "merged"
+        },
+        "camera": {
+          "target": [
+            -3026,
+            1.4000000000000001,
+            4235
+          ],
+          "bearing": -1.1907963267948967,
+          "pitch": 0.21,
+          "distance": 38
+        },
+        "width": 1064,
+        "height": 730,
+        "dpr": 1,
+        "renderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "160",
+        "sampleMs": 506.40000000596046,
+        "coldReadyMs": 797.72
+      },
+      "seams": {
+        "samples": 168,
+        "misses": 0
+      },
+      "sameImage": {
+        "meanChannelDifference": 0.00625,
+        "significantPixelFraction": 0.001065340909090909
+      },
+      "merged": {
+        "snapshot": {
+          "houses": 0,
+          "doors": 0,
+          "windows": 0,
+          "nearTiles": 0,
+          "tiles": 16,
+          "surfaceQuads": 4031,
+          "roadCells": 0,
+          "triangles": 60238,
+          "calls": 45,
+          "geometries": 29,
+          "textures": 2,
+          "meshBytes": 880716,
+          "terrainMapHasColor": true,
+          "sample": "southwest-shore",
+          "stats": {
+            "houses": 0,
+            "sourceCourtyardRings": 0,
+            "floorBasis": {},
+            "sourceRoadsWithContext": 0,
+            "connectedEntrances": 0,
+            "approachPaths": 0,
+            "unresolvedEntrances": 0,
+            "rejectedTiesWithContext": {},
+            "pavedDisturbedCells": 0,
+            "wetDisturbedCells": 0,
+            "editedCells": 96,
+            "maxCutMetres": 1,
+            "maxFillMetres": 0.6,
+            "shore": {
+              "edgeSamples": 186,
+              "p95Metres": 0.863,
+              "maxMetres": 0.977
+            },
+            "footprintMatchesWithContext": {},
+            "appliedBrushes": [
+              {
+                "id": "shore-toe",
+                "center": [
+                  -3029,
+                  4227
+                ],
+                "radiusMetres": 8,
+                "offsetMetres": 0.6,
+                "purpose": "在岸坡脚试做一层向内陆衰减的土台，供观察局部填补与边缘过渡",
+                "editedCells": 21
+              }
+            ],
+            "inlandWaterIds": [
+              23
+            ],
+            "coverSourceCells": {
+              "1": 4718,
+              "2": 118,
+              "3": 285,
+              "4": 69,
+              "6": 1
+            }
+          },
+          "options": {
+            "sample": "southwest-shore",
+            "terrain": "sculpt",
+            "surface": "material",
+            "building": "type",
+            "light": "sun",
+            "mesh": "merged"
+          },
+          "camera": {
+            "target": [
+              -3072,
+              1.025,
+              4224
+            ],
+            "distance": 384,
+            "bearing": 2.4,
+            "pitch": 0.72
+          },
+          "width": 1064,
+          "height": 730,
+          "dpr": 1,
+          "renderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "version": "160",
+          "sampleMs": 506.40000000596046,
+          "rebuildMs": 98.89999997615814
+        },
+        "trail": {
+          "frameMs": {
+            "median": 8.3,
+            "p95": 8.7
+          },
+          "drawSubmitMs": {
+            "median": 1.6,
+            "p95": 2.1
+          },
+          "nearTiles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "peakMeshBytes": 880716,
+          "peakGeometries": 29
+        }
+      },
+      "faces": {
+        "snapshot": {
+          "houses": 0,
+          "doors": 0,
+          "windows": 0,
+          "nearTiles": 0,
+          "tiles": 16,
+          "surfaceQuads": 19400,
+          "roadCells": 0,
+          "triangles": 90544,
+          "calls": 710,
+          "geometries": 29,
+          "textures": 2,
+          "meshBytes": 3371752,
+          "terrainMapHasColor": true,
+          "sample": "southwest-shore",
+          "stats": {
+            "houses": 0,
+            "sourceCourtyardRings": 0,
+            "floorBasis": {},
+            "sourceRoadsWithContext": 0,
+            "connectedEntrances": 0,
+            "approachPaths": 0,
+            "unresolvedEntrances": 0,
+            "rejectedTiesWithContext": {},
+            "pavedDisturbedCells": 0,
+            "wetDisturbedCells": 0,
+            "editedCells": 96,
+            "maxCutMetres": 1,
+            "maxFillMetres": 0.6,
+            "shore": {
+              "edgeSamples": 186,
+              "p95Metres": 0.863,
+              "maxMetres": 0.977
+            },
+            "footprintMatchesWithContext": {},
+            "appliedBrushes": [
+              {
+                "id": "shore-toe",
+                "center": [
+                  -3029,
+                  4227
+                ],
+                "radiusMetres": 8,
+                "offsetMetres": 0.6,
+                "purpose": "在岸坡脚试做一层向内陆衰减的土台，供观察局部填补与边缘过渡",
+                "editedCells": 21
+              }
+            ],
+            "inlandWaterIds": [
+              23
+            ],
+            "coverSourceCells": {
+              "1": 4718,
+              "2": 118,
+              "3": 285,
+              "4": 69,
+              "6": 1
+            }
+          },
+          "options": {
+            "sample": "southwest-shore",
+            "terrain": "sculpt",
+            "surface": "material",
+            "building": "type",
+            "light": "sun",
+            "mesh": "faces"
+          },
+          "camera": {
+            "target": [
+              -3072,
+              1.025,
+              4224
+            ],
+            "distance": 384,
+            "bearing": 2.4,
+            "pitch": 0.72
+          },
+          "width": 1064,
+          "height": 730,
+          "dpr": 1,
+          "renderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "version": "160",
+          "sampleMs": 506.40000000596046,
+          "rebuildMs": 121.59999999403954
+        },
+        "trail": {
+          "frameMs": {
+            "median": 8.3,
+            "p95": 8.6
+          },
+          "drawSubmitMs": {
+            "median": 2.8,
+            "p95": 6.4
+          },
+          "nearTiles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "peakMeshBytes": 3371752,
+          "peakGeometries": 29
+        }
+      }
+    },
+    "jiangdong": {
+      "first": {
+        "houses": 130,
+        "doors": 130,
+        "windows": 720,
+        "nearTiles": 2,
+        "tiles": 36,
+        "surfaceQuads": 12805,
+        "roadCells": 200,
+        "triangles": 40924,
+        "calls": 18,
+        "geometries": 197,
+        "textures": 2,
+        "meshBytes": 7539204,
+        "terrainMapHasColor": true,
+        "sample": "jiangdong",
+        "stats": {
+          "houses": 130,
+          "sourceCourtyardRings": 0,
+          "floorBasis": {
+            "one/two-storey regional design": 130
+          },
+          "sourceRoadsWithContext": 1,
+          "connectedEntrances": 2,
+          "approachPaths": 2,
+          "unresolvedEntrances": 128,
+          "rejectedTiesWithContext": {},
+          "pavedDisturbedCells": 0,
+          "wetDisturbedCells": 0,
+          "editedCells": 5002,
+          "maxCutMetres": 1.6,
+          "maxFillMetres": 0.6,
+          "shore": {
+            "edgeSamples": 0,
+            "p95Metres": null,
+            "maxMetres": null
+          },
+          "footprintMatchesWithContext": {
+            "smallOrInvalidParts": 3,
+            "belowDisplaySize": 1
+          },
+          "appliedBrushes": [],
+          "inlandWaterIds": [],
+          "coverSourceCells": {
+            "1": 9524,
+            "2": 6544,
+            "3": 5548,
+            "4": 640,
+            "5": 14608
+          }
+        },
+        "options": {
+          "sample": "jiangdong",
+          "terrain": "sculpt",
+          "surface": "material",
+          "building": "type",
+          "light": "sun",
+          "mesh": "merged"
+        },
+        "camera": {
+          "target": [
+            6379.75,
+            5.449999999999999,
+            -2207.65
+          ],
+          "distance": 14,
+          "bearing": 2.128133149074566,
+          "pitch": 0.13
+        },
+        "width": 1064,
+        "height": 730,
+        "dpr": 1,
+        "renderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "160",
+        "sampleMs": 415.19999998807907,
+        "coldReadyMs": 645.9
+      },
+      "seams": {
+        "samples": 430,
+        "misses": 0
+      },
+      "sameImage": {
+        "meanChannelDifference": 0.017481060606060608,
+        "significantPixelFraction": 0.0029545454545454545
+      },
+      "merged": {
+        "snapshot": {
+          "houses": 130,
+          "doors": 130,
+          "windows": 720,
+          "nearTiles": 0,
+          "tiles": 36,
+          "surfaceQuads": 12805,
+          "roadCells": 200,
+          "triangles": 217186,
+          "calls": 120,
+          "geometries": 197,
+          "textures": 2,
+          "meshBytes": 7473996,
+          "terrainMapHasColor": true,
+          "sample": "jiangdong",
+          "stats": {
+            "houses": 130,
+            "sourceCourtyardRings": 0,
+            "floorBasis": {
+              "one/two-storey regional design": 130
+            },
+            "sourceRoadsWithContext": 1,
+            "connectedEntrances": 2,
+            "approachPaths": 2,
+            "unresolvedEntrances": 128,
+            "rejectedTiesWithContext": {},
+            "pavedDisturbedCells": 0,
+            "wetDisturbedCells": 0,
+            "editedCells": 5002,
+            "maxCutMetres": 1.6,
+            "maxFillMetres": 0.6,
+            "shore": {
+              "edgeSamples": 0,
+              "p95Metres": null,
+              "maxMetres": null
+            },
+            "footprintMatchesWithContext": {
+              "smallOrInvalidParts": 3,
+              "belowDisplaySize": 1
+            },
+            "appliedBrushes": [],
+            "inlandWaterIds": [],
+            "coverSourceCells": {
+              "1": 9524,
+              "2": 6544,
+              "3": 5548,
+              "4": 640,
+              "5": 14608
+            }
+          },
+          "options": {
+            "sample": "jiangdong",
+            "terrain": "sculpt",
+            "surface": "material",
+            "building": "type",
+            "light": "sun",
+            "mesh": "merged"
+          },
+          "camera": {
+            "target": [
+              6208,
+              6,
+              -2368
+            ],
+            "distance": 576,
+            "bearing": 2.3,
+            "pitch": 0.72
+          },
+          "width": 1064,
+          "height": 730,
+          "dpr": 1,
+          "renderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "version": "160",
+          "sampleMs": 415.19999998807907,
+          "rebuildMs": 688
+        },
+        "trail": {
+          "frameMs": {
+            "median": 8.4,
+            "p95": 25
+          },
+          "drawSubmitMs": {
+            "median": 4.5,
+            "p95": 27.5
+          },
+          "nearTiles": [
+            8,
+            8,
+            9,
+            9,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            9,
+            7,
+            7,
+            7,
+            6,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "peakMeshBytes": 8252124,
+          "peakGeometries": 197
+        }
+      },
+      "faces": {
+        "snapshot": {
+          "houses": 130,
+          "doors": 130,
+          "windows": 720,
+          "nearTiles": 0,
+          "tiles": 36,
+          "surfaceQuads": 46055,
+          "roadCells": 200,
+          "triangles": 282894,
+          "calls": 1759,
+          "geometries": 197,
+          "textures": 2,
+          "meshBytes": 13615876,
+          "terrainMapHasColor": true,
+          "sample": "jiangdong",
+          "stats": {
+            "houses": 130,
+            "sourceCourtyardRings": 0,
+            "floorBasis": {
+              "one/two-storey regional design": 130
+            },
+            "sourceRoadsWithContext": 1,
+            "connectedEntrances": 2,
+            "approachPaths": 2,
+            "unresolvedEntrances": 128,
+            "rejectedTiesWithContext": {},
+            "pavedDisturbedCells": 0,
+            "wetDisturbedCells": 0,
+            "editedCells": 5002,
+            "maxCutMetres": 1.6,
+            "maxFillMetres": 0.6,
+            "shore": {
+              "edgeSamples": 0,
+              "p95Metres": null,
+              "maxMetres": null
+            },
+            "footprintMatchesWithContext": {
+              "smallOrInvalidParts": 3,
+              "belowDisplaySize": 1
+            },
+            "appliedBrushes": [],
+            "inlandWaterIds": [],
+            "coverSourceCells": {
+              "1": 9524,
+              "2": 6544,
+              "3": 5548,
+              "4": 640,
+              "5": 14608
+            }
+          },
+          "options": {
+            "sample": "jiangdong",
+            "terrain": "sculpt",
+            "surface": "material",
+            "building": "type",
+            "light": "sun",
+            "mesh": "faces"
+          },
+          "camera": {
+            "target": [
+              6208,
+              6,
+              -2368
+            ],
+            "distance": 576,
+            "bearing": 2.3,
+            "pitch": 0.72
+          },
+          "width": 1064,
+          "height": 730,
+          "dpr": 1,
+          "renderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "version": "160",
+          "sampleMs": 415.19999998807907,
+          "rebuildMs": 617
+        },
+        "trail": {
+          "frameMs": {
+            "median": 16.5,
+            "p95": 33.4
+          },
+          "drawSubmitMs": {
+            "median": 7.7,
+            "p95": 29.8
+          },
+          "nearTiles": [
+            8,
+            8,
+            9,
+            9,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            9,
+            7,
+            7,
+            7,
+            6,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "peakMeshBytes": 14394004,
+          "peakGeometries": 197
+        }
+      }
+    }
+  },
+  "shots": [
+    "mingyuewan-near.png",
+    "mingyuewan-white-sculpt.png",
+    "mingyuewan-white-base.png",
+    "mingyuewan-legacy-colour.png",
+    "mingyuewan-block.png",
+    "mingyuewan-source.png",
+    "mingyuewan-overview.png",
+    "southwest-shore-near.png",
+    "southwest-shore-white-sculpt.png",
+    "southwest-shore-white-base.png",
+    "southwest-shore-legacy-colour.png",
+    "southwest-shore-source.png",
+    "southwest-shore-overview.png",
+    "jiangdong-near.png",
+    "jiangdong-white-sculpt.png",
+    "jiangdong-white-base.png",
+    "jiangdong-legacy-colour.png",
+    "jiangdong-block.png",
+    "jiangdong-source.png",
+    "jiangdong-overview.png",
+    "mobile.png"
+  ]
+}

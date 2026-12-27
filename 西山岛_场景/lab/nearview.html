@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>西山岛 · 谷雨之后</title>
+  <link rel="stylesheet" href="nearview.css">
+</head>
+<body>
+  <header class="mast">
+    <a href="../index.html" class="back">← 环境试验场</a>
+    <h1>西山岛 · 谷雨后</h1>
+    <a id="compare" class="method" href="../qa/nearview/体素对照.html">机位对照 ↗</a>
+    <a id="routes" href="../qa/nearview/spring/index.html">九段漫游 ↗</a>
+  </header>
+  <main class="workspace">
+    <section class="viewer" aria-label="样区画面">
+      <canvas id="view" tabindex="0" aria-label="样区三维模型。拖动环视，滚轮缩放，方向键平移。"></canvas>
+      <div class="scene-note"><strong id="sampleTitle"></strong><span id="modeTitle"></span></div>
+      <nav class="view-tools" aria-label="观察机位">
+        <button id="near" type="button" aria-pressed="true">近看</button>
+        <button id="lifeView" type="button" aria-pressed="false">巷口凉棚</button>
+        <button id="stillView" type="button" aria-pressed="false">茶桌</button>
+        <button id="orchard" type="button" aria-pressed="false" hidden>青枇杷</button>
+        <button id="walk" type="button" aria-pressed="false">街角</button>
+        <button id="detail" type="button" aria-pressed="false">门楼</button>
+        <button id="roof" type="button" aria-pressed="false">屋顶</button>
+        <button id="yard" type="button" aria-pressed="false" hidden>庭院</button>
+        <button id="grass" type="button" aria-pressed="false" hidden>草地</button>
+        <button id="overview" type="button" aria-pressed="false">斜俯</button>
+        <button id="zoomIn" type="button" aria-label="放大">＋</button>
+        <button id="zoomOut" type="button" aria-label="缩小">−</button>
+      </nav>
+      <p id="error" role="alert" hidden></p>
+    </section>
+    <section class="controls" aria-label="对照设置">
+      <form id="options">
+        <label class="sample-label" for="sample">样区</label>
+        <select id="sample" name="sample" aria-describedby="sampleFact"></select>
+        <p id="sampleFact" class="sample-fact" aria-live="polite"></p>
+        <div class="control"><label for="terrain">地形</label><select name="terrain" id="terrain"><option value="sculpt">局部整形</option><option value="base">基准插值</option></select></div>
+        <div class="control"><label for="surface">地表</label><select name="surface" id="surface"><option value="material">分类与材质</option><option value="legacy">柔化底色</option><option value="white">白模</option></select></div>
+        <div class="control"><label for="building">建筑</label><select name="building" id="building"><option value="type">类型构件</option><option value="block">轮廓挤出</option></select></div>
+        <div class="control"><label for="light">光照</label><select name="light" id="light"><option value="sun">标准日照</option><option value="dusk">暮色与灯火</option><option value="soft">均匀天光</option></select></div>
+        <div class="control"><label for="mesh">网格</label><select name="mesh" id="mesh"><option value="merged">合面与实例化</option><option value="faces">逐面与单件</option></select></div>
+        <div id="lifeControl">
+          <label class="check" for="life"><input id="life" name="life" type="checkbox" checked> 生活细节</label>
+          <select id="density" name="density" aria-label="生活细节密度">
+            <option value="1" selected>暮春日常</option>
+            <option value="0">精简静物</option>
+          </select>
+        </div>
+        <label class="check"><input id="source" name="source" type="checkbox"> 叠加源建筑、道路、岸线</label>
+        <label class="check" id="waterControl"><input id="ripples" type="checkbox"> 微风起波</label>
+        <div id="sourceKey" class="source-key" hidden><span>建筑</span><span>道路</span><span>岸线</span></div>
+      </form>
+      <dl class="stats">
+        <div><dt>源建筑部件</dt><dd id="houses">–</dd></div>
+        <div><dt>已接已知道路</dt><dd id="doors">–</dd></div>
+        <div><dt>可见三角面</dt><dd id="triangles">–</dd></div>
+        <div><dt>绘制批次</dt><dd id="calls">–</dd></div>
+      </dl>
+      <details class="habitat">
+        <summary>草花分布依据</summary>
+        <select id="mask" aria-label="地被参考图">
+          <option value="moisture">相对湿度</option><option value="shade">树冠遮蔽</option>
+          <option value="margin">路肩影响</option><option value="density">草丛密度</option>
+        </select>
+        <canvas id="habitatMap" aria-label="样区地被权重图"></canvas>
+        <small>上北下南，深色表示权重较高，草丛密度按每格实际出草比例显示。浅蓝为水，灰色为道路与建筑。湿度为地形推演值。</small>
+      </details>
+      <p class="assumptions" id="assumptions"></p>
+      <a id="existing" class="existing" hidden>查看现有场景 ↗</a>
+      <a class="existing" href="../../work/西山岛_近景研究/SOP.md">制作规程 ↗</a>
+      <a class="existing" href="data/manifest.json">样区数据与校验 ↗</a>
+    </section>
+  </main>
+  <footer>
+    <span>拖动环视 · 右键或方向键平移 · 滚轮缩放</span>
+    <span>© OpenStreetMap contributors · Overture · Copernicus DEM / Sentinel-2 · ESA WorldCover</span>
+  </footer>
+  <script src="../vendor/three.min.js"></script>
+  <script src="../js/island-terrain.js"></script>
+  <script src="../js/voxel-roads.js"></script>
+  <script src="../js/mingyuewan-facades.js"></script>
+  <script src="../js/mingyuewan.js"></script>
+  <script src="data/samples.js"></script>
+  <script src="nearview-material-cover.js"></script>
+  <script src="nearview-houses.js"></script>
+  <script src="nearview-vegetation.js"></script>
+  <script src="nearview-meadow.js"></script>
+  <script src="nearview-streets.js"></script>
+  <script src="nearview-lake.js"></script>
+  <script src="nearview-verges.js"></script>
+  <script src="nearview-neighbours.js"></script>
+  <script src="nearview-life.js"></script>
+  <script src="nearview-mesh.js"></script>
+  <script src="nearview.js"></script>
+</body>
+</html>

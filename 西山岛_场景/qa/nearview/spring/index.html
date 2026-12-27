@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>暮春时节的西山岛 · 谷雨后漫游</title>
+<style>
+:root{--paper:#f6f5ed;--ink:#183f36;--soft:#516859;--rule:#cbd4c7;--clay:#984d2a}
+*{box-sizing:border-box}
+body{max-width:1260px;margin:0 auto;padding:0 34px;color:var(--ink);background:var(--paper);font:15px/1.68 system-ui,"Microsoft YaHei",sans-serif}
+h1,h2,p,figure{margin:0}
+a{color:inherit;text-decoration:none;border-bottom:1px solid #8a9d8c}
+a:hover,.quiet:hover{color:var(--clay)}
+button{cursor:pointer;background:none;color:inherit;border:0;line-height:inherit;font:inherit;padding:6px 12px;border-radius:5px}
+button:hover{background:#e3e6da}
+button[aria-pressed=true],.open{background:var(--ink);color:#fffef0}
+a:focus-visible,button:focus-visible,figure:focus-within{outline:3px solid #bc7845;outline-offset:3px}
+header,.top,nav,.menu,.bar,footer,.dual{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.bar,footer,.dual{justify-content:space-between}
+header{padding:23px 0 19px;border-bottom:1px solid var(--rule)}
+h1,h2{font-family:"Songti SC",SimSun,serif;font-size:clamp(25px,3vw,34px);line-height:1.28;letter-spacing:.07em}
+h2{font-size:24px;letter-spacing:.055em}
+.top{gap:22px}
+.top,.bar,.dual,footer{font-size:14px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.22em;color:var(--clay);margin-bottom:6px}
+.open{display:inline-block;border:0;padding:9px 16px;border-radius:5px}
+.open:hover{background:#305e4d;color:#fff}
+.bar{margin:13px 0 17px}
+nav,.menu{gap:3px}
+nav{font-size:17px}
+.menu{background:#e8ebdf;padding:3px;border-radius:7px}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,30%);gap:29px}
+section{min-width:0}
+figure{--cut:34%;position:relative;overflow:hidden;background:#dae2d6;border-radius:6px}
+#stage{max-width:min(100%,max(600px,calc((100vh - 345px)*1.44)));margin:auto;aspect-ratio:864/593}
+#stage.square{max-width:min(100%,max(505px,100vh - 283px));aspect-ratio:1}
+figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#old{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+#divider{position:absolute;top:0;bottom:0;left:var(--cut);width:2px;background:var(--paper);pointer-events:none}
+#divider:after{content:'↔';display:block;position:absolute;top:50%;transform:translate(-50%,-50%);text-align:center;width:38px;font:23px/38px system-ui;background:var(--paper);color:var(--ink);border-radius:50%;box-shadow:0 1px 9px #293d3744}
+.tag{position:absolute;top:13px;left:14px;background:#142e24d9;color:white;padding:3px 10px;font-size:13px;border-radius:4px}
+.tag+span{right:14px;left:auto}
+input{position:absolute;inset:0;cursor:ew-resize;opacity:0;width:100%;height:100%;margin:0;touch-action:pan-y;appearance:none}
+input::-webkit-slider-thumb{width:1px;height:100%;appearance:none}
+.dual{margin:10px 0;gap:4px}
+.dual button{padding:4px 9px;border:1px solid var(--rule);background:#fafaf5}
+.dual span,.muted,footer{color:var(--soft)}
+#frames,#map{display:grid;gap:5px}
+#frames{grid-template-columns:repeat(8,1fr)}
+#frames button,#map button{position:relative;overflow:hidden;padding:0;border-radius:3px;background:none}
+#frames img,#map img{display:block;width:100%}
+#frames span{display:block;font-size:12px;padding:4px 0}
+#frames [aria-pressed=true]{background:var(--ink)}
+#frames [aria-pressed=true] img{outline:3px solid var(--ink);outline-offset:-3px}
+#map{gap:3px}
+#map button strong{position:absolute;top:2px;left:2px;font:12px/18px system-ui;background:#143729df;color:white;min-width:23px;padding:0 2px;border-radius:2px}
+#map button span{position:absolute;right:4px;bottom:5px;width:11px;height:11px;background:var(--color);border:1px solid white;border-radius:50%}
+#map button[aria-pressed=true]:after{content:'';position:absolute;inset:0;border:3px solid #ffe8a0;box-shadow:inset 0 0 0 1px #573610}
+#legend{display:flex;flex-wrap:wrap;gap:3px 11px;margin:8px 0 15px;color:var(--soft);font-size:12px}
+#legend span:before{content:'';display:inline-block;background:var(--color);width:9px;height:9px;border-radius:50%;margin-right:4px}
+#paths{display:grid;gap:4px;margin-bottom:18px}
+#paths button{text-align:left;border-bottom:1px solid var(--rule);padding:10px 13px;border-radius:3px}
+#paths i{font:italic 15px Georgia;display:inline-block;width:35px}
+#paths small{float:right;opacity:.85;font-size:12px}
+#explain{margin-top:13px}
+#explain p{margin:12px 0}
+#explain strong{font-size:13px;letter-spacing:.05em;margin-right:10px;color:var(--clay)}
+aside{padding-left:23px;border-left:1px solid var(--rule)}
+#extra{display:flex;gap:16px;margin-top:15px;flex-wrap:wrap;font-size:14px}
+details{margin:22px 0 15px;padding:13px 0;border-block:1px solid var(--rule)}
+summary{cursor:pointer;font-weight:600}
+details p{max-width:72em;margin:10px 0}
+.table{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;white-space:nowrap;font-size:14px}
+td,th{text-align:left;border-bottom:1px solid var(--rule);padding:7px 11px}
+footer{margin:18px 0 30px;font-size:13px}
+[hidden]{display:none!important}
+@media(max-width:900px){body{padding:0 18px}main{grid-template-columns:1fr;gap:14px}aside{border:0;padding:0}#paths{grid-template-columns:repeat(3,1fr)}#paths small{display:none}#map{max-width:480px}#stage,#stage.square{max-width:100%}#stage.square{max-width:min(100%,480px)}}
+@media(max-width:570px){body{padding:0 12px;font-size:14px}header,.bar{gap:10px}header{padding:14px 0}nav{font-size:15px}.top{gap:12px;font-size:13px}#frames{grid-template-columns:repeat(4,1fr)}#paths{grid-template-columns:1fr;gap:0}#paths small{display:block}#paths button{padding:7px}#hint{display:none}.tag{top:6px;left:5px;padding:1px 6px;font-size:11px}.tag+span{right:5px}.dual{font-size:13px}#divider:after{width:30px;font-size:20px;line-height:30px}}
+</style>
+</head>
+<body>
+<header>
+  <div><p class="eyebrow">太湖 · 四月下旬 / 谷雨之后</p><h1>暮春时节的西山岛</h1></div>
+  <div class="top"><a href="../体素对照.html">固定机位对照 ↗</a><a id="go" class="open" href="../../../lab/nearview.html">进入三维样区 ↗</a></div>
+</header>
+<div class="bar">
+  <nav id="samples" aria-label="样区"></nav>
+  <div class="menu"><button id="walk">九段漫游</button><button id="grid">分区检查 · 68 格</button></div>
+</div>
+<main>
+  <section aria-label="同机位前后对照">
+    <figure id="stage">
+      <img id="now" alt="谷雨后"><img id="old" alt="调整前"><span class="tag">调整前</span><span class="tag">谷雨后</span>
+      <span id="divider"></span><input id="cut" aria-label="左右拖动分界线查看前后变化" type="range" min="0" max="100" value="34">
+    </figure>
+    <div class="dual">
+      <div><button id="prev" aria-label="上一张">←</button> <b id="pos"></b> <button id="next" aria-label="下一张">→</button></div>
+      <span id="hint">拖动分界线查看前后</span>
+      <a id="match">从这里进入三维 ↗</a>
+    </div>
+    <div id="frames" aria-label="本段机位"></div>
+  </section>
+  <aside>
+    <div id="paths" aria-label="路段"></div>
+    <div id="atlas" hidden>
+      <p class="eyebrow" id="atlasTitle"></p><div id="map" aria-label="分区鸟瞰"></div>
+      <div id="legend"></div>
+    </div>
+    <p class="eyebrow" id="caption"></p><h2 id="title"></h2>
+    <div id="explain" aria-live="polite"></div>
+    <div id="extra"></div>
+  </aside>
+</main>
+<details>
+  <summary id="result">制作与检查记录</summary>
+  <p id="counts"></p>
+  <p>每段含两个方向的中景、五个向前的平视点和一次回望。平视镜头离局部地面约 1.85 米。每处第三段留到调整后复查。分区图以 64 米格心为准，来自透视镜头，格边的树冠可能重叠。</p>
+  <p>数值按调整前 → 谷雨后排列。相同设备、1440 × 1000 窗口、标准日照，各交替测三次，表内为三次结果的中位数。每趟连续移动 22 帧，后段把镜头从 65 米拉到 210 米。批次取首帧，内存仅统计途中模型和贴图缓冲。</p>
+  <div class="table"><table><thead><tr><th>样区</th><th>首次可看 / 秒</th><th>帧间隔中位 / 毫秒</th><th>P95 / 毫秒</th><th>最长帧 / 毫秒</th><th>绘制批次</th><th>峰值 / MiB</th></tr></thead><tbody id="measure"></tbody></table></div>
+  <p>建筑轮廓、已绘道路、地形和岸线沿用原始样区资料。窗扇、物件、茶行、植株和磨痕均为风貌推演。表中反映这台电脑的短程实测，连续转向、首次放大和不同显卡上的表现可能有差异。</p>
+  <p><a href="current/runtime.json">离线检查记录</a>　<a href="benchmark.json">逐次测量</a>　<a href="README.md">制作说明</a></p>
+</details>
+<footer><span>西山岛 · 原版近景样区</span><span>© OpenStreetMap contributors · Overture · Copernicus DEM / Sentinel-2 · ESA WorldCover</span></footer>
+<script src="report.js"></script>
+<script src="review.js"></script>
+</body></html>

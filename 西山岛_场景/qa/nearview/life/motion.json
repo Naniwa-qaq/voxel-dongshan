@@ -1,0 +1,135 @@
+{
+  "sample": "mingyuewan",
+  "renderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "frames": 45,
+  "moves": [
+    {
+      "view": "near",
+      "enabled": true,
+      "median": 8.3,
+      "p95": 8.5,
+      "max": 8.5,
+      "submitP95": 3.5
+    },
+    {
+      "view": "near",
+      "enabled": false,
+      "median": 8.3,
+      "p95": 8.4,
+      "max": 10,
+      "submitP95": 3.3
+    },
+    {
+      "view": "near",
+      "enabled": false,
+      "median": 8.3,
+      "p95": 8.5,
+      "max": 8.5,
+      "submitP95": 3.4
+    },
+    {
+      "view": "near",
+      "enabled": true,
+      "median": 8.3,
+      "p95": 8.5,
+      "max": 10,
+      "submitP95": 3.9
+    },
+    {
+      "view": "near",
+      "enabled": false,
+      "median": 8.3,
+      "p95": 8.4,
+      "max": 16.7,
+      "submitP95": 4.8
+    },
+    {
+      "view": "near",
+      "enabled": true,
+      "median": 8.3,
+      "p95": 8.5,
+      "max": 8.5,
+      "submitP95": 3.6
+    },
+    {
+      "view": "near",
+      "enabled": true,
+      "median": 8.3,
+      "p95": 8.5,
+      "max": 8.5,
+      "submitP95": 4.5
+    },
+    {
+      "view": "near",
+      "enabled": false,
+      "median": 8.3,
+      "p95": 9,
+      "max": 42.2,
+      "submitP95": 8.2
+    },
+    {
+      "view": "overview",
+      "enabled": true,
+      "median": 8.4,
+      "p95": 16.9,
+      "max": 783.7,
+      "submitP95": 13.8
+    },
+    {
+      "view": "overview",
+      "enabled": false,
+      "median": 8.3,
+      "p95": 9.3,
+      "max": 16.7,
+      "submitP95": 5.1
+    },
+    {
+      "view": "overview",
+      "enabled": false,
+      "median": 8.3,
+      "p95": 10.3,
+      "max": 16.7,
+      "submitP95": 5.3
+    },
+    {
+      "view": "overview",
+      "enabled": true,
+      "median": 8.3,
+      "p95": 16.5,
+      "max": 16.8,
+      "submitP95": 6.7
+    },
+    {
+      "view": "overview",
+      "enabled": false,
+      "median": 8.3,
+      "p95": 9.6,
+      "max": 16.7,
+      "submitP95": 5.9
+    },
+    {
+      "view": "overview",
+      "enabled": true,
+      "median": 8.3,
+      "p95": 10.8,
+      "max": 16.6,
+      "submitP95": 8.3
+    },
+    {
+      "view": "overview",
+      "enabled": true,
+      "median": 8.4,
+      "p95": 8.7,
+      "max": 24.8,
+      "submitP95": 5.9
+    },
+    {
+      "view": "overview",
+      "enabled": false,
+      "median": 8.3,
+      "p95": 16.6,
+      "max": 28,
+      "submitP95": 9.5
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>西山岛 · 近景体素对照</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:auto;max-width:1112px;padding:18px 24px;background:#f3f2e9;color:#1d3930;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+  header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  h1{font-size:clamp(19px,3vw,26px);margin:0}
+  nav{margin:14px 0;justify-content:flex-start;gap:6px}
+  a{color:inherit;text-underline-offset:4px}
+  button,select{font:inherit;padding:5px 14px;border:1px solid #bdc8bb;border-radius:6px;background:#fffcf5;color:inherit;cursor:pointer}
+  button[aria-pressed=true]{background:#204738;color:white;border-color:#204738}
+  figure{--split:40%;position:relative;overflow:hidden;border-radius:8px;margin:0 auto;width:min(100%,max(62vw, (100vh - 195px)*1.4555));background:#dce1d6}
+  img{display:block;width:100%;height:auto}
+  #before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+  input{position:absolute;inset:0;width:100%;height:100%;cursor:ew-resize;opacity:0;margin:0;appearance:none;touch-action:pan-y}
+  input::-webkit-slider-thumb{appearance:none;width:1px;height:100%}
+  figure:focus-within{outline:3px solid #b56630;outline-offset:3px}
+  #divider{position:absolute;top:0;bottom:0;left:var(--split);width:2px;background:#fffdf3;pointer-events:none}
+  #divider::before{content:"↔";position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);background:#fffdf3;font:24px/38px system-ui;width:38px;border-radius:50%;text-align:center;box-shadow:0 1px 6px #152a1e50}
+  b{position:absolute;top:12px;left:12px;padding:4px 12px;border-radius:5px;background:#18372ee0;color:white;pointer-events:none}
+  b+b{right:12px;left:auto}
+  footer{padding:10px 0;color:#435d50;font-size:14px}
+  @media(max-width:700px){body{padding:12px}button{padding:4px 9px}figure{width:100%}b{font-size:12px}}
+</style>
+<header><h1>西山岛 · 近景体素对照</h1>
+<select id="versions" aria-label="对照版本">
+  <option value="spring">调整前与谷雨后</option>
+  <option value="season">暮春两档 · 精简静物与日常</option>
+  <option value="neighbours">历史 · 上版密度与丰富静物</option>
+  <option value="life">生活细节与旧痕</option>
+  <option value="grass">零散草簇与成片草地</option>
+  <option value="habitat">体素初版与民居草花版</option>
+  <option value="voxel">早期风貌版与体素初版</option>
+</select><a id="open" href="../../lab/nearview.html#mingyuewan">在当前版查看同机位 ↗</a></header>
+<nav aria-label="固定机位"></nav>
+<figure>
+  <img id="after" alt="丰富静物">
+  <img id="before" alt="上版密度">
+  <b id="left">上版密度</b><b id="right">丰富静物</b>
+  <span id="divider"></span>
+  <input aria-label="左右拖动对照两个版本" type="range" min="0" max="100" value="40">
+</figure>
+<footer><span>拖动分界线对照。历史图片保留当时的名称，三维入口均打开当前版本。</span><a href="spring/index.html">沿九段路对照 ↗</a><a href="../../../work/西山岛_近景研究/SOP.md">制作规程 ↗</a></footer>
+<script>
+  const lifeViews=[
+    ['枇杷摊','mingyuewan','lifeView'],['石板街','mingyuewan','street'],
+    ['巷口暮色','mingyuewan','dusk'],['窗前茶桌','mingyuewan','detail'],
+    ['庭院晾晒','mingyuewan','yard-low'],['瓦面与竹帘','mingyuewan','roof'],['蒋东村','jiangdong','near'],
+    ['柴垛与水缸','jiangdong','detail'],['瓜棚','jiangdong','lifeView'],
+    ['田边','jiangdong','walk'],['芦苇岸边','southwest-shore','walk'],
+    ['泊船','southwest-shore','lifeView']
+  ];
+  const views=[
+    ['明月湾庭院','mingyuewan','yard'],['林下草花','southwest-shore','roof'],
+    ['蒋东村','jiangdong','near'],['石板街','mingyuewan','street'],['暮色','mingyuewan','dusk'],
+    ['石桥','mingyuewan','walk'],['村落俯视','mingyuewan','cover-overview'],
+    ['西南岸','southwest-shore','near'],['芦苇岸边','southwest-shore','walk'],
+    ['田边','jiangdong','walk']
+  ];
+  const stillViews=[
+    ['蒋东村收果','jiangdong','near'],['瓜棚','jiangdong','lifeView'],
+    ['农家门前','jiangdong','detail'],['院里棋桌','jiangdong','stillView'],['田边','jiangdong','walk'],
+    ['明月湾石板街','mingyuewan','street'],['枇杷摊','mingyuewan','lifeView'],
+    ['窗前','mingyuewan','detail'],['茶桌','mingyuewan','stillView'],['庭院晾晒','mingyuewan','yard-low'],
+    ['石桥','mingyuewan','walk'],['巷口暮色','mingyuewan','dusk'],
+    ['西南岸','southwest-shore','walk'],['晒网','southwest-shore','stillView'],['泊船','southwest-shore','lifeView'],
+    ['林下','southwest-shore','detail'],['湖湾','southwest-shore','near']
+  ];
+  const springViews=stillViews.map(([title,id,shot])=>[
+    ({蒋东村收果:'蒋东村宅前',瓜棚:'春日菜畦',枇杷摊:'巷口凉棚',庭院晾晒:'草地平视'})[title]||title,id,shot]);
+  springViews.splice(10,0,['庭院中景','mingyuewan','yard']);
+  const slider=document.querySelector('input'),nav=document.querySelector('nav');
+  const versions=document.getElementById('versions');
+  let current=location.hash.slice(1);
+  versions.onchange=()=>{
+    const list=versions.value==='season'?springViews.filter(v=>v[2]!=='yard'):versions.value==='spring'?springViews:versions.value==='neighbours'?stillViews:versions.value==='life'?lifeViews:
+      views.filter(([,id,shot])=>versions.value==='grass'||(shot!=='yard'&&shot!=='roof'));
+    nav.replaceChildren(...list.map(makeButton));
+    (Array.from(nav.children).find(b=>b.dataset.scene===current)||nav.firstElementChild).click();
+  };
+  slider.oninput=()=>slider.parentElement.style.setProperty('--split',slider.value+'%');
+  function makeButton([title,id,shot]){
+    const button=document.createElement('button');
+    button.textContent=title;
+    button.dataset.scene=id+'-'+shot;
+    button.onclick=()=>{
+      for(const item of nav.children) item.setAttribute('aria-pressed',String(button===item));
+      current=button.dataset.scene;
+      const name=current+'.png';
+      const [folder,left,right]={
+        season:['spring/current/previous','精简静物','暮春日常'],
+        spring:['neighbours','调整前 · 丰富静物','谷雨后 · 暮春日常'],
+        neighbours:['neighbours/previous','上版密度','丰富静物'],
+        life:['grass','原版','生活细节'],
+        grass:['habitat','零散草簇','成片草地'],
+        habitat:['voxel','体素初版','民居草花版'],
+        voxel:['landscape','早期风貌版','体素初版']
+      }[versions.value];
+      const before=document.getElementById('before'), after=document.getElementById('after');
+      const photo=shot==='yard-low'?'yard-low.png':shot==='yard'?'yard-after.png':name;
+      before.src=versions.value==='spring'?folder+'/'+photo:shot==='yard'?'grass/yard-before.png':shot==='lifeView'&&versions.value==='life'?
+        'life/'+id+'-lifeView-before.png':folder+'/'+photo;
+      after.src=['spring','season'].includes(versions.value)?'spring/current/'+photo:shot==='yard'?'grass/yard-after.png':versions.value+'/'+photo;
+      before.alt=document.getElementById('left').textContent=left;
+      after.alt=document.getElementById('right').textContent=right;
+      const query=new URLSearchParams();
+      if(shot==='dusk') query.set('light','dusk');
+      if(shot==='yard-low') query.set('view','grass');
+      if(['yard','roof','walk','detail','lifeView','stillView'].includes(shot)) query.set('view',shot);
+      if(shot==='cover-overview')query.set('view','overview');
+      document.getElementById('open').href='../../lab/nearview.html'+(query.size?'?'+query:'')+'#'+id;
+    };
+    return button;
+  }
+  slider.value=28;
+  slider.oninput();
+  window.addEventListener('hashchange',()=>{
+    current=location.hash.slice(1);
+    versions.value='spring';
+    versions.onchange();
+  });
+  versions.onchange();
+</script>
+</html>
