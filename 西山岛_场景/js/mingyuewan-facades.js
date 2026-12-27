@@ -10,13 +10,14 @@
     gable:{wood:0x675d50,wall:0xd7d5c8,form:'high',sill:1.55,width:.8,height:.8,positions:[.31,.7]},
     shopfront:{wood:0x695343,wall:0xe3dbca,form:'shop',sill:.8,width:2.2,height:1.6,positions:[.2,.50,.80]},
     hall:{wood:0x6d4739,wall:0xd6cfb5,form:'lattice',sill:1.35,width:1.4,height:1.25,positions:[.2,.8]},
+    school:{wood:0x65716c,wall:0xdedbce,form:'split',sill:1.0,width:1.9,height:1.45,positions:[.14,.33,.52,.71,.88]},
     service:{wood:0x676050,wall:0xc6c6b3,form:'vent',sill:1.6,width:.8,height:.6,positions:[.56]}
   };
   const roofs=[0x3d4a49,0x4b5655,0x48514c,0x51605a,0x444e50,0x555c52];
   const tighten=(value,low,high)=>Math.min(high,Math.max(low,value));
 
   function section(house){
-    const floorHeight=house.role==='utility'?2.6:house.role==='worship'?3.55:house.facade==='gable'?2.7:house.facade==='shopfront'?3:2.8+(house.index%3)*.2;
+    const floorHeight=house.role==='utility'?2.6:house.role==='worship'?3.55:house.role==='school'?3.2:house.facade==='gable'?2.7:house.facade==='shopfront'?3:2.8+(house.index%3)*.2;
     return {floorHeight,eave:snap(.2+floorHeight*house.floors),shade:schemes[house.facade]||schemes.timber};
   }
 
@@ -26,8 +27,9 @@
     const entry=door&&door.axis===axis&&door.sign===sign&&Math.abs(door.edge-fixed)<.11&&door.along>=Math.min(start,end)+door.width/2-.02&&door.along<=Math.max(start,end)-door.width/2+.02;
     const main=door?door.axis===axis&&door.sign===sign:axis===1&&sign===house.front;
     const far=level==='far',close=level==='near',dongcun=house.regionalStyle==='dongcun-street';
-    const stone=dongcun?0x878881:0x8e8d80,doorTop=house.role==='worship'?2.8:house.role==='food'?2.4:house.role==='utility'?1.9:2.2;
-    const wall=dongcun?[0xd9d5c8,0xd0cdbc,0xe0dbcf,0xd5d3c6][house.index%4]:shade.wall;
+    const tangli=house.regionalStyle==='tangli-street'&&house.role==='home',stoneCourse=dongcun||tangli;
+    const stone=stoneCourse?0x878881:0x8e8d80,doorTop=house.role==='worship'?2.8:house.role==='food'||house.role==='school'?2.4:house.role==='utility'?1.9:2.2;
+    const wall=dongcun?[0xd9d5c8,0xd0cdbc,0xe0dbcf,0xd5d3c6][house.index%4]:tangli?[0xe2d9c8,0xd2d2c4,0xdad1c0,0xe0ddd1][house.index%4]:shade.wall;
     const place=(u,y,inset=0)=>[a[0]+(b[0]-a[0])*u/length-normal[0]*inset,y,a[1]+(b[1]-a[1])*u/length-normal[2]*inset];
     const along=[(b[0]-a[0])/length,0,(b[1]-a[1])/length];
     const oppose=v=>v.map(n=>-n);
@@ -48,8 +50,8 @@
     }
     const foot=-(house.footing||1.4);
     panel(0,length,foot,-.2,stone);
-    panel(0,length,-.2,.2,dongcun?0x97968c:house.role==='worship'?0xa29b87:0xa7a396);
-    if(close&&dongcun){
+    panel(0,length,-.2,.2,stoneCourse?0x97968c:house.role==='worship'?0xa29b87:0xa7a396);
+    if(close&&stoneCourse){
       for(let u=.09;u<length-.12;u+=.86){
         raised(u,Math.min(length,u+.81),-.18,.08,-.055,0,grain(house.index,u*11)>.55?0xa09e92:0x8f9088);
       }
@@ -67,6 +69,41 @@
     const localSeed=house.index*5+axis*31+sign*2+Math.round(fixed*5),narrow=length<4.5;
     for(let floor=0;floor<house.floors;floor++){
       const y0=floor*floorHeight,back=!main||!entry&&length<4.6;
+      // Optional lab scheme. Keep the source door and the same opening collision tests.
+      const layout=house.nearviewKit;
+      if(layout && house.role==='utility' && back && length>=2.4) {
+        if(length>3.1 || grain(localSeed,15)>.45)
+          add(snap(length*.5),length>4.5 ? 1.2 : .8,1.6,.6,'vent');
+        continue;
+      }
+      if (layout && length>=3.1 && house.role==='home') {
+        const secondary=back || !entry && floor===0;
+        if (secondary) {
+          if (length>5.8 || grain(localSeed,floor)>.33) {
+            const pair=length>7.5 && layout.paired;
+            for(const ratio of pair ? [.28,.72] : [.38+.24*grain(localSeed,19+floor)])
+              add(snap(length*ratio),layout.slot,y0+1.4,layout.slot<=.8 ? .8 : 1,'high');
+          }
+        } else if (floor>0 && length>4.8 && layout.gallery) {
+          const bays=Math.min(5,Math.max(2,Math.floor((length-.5)/1.75)));
+          const pitch=(length-.8)/bays;
+          for(let j=0;j<bays;j++)
+            add(snap(.4+(j+.5)*pitch),snap(Math.min(2,pitch-.4)),y0+.8,1.6,'tall');
+        } else if (!entry) {
+          add(snap(length*.5),layout.slot,y0+1.4,.8,'high');
+        } else {
+          const m=Math.abs(door.along-start);
+          for(const [lo,hi] of [[.35,m-door.width/2-.38],[m+door.width/2+.38,length-.35]]) {
+            if(hi-lo<.85) continue;
+            const count=hi-lo>4.3 && layout.paired ? 2 : 1;
+            const pitch=(hi-lo)/count;
+            const span=snap(Math.min(layout.width,pitch-.24));
+            for(let j=0;j<count;j++)
+              add(snap(lo+(j+.5)*pitch),span,y0+layout.sill,layout.height,shade.form);
+          }
+        }
+        continue;
+      }
       if(length<3.1||back&&(house.role==='worship'||house.role==='utility'||grain(localSeed,floor)>.57))continue;
       const positions=back?[.28+grain(localSeed,floor+11)*.4]:narrow?[.31,.70]:shade.positions;
       for(const [index,ratio] of positions.entries()){
@@ -120,7 +157,7 @@
       const glass=form==='shop'?0x465751:form==='high'||form==='vent'?0x555347:0x353f3d;
       panel(left,right,bottom,top,glass,inset);
       raised(left,right,bottom-.08,bottom+.055,-.18,.04,0x969486);
-      if(close&&dongcun&&(form==='lattice'||form==='high')){
+      if(close&&stoneCourse&&(form==='lattice'||form==='high')){
         raised(left-.08,right+.08,top+.05,top+.17,-.135,.02,0x9e9b8d);
       }
       const bar=close?.057:.049,lip=close?.10:.065,lightMask=Math.floor(grain(house.index,Math.round(left*5+fixed*7+bottom*21))*4);

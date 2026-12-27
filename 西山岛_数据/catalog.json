@@ -285,5 +285,22 @@
     "drains": 137,
     "coverageAreaSquareKm": 1.636992,
     "identity": "source-positioned streets and buildings with evidence-bounded heritage interpretation"
+  },
+  "tangli": {
+    "manifest": "derived/tangli/manifest.json",
+    "sourceFootprints": 509,
+    "houseDoors": 508,
+    "connectedEntrances": 508,
+    "accessPaths": 495,
+    "stoneLanes": 6,
+    "courts": 12,
+    "lamps": 56,
+    "trees": 7420,
+    "groundClumps": 600,
+    "museumVolumes": 10,
+    "streamPlants": 19,
+    "streamBankCells": 73,
+    "coverageAreaSquareKm": 1.288,
+    "identity": "source-positioned Tangli settlement and interpreted Renbentang compound"
   }
 }

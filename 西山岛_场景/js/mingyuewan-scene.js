@@ -6,7 +6,7 @@
   const snap=value=>Math.round(value*5)/5;
 
   function build(data,kit){
-    const {THREE:T,Batch,parent,material,assetGeometry,surfaceAt,terrainStepAt,emitLandmark,buildDetails}=kit;
+    const {THREE:T,Batch,parent,material,assetGeometry,surfaceAt,terrainStepAt,emitLandmark,buildDetails,localOnly}=kit;
     const id=data.id||'mingyuewan';
     const group=new T.Group(),massing=new T.Group(),plants=new T.Group();
     group.name=id+':site';massing.name=id+':houses';plants.name=id+':vegetation';
@@ -18,9 +18,10 @@
       modelTiles.get(key).houses.push(house);
     }
     function makeModels(key,tile,level){
-      if(tile.mesh){massing.remove(tile.mesh);tile.mesh.geometry.dispose();}
+      if(tile.mesh){massing.remove(tile.mesh);tile.mesh.geometry.dispose();tile.mesh=null;}
       for(const {mesh} of tile.panes){massing.remove(mesh);mesh.geometry.dispose();}
       tile.level=level;tile.panes=[];tile.volumeCount=tile.doorCount=tile.windowCount=0;
+      if(level==='hidden')return;
       const batch=new Batch(),panes=level==='near'?paneMaterials.map(()=>new Batch()):null;
       for(const house of tile.houses){
         const quad=batch.quad.bind(batch),glow=panes?(mask,...args)=>panes[mask].quad(...args):undefined;
@@ -75,18 +76,21 @@
       let lightingChanged=false;
       stats.visibleDetailedHouses=stats.visibleDoors=stats.visibleWindows=stats.sourceVolumes=stats.houseTiles=0;
       for(const [key,tile] of modelTiles){
-        const distance=Math.hypot(tile.x-camera.position.x,tile.z-camera.position.z,camera.position.y-surfaceAt(tile.x,tile.z).h);
-        const level=distance<340&&control.distance<740?'near':distance<1550?'mid':'far';
+        const horizontal=Math.hypot(tile.x-camera.position.x,tile.z-camera.position.z);
+        const hidden=localOnly&&(horizontal>=1950||control.distance>=3600);
+        const distance=hidden?Infinity:Math.hypot(horizontal,camera.position.y-surfaceAt(tile.x,tile.z).h);
+        const level=hidden?'hidden':distance<340&&control.distance<740?'near':distance<(localOnly?720:1550)?'mid':'far';
         if(level!==tile.level){makeModels(key,tile,level);lightingChanged=true;}
+        if(level==='hidden')continue;
         stats.sourceVolumes+=tile.volumeCount;stats.houseTiles++;
         if(level==='near')stats.visibleDetailedHouses+=tile.volumeCount;
         stats.visibleDoors+=tile.doorCount;stats.visibleWindows+=tile.windowCount;
       }
-      plants.visible=!coverShown&&control.distance<4200;
+      plants.visible=!coverShown&&control.distance<(localOnly?3000:4200);
       stats.visibleTrees=stats.visibleGround=0;
       waterfront.update(camera,control,coverShown);
       Object.assign(stats,waterfront.stats);
-      if(details?.update(camera,control))lightingChanged=true;
+      if(details?.update(camera,control,coverShown))lightingChanged=true;
       if(details)Object.assign(stats,details.stats);
       updateCourts();
       if(!plants.visible)return lightingChanged;

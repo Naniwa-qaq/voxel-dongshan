@@ -1,0 +1,273 @@
+{
+  "site": "堂里古村",
+  "generatedUTC": "2026-12-02T04:24:51.668440+00:00",
+  "originUTM": [
+    239872,
+    3445248
+  ],
+  "bounds": [
+    -3864,
+    -2264,
+    -2864,
+    -976
+  ],
+  "core": [
+    -3696,
+    -2152,
+    -3040,
+    -1080
+  ],
+  "stats": {
+    "sourceFootprints": 509,
+    "houseDoors": 508,
+    "connectedEntrances": 508,
+    "accessPaths": 495,
+    "stoneLanes": 6,
+    "courts": 12,
+    "lamps": 56,
+    "trees": 7420,
+    "groundClumps": 600,
+    "museumVolumes": 10,
+    "streamPlants": 19,
+    "streamBankCells": 73,
+    "coverageAreaSquareKm": 1.288
+  },
+  "roles": {
+    "home": 394,
+    "utility": 113,
+    "school": 1,
+    "museum": 1
+  },
+  "modelBasis": {
+    "buildings": "Archived Overture outlines near OSM residential way/813539421. Elevations and inferred dwelling types are design values.",
+    "museum": "The Overture outline coincides with the OSM museum perimeter. Model hall divisions, gate positions, pond, grades and carvings are interpretive.",
+    "paths": "OSM centre lines retained; pavement finishes, untagged widths and short dry approaches are design values.",
+    "water": "The north-side creek is OSM way/983131001. Remove only wet display cells that overlap or touch an archived building plus 0.25 m clearance. The source centre line is retained. The museum has a documented pond with an interpreted display shape."
+  },
+  "museum": {
+    "id": "way/991720078",
+    "name": "西山雕花楼 · 仁本堂",
+    "building": "7344026e-3ea4-4fad-9eb3-7fc38a44ed4c",
+    "point": [
+      -3488.57,
+      -1528.28
+    ],
+    "design": {
+      "anchorId": "way/991720078",
+      "name": "西山雕花楼 · 仁本堂",
+      "origin": [
+        -3505,
+        -1520
+      ],
+      "angle": -0.675,
+      "entry": [
+        -3488.57,
+        -1528.28
+      ],
+      "gate": [
+        18.0,
+        3.8
+      ],
+      "streetTie": [
+        -3486.06,
+        -1525.36
+      ],
+      "base": 8.4,
+      "rooms": [
+        {
+          "u": 16.8,
+          "v": -16.8,
+          "w": 24.0,
+          "d": 9.0,
+          "form": "entry",
+          "base": 8.4
+        },
+        {
+          "u": 16.8,
+          "v": -33.0,
+          "w": 24.0,
+          "d": 10.0,
+          "form": "hall",
+          "base": 9.4
+        },
+        {
+          "u": 16.8,
+          "v": -49.0,
+          "w": 24.0,
+          "d": 10.4,
+          "form": "gallery",
+          "base": 10.8
+        },
+        {
+          "u": 36.1,
+          "v": -44.0,
+          "w": 11.4,
+          "d": 11.0,
+          "form": "wing",
+          "base": 10.8
+        },
+        {
+          "u": -16.4,
+          "v": -36.4,
+          "w": 14.0,
+          "d": 9.0,
+          "form": "wing",
+          "base": 10.4
+        },
+        {
+          "u": -27.8,
+          "v": -53.2,
+          "w": 23.8,
+          "d": 11.6,
+          "form": "wing",
+          "base": 11.2
+        },
+        {
+          "u": -26.6,
+          "v": -70.2,
+          "w": 27.8,
+          "d": 11.0,
+          "form": "gallery",
+          "base": 12.8
+        },
+        {
+          "u": -23.0,
+          "v": -87.0,
+          "w": 29.4,
+          "d": 11.6,
+          "form": "wing",
+          "base": 15.6
+        },
+        {
+          "u": -23.8,
+          "v": -105.0,
+          "w": 32.6,
+          "d": 13.0,
+          "form": "gallery",
+          "base": 18.8
+        },
+        {
+          "u": 1.1,
+          "v": -94.8,
+          "w": 10.4,
+          "d": 21.2,
+          "form": "wing",
+          "base": 17.6
+        }
+      ],
+      "pool": {
+        "base": 8.445,
+        "rows": [
+          [
+            36,
+            44,
+            -8,
+            -6
+          ],
+          [
+            34.4,
+            45.6,
+            -11.2,
+            -8
+          ],
+          [
+            32.8,
+            46.4,
+            -17.6,
+            -11.2
+          ],
+          [
+            34.4,
+            45.6,
+            -21.6,
+            -17.6
+          ],
+          [
+            36,
+            44,
+            -24,
+            -21.6
+          ]
+        ]
+      },
+      "court": {
+        "x": 16.8,
+        "z": -25.25,
+        "width": 24.4,
+        "depth": 6.5
+      }
+    }
+  },
+  "laneSources": [
+    "way/160098948",
+    "way/160098949",
+    "way/804356020",
+    "way/804356021",
+    "way/991720077",
+    "way/991720079"
+  ],
+  "excluded": [
+    {
+      "id": "4a71f7f3-4820-46e0-995a-df0e37654263",
+      "reason": "invalid, empty or below 12 square metres"
+    },
+    {
+      "id": "00f520d9-f0f6-4334-9561-8c8b6d8d1d07",
+      "reason": "invalid, empty or below 12 square metres"
+    },
+    {
+      "id": "c4ba2a54-c9c5-44ed-9c2c-0b8a50647a74",
+      "reason": "invalid, empty or below 12 square metres"
+    },
+    {
+      "id": "c71ac019-b024-41b3-8ae7-e22a94eea982",
+      "reason": "invalid, empty or below 12 square metres"
+    },
+    {
+      "id": "18ff54ff-f04f-41c1-8e5a-eb09f28f3835",
+      "reason": "invalid, empty or below 12 square metres"
+    },
+    {
+      "id": "ff1eb55d-b3a3-40cd-9df5-fc68b7714d46",
+      "reason": "invalid, empty or below 12 square metres"
+    },
+    {
+      "id": "b91e6afd-0364-4b51-8d08-6b0e21c42a11",
+      "reason": "invalid, empty or below 12 square metres"
+    },
+    {
+      "id": "f4156afe-6975-4a42-b600-bcae2b139254",
+      "reason": "invalid, empty or below 12 square metres"
+    }
+  ],
+  "sources": [
+    {
+      "path": "西山岛_场景/data/geography.js",
+      "sha256": "cc2dcb5debd2c5a1914d10e69a7b7cebc75924af2447137b57a35de1687405bd"
+    },
+    {
+      "path": "西山岛_场景/data/hydrography.js",
+      "sha256": "48018057966b119b5374a30c186e516a1fae351b11f12fa10eec618207a0be94"
+    },
+    {
+      "path": "西山岛_数据/osm/raw/roads.json",
+      "sha256": "7e24ff68775e7ffe54f92e419b14b77cdd1e11ce96005e135da6d9cefd4b6936"
+    },
+    {
+      "path": "西山岛_数据/osm/raw/places.json",
+      "sha256": "71308896ff3dbdb068043e54f4b421ea24aa5dd931d7683df86a710027d93fa0"
+    },
+    {
+      "path": "西山岛_数据/overture/buildings_bbox_2026-11-18.0.geojson.gz",
+      "sha256": "4e41fea351954440df1c868807f285741285d7b06baa62411f64df147a4ceff0"
+    },
+    {
+      "path": "西山岛_数据/derived/cover_candidates_20m.tif",
+      "sha256": "060dd37b3e08234bb7607ceba1f534ad919fffdc3e93c53ac760b7003f15ec87"
+    },
+    {
+      "path": "西山岛_资料储备/2026-12-01_堂里/sources.json",
+      "sha256": "a6a5b4ce477d57c9f1e3f6b585b69401243c87efc9233fed55258853e085f1ca"
+    }
+  ]
+}

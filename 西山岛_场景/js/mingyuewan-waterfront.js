@@ -142,5 +142,5 @@
     return {update,updateLights,nearLamps,stats};
   }
 
-  global.XSMingyuewanWaterfront=Object.freeze({build});
+  global.XSMingyuewanWaterfront=Object.freeze({build,emitPlant:waterPlant});
 })(typeof window==='undefined'?globalThis:window);

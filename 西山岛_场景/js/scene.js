@@ -4,7 +4,7 @@
   const T=window.THREE,$=id=>document.getElementById(id),clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
   const lerp=(a,b,t)=>a+(b-a)*t,q=v=>Math.round(v*5)/5;
   const env=XSEnvironment.create({animationPaused:window.matchMedia('(prefers-reduced-motion: reduce)').matches});
-  const state={ready:false,version:'xishan-7-island',mode:'lab',view:'shore',errors:[],stats:{},stages:{environment:'implemented',terrain:'source-derived',hydrography:'source-derived',landcover:'village-refinements',sites:'mingyuewan-and-dongcun',details:'mingyuewan-and-dongcun'}};
+  const state={ready:false,version:'xishan-9-island',mode:'lab',view:'shore',errors:[],stats:{},stages:{environment:'implemented',terrain:'source-derived',hydrography:'source-derived',landcover:'local-refinements',sites:'source-positioned-sites',details:'village-and-scenic-scenes'}};
   window.Xishan=state;
   const rng=seed=>()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t^=t+Math.imul(t^t>>>7,61|t);return((t^t>>>14)>>>0)/4294967296};
   const hash=(x,z)=>{let v=Math.imul(Math.floor(x),374761393)^Math.imul(Math.floor(z),668265263);v=Math.imul(v^v>>>13,1274126177);return((v^v>>>16)>>>0)/4294967296};
@@ -12,14 +12,25 @@
   let renderer,scene,camera,world,sun,moon,hemi,water,waterMaterial,sky,reflectionTarget,reflectionCamera;
   let labGroup,islandGroup,terrainChunks=new Map(),islandRoads,islandLabels,coverShown=false;
   const roadChunks=new Map(),terrainFrame={x:0,z:0,distance:Infinity,detailBounds:null},detailSites=[];
-  let roadIndex,hydroIndex,inlandWater,inlandWaterMaterial,village,dongcun,coastline,activeSite,panelToggled=false,islandLoading,modeRequest=0;
+  const majorSites=new Map(),majorPlaceViews=new Map();
+  let majorCoverSite=null;
+  let roadIndex,hydroIndex,inlandWater,inlandWaterMaterial,village,dongcun,tangli,coastline,activeSite,panelToggled=false,islandLoading,modeRequest=0;
   let currentSnapshot=env.snapshot(),frame=0,last=0,lastDraw=0,lastReflection=-100,lastUI=-100,lastShadowKey='',dirty=true,drag=null,tween=null;
   let windows=[],lamps=[],viewSpecs={},lastChunkKey='',renderedFrames=0,reflectionFrames=0;
   const materials=[],geometries=new Map(),heldKeys=new Set(),m4=new T.Matrix4(),up=new T.Vector3(0,1,0);
   const control={target:new T.Vector3(20,8,25),yaw:2.50,pitch:.24,distance:300};
   const uniforms={uClock:{value:0},uSoftness:{value:.36},uSun:{value:new T.Vector3()},uDay:{value:1},uNight:{value:0},uTwilight:{value:0},uFogColor:{value:new T.Color()},uFogDensity:{value:.00025},uWind:{value:new T.Vector2()}};
-  const groundUniforms={uGroundSource:{value:null},uGroundLocal:{value:null},uGroundNorth:{value:null},uCoverSource:{value:null},uCoverLocal:{value:null},uCoverNorth:{value:null},uGroundSourceBounds:{value:new T.Vector4()},uGroundLocalBounds:{value:new T.Vector4()},uGroundNorthBounds:{value:new T.Vector4()},uGroundReady:{value:0},uCoverShown:{value:0}};
-  const siteAt=(x,z,margin=0)=>detailSites.find(({data:{bounds}})=>x>=bounds[0]-margin&&x<bounds[2]+margin&&z>=bounds[1]-margin&&z<bounds[3]+margin);
+  const groundLayers=['Source','Mingyuewan','Dongcun','Tangli','Major'];
+  const groundUniforms={uGroundReady:{value:0},uCoverShown:{value:0}};
+  for(const layer of groundLayers){
+    groundUniforms['uGround'+layer]={value:null};
+    groundUniforms['uCover'+layer]={value:null};
+    groundUniforms['uGround'+layer+'Bounds']={value:new T.Vector4()};
+  }
+  function siteAt(x,z,margin=0){
+    const inside=({data:{bounds:[x0,z0,x1,z1]}},edge)=>x>=x0-edge&&x<x1+edge&&z>=z0-edge&&z<z1+edge;
+    return detailSites.find(site=>inside(site,0))||(margin?detailSites.find(site=>inside(site,margin)):undefined);
+  }
   const timeString=h=>{const n=Math.floor((h%24)*60+1e-5);return String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0')};
   const timeLabel=h=>h<5?'深夜':h<6.5?'拂晓':h<11?'上午':h<14?'正午':h<17.5?'午后':h<19.2?'黄昏':'夜晚';
   function decode(text,Type){const binary=atob(text),bytes=new Uint8Array(binary.length);for(let i=0;i<binary.length;i++)bytes[i]=binary.charCodeAt(i);return new Type(bytes.buffer)}
@@ -53,32 +64,36 @@
       s.fragmentShader='varying vec3 vXSWorld;uniform float uFogDensity;uniform vec3 uFogColor;\n'+shaderFunctions+s.fragmentShader;
       if(ground){
         Object.assign(s.uniforms,groundUniforms,{uWorldMode:waterMaterial.uniforms.uWorldMode});
-        s.fragmentShader='uniform sampler2D uGroundSource,uGroundLocal,uGroundNorth,uCoverSource,uCoverLocal,uCoverNorth;uniform vec4 uGroundSourceBounds,uGroundLocalBounds,uGroundNorthBounds;uniform float uGroundReady,uCoverShown,uWorldMode;\n'+s.fragmentShader;
+        const declarations=groundLayers.map(layer=>
+          `uniform sampler2D uGround${layer},uCover${layer}; uniform vec4 uGround${layer}Bounds;`).join('\n');
+        const localSamples=groundLayers.slice(1).map(layer=>`if(!matched){
+          vec4 bounds=uGround${layer}Bounds;
+          vec2 local=point-bounds.xy;
+          if(all(greaterThanEqual(local,vec2(0.)))&&all(lessThan(local,bounds.zw))){
+            vec2 localUV=local/bounds.zw;
+            vec2 border=min(local,bounds.zw-local);
+            base=mix(base,texture2D(uGround${layer},localUV).rgb,smoothstep(0.,80.,min(border.x,border.y)));
+            if(uCoverShown>.5)cover=texture2D(uCover${layer},localUV).rgb;
+            matched=true;
+          }
+        }`).join('\n');
+        s.fragmentShader=declarations+'\nuniform float uGroundReady,uCoverShown,uWorldMode;\n'+s.fragmentShader;
         s.fragmentShader=s.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
           if(uGroundReady>.5&&uWorldMode>.5&&min(vColor.r,min(vColor.g,vColor.b))>.99){
             vec2 point=vXSWorld.xz,uv=(point-uGroundSourceBounds.xy)/uGroundSourceBounds.zw;
-            vec2 local=point-uGroundLocalBounds.xy,localUV=local/uGroundLocalBounds.zw;
-            vec2 north=point-uGroundNorthBounds.xy,northUV=north/uGroundNorthBounds.zw;
-            bool inLocal=all(greaterThanEqual(local,vec2(0.)))&&all(lessThan(local,uGroundLocalBounds.zw));
-            bool inNorth=all(greaterThanEqual(north,vec2(0.)))&&all(lessThan(north,uGroundNorthBounds.zw));
             vec3 base=texture2D(uGroundSource,uv).rgb;
-            if(inLocal){
-              float edge=min(min(local.x,local.y),min(uGroundLocalBounds.z-local.x,uGroundLocalBounds.w-local.y));
-              base=mix(base,texture2D(uGroundLocal,localUV).rgb,smoothstep(0.,80.,edge));
-            }else if(inNorth){
-              float edge=min(min(north.x,north.y),min(uGroundNorthBounds.z-north.x,uGroundNorthBounds.w-north.y));
-              base=mix(base,texture2D(uGroundNorth,northUV).rgb,smoothstep(0.,80.,edge));
-            }
+            vec3 cover=uCoverShown>.5?texture2D(uCoverSource,uv).rgb:base;
+            bool matched=false;
+            ${localSamples}
             float variation=1.+(xsNoise(point*.055)-.5)*.045+(xsNoise(point*.003)-.5)*.055;
-            diffuseColor.rgb=base*variation;
-            if(uCoverShown>.5)diffuseColor.rgb=inLocal?texture2D(uCoverLocal,localUV).rgb:inNorth?texture2D(uCoverNorth,northUV).rgb:texture2D(uCoverSource,uv).rgb;
+            diffuseColor.rgb=uCoverShown>.5?cover:base*variation;
           }
         `);
       }
       s.fragmentShader=s.fragmentShader.replace('#include <fog_fragment>','');
       s.fragmentShader=s.fragmentShader.replace('#include <tonemapping_fragment>','gl_FragColor.rgb=mix(gl_FragColor.rgb,uFogColor,xsFog(vXSWorld,cameraPosition));\n#include <tonemapping_fragment>');
     };
-    m.customProgramCacheKey=()=> ground?'xishan-continuous-ground-v2':'xishan-height-fog-voxel-roads-v2';materials.push(m);return m;
+    m.customProgramCacheKey=()=> ground?'xishan-continuous-ground-v3':'xishan-height-fog-voxel-roads-v2';materials.push(m);return m;
   }
   class Batch{
     constructor(){this.p=[];this.n=[];this.c=[];this.i=[];this.cache=new Map()}
@@ -250,22 +265,29 @@
   const coverPalette={0:0x93967b,1:0x5b784e,2:0xa5ac69,3:0x8da55c,4:0xb3a58c,5:0x9faaa2,6:0x5e9598,7:0xbd7e62};
   function geoHeight(x,z){return q(Math.max(.6,geoSample(x,z).h))}
   function geoLand(x,z){return geoSample(x,z).land>0}
-  function prepareGround(){
-    const source=XSGeography.terrain;
-    function textures(grid,natural,diagnostic,bounds){
-      const colors=palette=>Object.values(palette).map(value=>{const color=new T.Color(value);return [color.r,color.g,color.b].map(channel=>Math.round(channel*255));});
-      const make=(palette,soften)=>{
-        const texture=new T.DataTexture(XSIslandTerrain.palettePixels(grid,colors(palette),soften),grid.cols,grid.rows,T.RGBAFormat);
-        texture.minFilter=texture.magFilter=soften?T.LinearFilter:T.NearestFilter;
-        texture.generateMipmaps=false;texture.unpackAlignment=1;texture.needsUpdate=true;return texture;
-      };
-      groundUniforms[natural].value=make(XSIslandTerrain.naturalPalette,true);
-      groundUniforms[diagnostic].value=make(coverPalette,false);
-      groundUniforms[bounds].value.set(grid.minX,grid.minZ,grid.cols*grid.step,grid.rows*grid.step);
+  function groundTextures(grid,layer){
+    const colors=palette=>Object.values(palette).map(value=>{const color=new T.Color(value);return [color.r,color.g,color.b].map(channel=>Math.round(channel*255));});
+    const make=(palette,soften)=>{
+      const texture=new T.DataTexture(XSIslandTerrain.palettePixels(grid,colors(palette),soften),grid.cols,grid.rows,T.RGBAFormat);
+      texture.minFilter=texture.magFilter=soften?T.LinearFilter:T.NearestFilter;
+      texture.generateMipmaps=false;texture.unpackAlignment=1;texture.needsUpdate=true;return texture;
+    };
+    for(const [uniform,palette,soften] of [['uGround',XSIslandTerrain.naturalPalette,true],['uCover',coverPalette,false]]){
+      groundUniforms[uniform+layer].value?.dispose();
+      groundUniforms[uniform+layer].value=make(palette,soften);
     }
-    textures(source,'uGroundSource','uCoverSource','uGroundSourceBounds');
-    textures(village.cover,'uGroundLocal','uCoverLocal','uGroundLocalBounds');
-    textures(dongcun.cover,'uGroundNorth','uCoverNorth','uGroundNorthBounds');
+    groundUniforms['uGround'+layer+'Bounds'].value.set(grid.minX,grid.minZ,grid.cols*grid.step,grid.rows*grid.step);
+  }
+  function selectMajorCover(site){
+    const selected=site?.major?site:null;
+    if(selected===majorCoverSite)return;
+    majorCoverSite=selected;
+    if(selected)groundTextures(selected.cover,'Major');
+    else groundUniforms.uGroundMajorBounds.value.set(0,0,0,0);
+  }
+  function prepareGround(){
+    groundTextures(XSGeography.terrain,'Source');
+    for(const [index,site] of [village,dongcun,tangli].entries())groundTextures(site.cover,groundLayers[index+1]);
     groundUniforms.uGroundReady.value=1;
   }
   function decodeGeography(){const g=window.XSGeography?.terrain;if(!g)return false;if(typeof g.heights==='string')g.heights=decode(g.heights,Int16Array);if(typeof g.land==='string')g.land=decode(g.land,Uint8Array);if(typeof g.cover==='string')g.cover=decode(g.cover,Uint8Array);return true;}
@@ -276,7 +298,9 @@
     });
   }
   function prepareIsland(){
-    if(!islandLoading)islandLoading=Promise.all(['data/geography.js','data/hydrography.js','data/mingyuewan.js','data/dongcun.js','data/mingyuewan-assets.js'].map(readSceneData)).then(()=>{
+    const files=['data/geography.js','data/hydrography.js','data/mingyuewan.js','data/dongcun.js','data/tangli.js','data/mingyuewan-assets.js',
+      ...XSMajorSites.entries().map(item=>item.file)];
+    if(!islandLoading)islandLoading=Promise.all(files.map(readSceneData)).then(()=>{
       buildIsland();
       const coverage=XSGeography.coverage;
       $('coverageNote').textContent=coverage?.imageryAvailable?'分区为影像与地理约束支持的候选结果，按来源核图细化。':'地形已可浏览，地表分区以实际数据清单为准。';
@@ -287,35 +311,70 @@
     if(!decodeGeography())throw new Error('请保留完整的西山岛地形数据。');
     const sourceGrid=XSGeography.terrain,landTexture=new T.DataTexture(new Uint8Array(sourceGrid.land),sourceGrid.cols,sourceGrid.rows,T.RedFormat);landTexture.minFilter=landTexture.magFilter=T.NearestFilter;landTexture.generateMipmaps=false;landTexture.unpackAlignment=1;landTexture.needsUpdate=true;waterMaterial.uniforms.uLandMask.value.dispose();waterMaterial.uniforms.uLandMask.value=landTexture;waterMaterial.uniforms.uLandOrigin.value.set(sourceGrid.minX,sourceGrid.minZ);waterMaterial.uniforms.uLandExtent.value.set(sourceGrid.cols*sourceGrid.step,sourceGrid.rows*sourceGrid.step);
     village={id:'mingyuewan',name:'明月湾',caption:'明月湾古村 · 房院、石板街与湖岸',views:'villageViews',...XSMingyuewan.create(XSMingyuewanData)};
-    dongcun={id:'dongcun',name:'东村',caption:'东村古村 · 老街、巷门与院落',views:'dongcunViews',...XSMingyuewan.create(XSDongcunData)};
+    dongcun={id:'dongcun',name:'东村',caption:'东村古村 · 老街、巷门与院落',views:'dongcunViews',...XSMingyuewan.create(XSDongcunData),
+      emitLandmark:XSDongcunLandmarks.emitHall,buildDetails:XSDongcunLandmarks.build};
+    tangli={id:'tangli',name:'堂里',caption:'堂里古村 · 河西巷、雕花楼与山池',views:'tangliViews',...XSMingyuewan.create(XSTangliData),
+      emitLandmark:XSTangliLandmarks.emitMuseum,buildDetails:XSTangliLandmarks.build};
     village.anchorId=XSGeography.anchors.find(place=>place.name.includes('明月湾'))?.id;
     dongcun.anchorId=dongcun.data.anchorId;
-    detailSites.push(village,dongcun);
+    tangli.anchorId=tangli.data.anchorId;
+    detailSites.push(village,dongcun,tangli);
+    for(const entry of XSMajorSites.entries()){
+      const data=XSMajorSites.get(entry.id);
+      if(!data)throw new Error('缺少场所数据 '+entry.name);
+      const site={...XSMingyuewan.create(data),id:data.id,name:data.name,caption:data.caption,
+        views:'majorViews',major:true,buildDetails:XSMajorSites.build,emitLandmark:XSMajorSites.emitHall,anchorId:data.anchorId};
+      majorSites.set(site.id,site);
+      majorPlaceViews.set(data.anchorId,{site,view:'village'});
+      for(const id of data.aliases)majorPlaceViews.set(id,{site,view:'village'});
+      for(const pin of data.pins)majorPlaceViews.set(pin.id,{site,view:pin.view});
+      detailSites.push(site);
+    }
     coastline=XSIslandTerrain.makeCoast(XSGeography.coastline,sourceGrid);prepareGround();
     buildHydrography();
     islandRoads=new T.Group();islandRoads.name='Source roads and sites';islandGroup.add(islandRoads);
-    const guides=(XSGeography.sites||[]).flatMap(site=>(site.rings||[]).map((ring,i)=>({id:'site-guide:'+site.id+':'+i,points:ring,width:2.4,guide:true,kind:'site-guide'})));
+    const guides=(XSGeography.sites||[]).filter(site=>site.id!==tangli.data.museum.id&&!majorPlaceViews.has(site.id))
+      .flatMap(site=>(site.rings||[]).map((ring,i)=>({id:'site-guide:'+site.id+':'+i,points:ring,width:2.4,guide:true,kind:'site-guide'})));
     const lanes=detailSites.flatMap(site=>site.data.lanes),pier=village.data.pier;
-    const detailedRoads=new Set(dongcun.data.lanes.map(lane=>lane.sourceId).filter(Boolean));
+    const detailedRoads=new Set(detailSites.filter(site=>site!==village).flatMap(site=>site.data.lanes.map(lane=>lane.sourceId)).filter(Boolean));
     const islandRoutes=XSGeography.roads.filter(road=>!detailedRoads.has(road.id));
     const waterfront=pier?[pier]:[];
     if(pier?.approach)waterfront.push({...pier,id:'mingyuewan-pier-approach',points:pier.approach});
     roadIndex=XSVoxelRoads.create([...islandRoutes,...guides,...lanes,...waterfront,...detailSites.flatMap(site=>site.data.accessPaths)],{bounds:XSGeography.bounds,chunkSize:256,maxStep:4,sourceHeight:geoHeight});
     const placementAt=(x,z)=>hydroIndex.surfaceAt(x,z,4),waterAt=(x,z)=>hydroIndex.waterAt(x,z)||(!placementAt(x,z).land?{feature:'lake',level:water.position.y}:null);
-    const kit={THREE:T,Batch,parent:islandGroup,material:craftMaterial(),assetGeometry,surfaceAt:geoSurfaceSample,terrainStepAt,placementAt,waterAt};
+    const kit={THREE:T,Batch,parent:islandGroup,material:craftMaterial(),assetGeometry,surfaceAt:geoSurfaceSample,terrainStepAt,placementAt,waterAt,inlandWaterMaterial};
     for(const site of detailSites){
-      site.scene=XSMingyuewanScene.build(site.data,site===dongcun?{...kit,emitLandmark:XSDongcunLandmarks.emitHall,buildDetails:XSDongcunLandmarks.build}:kit);
+      site.scene=XSMingyuewanScene.build(site.data,{...kit,emitLandmark:site.emitLandmark,buildDetails:site.buildDetails,localOnly:site.major});
       state.stats[site.id]=site.scene.stats;
     }
     islandLabels=document.createElement('div');islandLabels.className='island-labels ui';document.body.appendChild(islandLabels);islandLabels.hidden=true;
     const gate=dongcun.data.landmarks.gate;
-    const gateAnchor={id:gate.id,name:gate.name,x:gate.point[0],z:gate.point[1],source:'OSM '+gate.id};
-    for(const place of [...XSGeography.anchors,...(XSGeography.anchors.some(place=>place.id===gate.id)?[]:[gateAnchor])]){
+    const museum=tangli.data.museum;
+    const labelFor=(id,name,[x,z])=>({id,name,x,z,source:'OSM '+id});
+    const localAnchors=[labelFor(gate.id,gate.name,gate.point),
+      labelFor(tangli.anchorId,tangli.data.name,tangli.data.anchorPoint),labelFor(museum.id,museum.name,museum.point)];
+    const choose=$('placeFocus');
+    function addPlace(place,group=choose){
       const displayName=place.id===dongcun.anchorId?dongcun.data.name:place.id===dongcun.data.landmarks.hall.id?dongcun.data.landmarks.hall.name:place.name;
-      const option=document.createElement('option');option.value=place.id;option.textContent=displayName;$('placeFocus').appendChild(option);
+      const option=document.createElement('option');option.value=place.id;option.textContent=displayName;group.appendChild(option);
       const b=document.createElement('button');b.textContent=displayName;b.className='island-place';b.title=place.source+' · '+(place.identity||'源位置');
       b.addEventListener('click',()=>focusPlace(place.id));
       b.dataset.x=place.x;b.dataset.z=place.z;islandLabels.appendChild(b);
+    }
+    for(const place of [...XSGeography.anchors,...localAnchors.filter(local=>!XSGeography.anchors.some(place=>place.id===local.id))]){
+      if(!majorPlaceViews.has(place.id))addPlace(place);
+    }
+    const groups=new Map();
+    for(const {data} of majorSites.values()){
+      if(!groups.has(data.category)){
+        const group=document.createElement('optgroup');group.label=data.category;choose.appendChild(group);groups.set(data.category,group);
+      }
+      const [x,z]=data.cameras.village.point;
+      addPlace({id:data.anchorId,name:data.name,x,z,source:'场所近景',identity:data.precision},groups.get(data.category));
+      for(const pin of data.pins){
+        const [px,pz]=pin.point;
+        addPlace({id:pin.id,name:pin.name,x:px,z:pz,source:'场所机位',identity:data.precision},groups.get(data.category));
+      }
     }
     state.geography={source:XSGeography.sources,coverage:XSGeography.coverage,originUTM:XSGeography.originUTM,cartography:'identity; east +X / south +Z / up +Y',terrainSourceResolutionMetres:30};
   }
@@ -324,15 +383,33 @@
     if(id===dongcun.anchorId)return focusDongcun();
     if(id===dongcun.data.landmarks.hall.id)return focusDongcun('hall');
     if(id===dongcun.data.landmarks.gate.id)return focusDongcun('gate');
+    if(id===tangli.anchorId)return focusTangli();
+    if(id===tangli.data.museum.id)return focusTangli('gate');
+    const major=majorPlaceViews.get(id);if(major)return focusMajor(major.site.id,major.view);
     const place=XSGeography.anchors.find(place=>place.id===id);if(!place)return;
     setSiteActive(null);$('placeFocus').value=id;
     state.view='place:'+id;moveCamera({target:[place.x,geoHeight(place.x,place.z)+12,place.z],distance:950,pitch:.43,yaw:control.yaw},true);dirty=true;
   }
   function buildHydrography(){
     if(!window.XSHydroData||!window.XSHydrography)throw new Error('请保留完整的水系数据与模块。');
+    const refinements=new Map(),regions=new Map();
+    for(const site of detailSites)for(const [key,item] of site.refinements){
+      if(!regions.has(key)){
+        regions.set(key,[site]);refinements.set(key,{...item,mask:item.mask.slice()});
+      }else{
+        regions.get(key).push(site);
+        const combined=refinements.get(key).mask;
+        item.mask.forEach((value,index)=>{if(value)combined[index]=value;});
+      }
+    }
     const refinement={
-      refinements:new Map(detailSites.flatMap(site=>[...site.refinements])),
-      adjustSource:(x,z,source)=>detailSites.reduce((value,site)=>site.adjustSource(x,z,value),source),
+      refinements,
+      restoredBanks:new Map(detailSites.flatMap(site=>[...site.restoredBanks])),
+      waterChannels:detailSites.flatMap(site=>site.data.waterChannels?[site.data.waterChannels]:[]),
+      adjustSource:(x,z,source)=>{
+        const key=Math.floor(x/256)*256+','+Math.floor(z/256)*256;
+        return regions.get(key)?.reduce((value,site)=>site.adjustSource(x,z,value),source)??source;
+      },
       waterLevel:village.waterLevel,
     };
     hydroIndex=XSHydrography.create(XSHydroData,geoSample,refinement,coastline);const atlas=hydroIndex.makeAtlas();
@@ -343,13 +420,16 @@
     inlandWaterMaterial=new T.ShaderMaterial({uniforms:{...u,uInland:{value:1}},vertexShader:waterMaterial.vertexShader,fragmentShader:waterMaterial.fragmentShader,depthWrite:true});
     inlandWater=new T.Group();inlandWater.name='OSM inland water surfaces';islandGroup.add(inlandWater);const mesh=surface.mesh(inlandWater,inlandWaterMaterial);mesh.name='inland-water:voxel-surfaces';mesh.castShadow=mesh.receiveShadow=false;const risers=drops.mesh(inlandWater,craftMaterial());risers.name='inland-water:stream-drops';risers.castShadow=false;
     state.stats.hydrography={...XSHydroData.stats,...stats,shoreStepMetres:XSHydroData.step,waterLevelsAreDesignValues:true};
-    const chooser=$('waterFocus'),localViews=[{key:'mingyuewan:water',label:'明月湾水岸'},...village?.data.waterPlants.filter(p=>p.kind!=='reeds').map(p=>({key:'mingyuewan:'+p.id,label:p.kind==='lotus'?'明月湾村外 · 荷塘':'明月湾村外 · 睡莲塘'}))||[]];
+    const chooser=$('waterFocus'),localViews=[{key:'mingyuewan:water',label:'明月湾水岸'},
+      ...village.data.waterPlants.filter(p=>p.kind!=='reeds').map(p=>({key:'mingyuewan:'+p.id,label:p.kind==='lotus'?'明月湾村外 · 荷塘':'明月湾村外 · 睡莲塘'})),
+      {key:'tangli:garden',label:'堂里 · 雕花楼山池'},{key:'tangli:stream',label:'堂里 · 村北水道'}];
     for(const anchor of [...hydroIndex.anchors,...localViews]){const option=document.createElement('option');option.value=anchor.key;option.textContent=anchor.label;chooser.appendChild(option);}
     $('hydroNote').textContent=XSHydroData.stats.areaFeatures+' 处水面 · '+XSHydroData.stats.linearFeatures+' 段水道';
   }
   async function focusWater(key){
     if(!key)return;
     if(key.startsWith('mingyuewan:'))return focusVillage(key.slice(11));
+    if(key.startsWith('tangli:'))return focusTangli(key.slice(7));
     if(state.mode!=='island')await setMode('island');
     if(state.mode!=='island')return;
     const anchor=hydroIndex.anchors.find(a=>a.key===key);if(!anchor)return;setSiteActive(null);const [x,z]=anchor.point,w=hydroIndex.waterAt(x,z),span=Math.max(anchor.bounds[2]-anchor.bounds[0],anchor.bounds[3]-anchor.bounds[1]);moveCamera({target:[x,(w?.level??geoHeight(x,z))+3,z],yaw:2.3,pitch:.62,distance:clamp(span*1.6,180,850)},true);dirty=true;
@@ -387,6 +467,7 @@
     const site=siteAt(control.target.x,control.target.z,420);
     const chunk=256,key=[site?.id,Math.round(control.target.x/128),Math.round(control.target.z/128),Math.round(control.distance/400),control.distance<650,control.distance<680,control.distance<1800,control.distance<5500].join(',');
     if(!force&&key===lastChunkKey)return;lastChunkKey=key;terrainFrame.x=control.target.x;terrainFrame.z=control.target.z;terrainFrame.distance=control.distance;terrainFrame.detailBounds=site?.data.bounds||null;
+    selectMajorCover(site);
     const u=waterMaterial.uniforms;
     u.uTerrainFocus.value.set(terrainFrame.x,terrainFrame.z);u.uTerrainDistance.value=terrainFrame.distance;u.uDetailedEnabled.value=site?1:0;
     if(site)u.uDetailedBounds.value.set(...site.data.bounds);
@@ -410,7 +491,18 @@
     for(const [k,mesh] of roadChunks)if(!roadKeys.has(k)){islandRoads.remove(mesh);mesh.geometry.dispose();roadChunks.delete(k);}
     state.stats.terrainChunks=terrainChunks.size;state.stats.terrainCells=[...terrainChunks.values()].reduce((n,m)=>n+m.userData.cells,0);state.stats.voxelRoads=roadStatistics();
   }
-  function updatePlaceLabels(){if(!islandLabels||state.mode!=='island')return;const placed=[];for(const b of islandLabels.children){const x=Number(b.dataset.x),z=Number(b.dataset.z),p=new T.Vector3(x,geoHeight(x,z)+36,z).project(camera),sx=(p.x*.5+.5)*window.innerWidth,sy=(-p.y*.5+.5)*window.innerHeight;let visible=p.z>-1&&p.z<1&&Math.abs(p.x)<.9&&Math.abs(p.y)<.82&&!placed.some(a=>Math.abs(a.x-sx)<110&&Math.abs(a.y-sy)<34);b.hidden=!visible;if(visible){b.style.left=sx+'px';b.style.top=sy+'px';placed.push({x:sx,y:sy});}}
+  function updatePlaceLabels(){
+    if(!islandLabels||state.mode!=='island')return;
+    const placed=[],reach=Math.max(800,control.distance*3);
+    for(const b of islandLabels.children){
+      const x=Number(b.dataset.x),z=Number(b.dataset.z);
+      if(Math.hypot(x-control.target.x,z-control.target.z)>reach){b.hidden=true;continue;}
+      const p=new T.Vector3(x,geoHeight(x,z)+36,z).project(camera);
+      const sx=(p.x*.5+.5)*window.innerWidth,sy=(-p.y*.5+.5)*window.innerHeight;
+      const visible=p.z>-1&&p.z<1&&Math.abs(p.x)<.9&&Math.abs(p.y)<.82&&!placed.some(a=>Math.abs(a.x-sx)<110&&Math.abs(a.y-sy)<34);
+      b.hidden=!visible;
+      if(visible){b.style.left=sx+'px';b.style.top=sy+'px';placed.push({x:sx,y:sy});}
+    }
   }
   function labViews(){return {shore:{target:[35,7,52],yaw:2.28,pitch:.15,distance:175},house:{target:[42,7.5,63],yaw:2.45,pitch:.17,distance:62},bridge:{target:[channelX(48),3.7,48],yaw:-2.3,pitch:.23,distance:69},overview:{target:[8,20,124],yaw:2.65,pitch:.64,distance:620}}}
   function islandViews(){const g=window.XSGeography,b=g?.mainBounds||{minX:-7000,maxX:7000,minZ:-5000,maxZ:5000},center=[(b.minX+b.maxX)/2,65,(b.minZ+b.maxZ)/2],span=Math.max(b.maxX-b.minX,b.maxZ-b.minZ),peak=g?.peak||{x:0,z:0,h:300},south=g?.anchors?.find(p=>/明月湾/.test(p.name)),bridge=g?.bridgeAnchor;
@@ -428,19 +520,39 @@
     if(!panelToggled&&matchMedia('(max-width: 720px)').matches)setPanelCollapsed(!!site);
     $('villageViews').hidden=site!==village||!village;
     $('dongcunViews').hidden=site!==dongcun||!dongcun;
-    for(const button of document.querySelectorAll('[data-mode],[data-village-view],[data-dongcun-view]')){
+    $('tangliViews').hidden=site!==tangli||!tangli;
+    const majorViews=$('majorViews');
+    majorViews.hidden=!site?.major;
+    if(site?.major&&majorViews.dataset.site!==site.id){
+      majorViews.dataset.site=site.id;
+      majorViews.setAttribute('aria-label',site.name+'机位');
+      majorViews.style.setProperty('--view-count',Object.keys(site.data.cameras).length);
+      majorViews.replaceChildren(...Object.entries(site.data.cameras).map(([key,camera])=>{
+        const button=document.createElement('button');button.type='button';button.dataset.majorView=key;
+        button.textContent=camera.label;return button;
+      }));
+    }
+    for(const button of document.querySelectorAll('[data-mode],[data-village-view],[data-dongcun-view],[data-tangli-view],[data-major-view]')){
       const selected=button.dataset.mode?button.dataset.mode===state.mode:
-        !!site&&button.parentElement.id===site.views&&(button.dataset.villageView||button.dataset.dongcunView)===view;
+        !!site&&button.parentElement.id===site.views&&(button.dataset.villageView||button.dataset.dongcunView||button.dataset.tangliView||button.dataset.majorView)===view;
       button.classList.toggle('selected',selected);button.setAttribute('aria-pressed',String(selected));
     }
     $('placeFocus').value=site?.anchorId||'';
     $('modeSubtitle').textContent=site?'西山主岛 · '+site.name:state.mode==='lab'?'天光 · 湖水 · 晨昏':'真实岛形 · 山势 · 道路 · 地表';
     $('sceneCaption').textContent=site?.caption||(state.mode==='lab'?'环境样件 · 用一段岸线校准一座岛的光':'西山主岛 · 源地理位置 · 北向与真实尺度');
+    $('siteBasis').hidden=!site?.major;
+    $('siteBasis').textContent=site?.data.precision||'';
   }
   function updateSiteNavigation(){
-    const near=(state.mode==='island'&&control.distance<1800&&siteAt(control.target.x,control.target.z))||null;
+    const [id,view]=state.view.split(':'),requested=majorSites.get(id);
+    const linked=requested?.data.cameras[view];
+    let near=null;
+    if(state.mode==='island'&&control.distance<1800){
+      const {x,z}=control.target;
+      near=siteAt(x,z)||null;
+      if(linked?.linked&&Math.hypot(x-linked.point[0],z-linked.point[1])<240)near=requested;
+    }
     if(near!==activeSite){
-      const [id,view]=state.view.split(':');
       setSiteActive(near,near?.id===id?view:null);
     }
   }
@@ -471,8 +583,8 @@
     const [x,z]=view.point,terrain=hydroIndex.surfaceAt(x,z,4),ground=terrain.land?terrain.h:terrain.level??.6;
     state.view=site.id+':'+name;setSiteActive(site,name);
     const waterChooser=$('waterFocus');
-    if(site===village&&['water','west','far-west'].includes(name))waterChooser.value=state.view;
-    else if(waterChooser.value.startsWith('mingyuewan:'))waterChooser.value='';
+    if((site===village&&['water','west','far-west'].includes(name))||(site===tangli&&['garden','stream'].includes(name)))waterChooser.value=state.view;
+    else if(/^(mingyuewan|tangli):/.test(waterChooser.value))waterChooser.value='';
     for(const button of document.querySelectorAll('[data-view]')){button.classList.remove('selected');button.setAttribute('aria-pressed','false');}
     if(view.eye){
       const [eyeX,eyeZ]=view.eye,distance=Math.hypot(eyeX-x,eyeZ-z)/Math.cos(view.pitch);
@@ -487,6 +599,19 @@
   function focusDongcun(name='village'){
     if(state.mode!=='island')return setMode('island',name,'dongcun');
     if(dongcun)aimSite(dongcun,name,dongcun.data.cameras[name]);
+  }
+  function focusTangli(name='village'){
+    if(state.mode!=='island')return setMode('island',name,'tangli');
+    if(tangli)aimSite(tangli,name,tangli.data.cameras[name]);
+  }
+  function focusMajor(id,name='village'){
+    if(!XSMajorSites.entries().some(entry=>entry.id===id))return;
+    if(state.mode!=='island')return setMode('island',name,id);
+    const site=majorSites.get(id);
+    if(site){
+      const view=Object.hasOwn(site.data.cameras,name)?name:'village';
+      aimSite(site,view,site.data.cameras[view]);
+    }
   }
   async function setMode(mode,siteView,siteId='mingyuewan'){
     if(!['lab','island'].includes(mode))return;
@@ -504,11 +629,14 @@
     state.mode=mode;labGroup.visible=mode==='lab';if(islandGroup)islandGroup.visible=mode==='island';
     if(islandLabels)islandLabels.hidden=mode!=='island'||!$('showRoads').checked;
     $('islandLayers').hidden=mode!=='island';
+    $('nearviewLink').hidden=mode!=='lab';
     const labels=mode==='lab'?['湖岸','屋舍','临水桥','总览']:['整岛','南岸','大桥','山势'];
     document.querySelectorAll('[data-view]').forEach((b,i)=>{b.innerHTML='<span>0'+(i+1)+'</span> '+labels[i];});
     lastChunkKey='';resize();
     if(mode==='island'&&siteView){
-      if(siteId==='dongcun')focusDongcun(siteView);
+      if(siteId==='tangli')focusTangli(siteView);
+      else if(siteId==='dongcun')focusDongcun(siteView);
+      else if(majorSites.has(siteId))focusMajor(siteId,siteView);
       else aimVillage(siteView);
     }else setView('shore',true);
     updateTerrainChunks(true);applyEnvironment(env.snapshot(),true);dirty=true;
@@ -528,6 +656,11 @@
     $('placeFocus').onchange=event=>focusPlace(event.target.value);
     for(const button of document.querySelectorAll('[data-village-view]'))button.onclick=()=>focusVillage(button.dataset.villageView);
     for(const button of document.querySelectorAll('[data-dongcun-view]'))button.onclick=()=>focusDongcun(button.dataset.dongcunView);
+    for(const button of document.querySelectorAll('[data-tangli-view]'))button.onclick=()=>focusTangli(button.dataset.tangliView);
+    $('majorViews').onclick=event=>{
+      const view=event.target.closest('[data-major-view]')?.dataset.majorView;
+      if(activeSite?.major&&view)focusMajor(activeSite.id,view);
+    };
     for(const [id,key,scale] of [['softness','softness',.01],['wind','wind',.01],['windDirection','windDirection',1],['visibility','visibility',1],['hour','hour',1]])$(id).addEventListener('input',e=>{env.set({[key]:Number(e.target.value)*scale});applyEnvironment(env.snapshot(),true);updateUI(env.snapshot());lastReflection=-100;dirty=true;});
     document.querySelectorAll('[data-weather]').forEach(b=>b.onclick=()=>{env.preset(b.dataset.weather);updateUI(env.snapshot());dirty=true;});document.querySelectorAll('[data-hour]').forEach(b=>b.onclick=()=>state.setEnvironment({hour:Number(b.dataset.hour)}));document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>setView(b.dataset.view));document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
     $('collapsePanel').onclick=()=>{panelToggled=true;setPanelCollapsed(!$('panelBody').hidden);};
@@ -565,14 +698,25 @@
     buildSky();createWater();$('loadingDetail').textContent='搭建岸坡、完整房屋与树木样件';await new Promise(r=>setTimeout(r,0));buildLab();buildWindowLights();
     Object.assign(state,{setEnvironment(patch){const s=env.set(patch);applyEnvironment(s,true);updateUI(s);lastReflection=-100;dirty=true;return s;},getEnvironment:()=>env.snapshot(),setMode,setView:(name)=>setView(name,true),setCamera(spec){tween=null;if(spec.target)control.target.set(...spec.target);for(const key of ['yaw','pitch','distance'])if(Number.isFinite(spec[key]))control[key]=spec[key];dirty=true;},getCamera:()=>({target:control.target.toArray(),position:camera.position.toArray(),yaw:control.yaw,pitch:control.pitch,distance:control.distance,fov:camera.fov,width:window.innerWidth,height:window.innerHeight,dpr:renderer.getPixelRatio()}),render(){renderFrame(performance.now(),true)},capture(){renderFrame(performance.now(),true);return renderer.domElement.toDataURL('image/png');},setBare(value){document.body.classList.toggle('bare',!!value)},focusWater,getHydroStats:()=>({...state.stats.hydrography}),surface:{waterAt:(x,z)=>state.mode==='island'?hydroIndex.waterAt(x,z):null,displayAt:(x,z)=>state.mode==='island'?geoSurfaceSample(x,z):null,heightAt:(x,z)=>state.mode==='lab'?labSurfaceHeight(x,z):geoSurfaceSample(x,z).h,landAt:(x,z)=>state.mode==='lab'?labLand(x,z):!!geoSurfaceSample(x,z).land,sourceHeightAt:geoHeight,sourceLandAt:geoLand,waterLevel:.025},getStats:()=>({...state.stats,assets:geometries.size,windowCount:windows.length,sourceTerrainResolution:30,displayDetailGrid:.2,cloudMeshes:scene.children.filter(o=>/cloud/i.test(o.name)).length,voxelRoads:roadStatistics()})});
     state.captureReflection=captureReflection;state.getRoadStats=roadStatistics;state.inspectRoadGeometry=inspectRoadGeometry;
-    state.focusVillage=focusVillage;state.focusDongcun=focusDongcun;
+    state.focusVillage=focusVillage;state.focusDongcun=focusDongcun;state.focusTangli=focusTangli;
+    state.focusMajor=focusMajor;
+    state.getMajorStats=id=>{
+      const site=majorSites.get(id);
+      return site?{...site.scene.stats,focused:activeSite===site}:null;
+    };
     state.getVillageStats=()=>village?{...village.scene.stats,active:state.mode==='island',focused:activeSite===village,pierCells:[...roadChunks.values()].reduce((n,mesh)=>n+mesh.userData.voxelRoads.pierCells,0)}:null;
     state.getDongcunStats=()=>dongcun?{...dongcun.scene.stats,active:state.mode==='island',focused:activeSite===dongcun}:null;
+    state.getTangliStats=()=>tangli?{...tangli.scene.stats,active:state.mode==='island',focused:activeSite===tangli}:null;
     state.getTerrainStats=()=>({coast:coastline?.stats,baseSteps:[...new Set([...terrainChunks.keys()].map(key=>Number(key.split(',')[2])))],groundColor:'soft surface cover; no altitude colours',renderedCells:state.stats.terrainCells});
     state.inspectRendering=inspectRendering;state.captureLayers=captureLayers;
     bind();resize();
     if(location.hash==='#mingyuewan')await focusVillage();
     else if(location.hash==='#dongcun')await focusDongcun();
+    else if(location.hash==='#tangli')await focusTangli();
+    else if(XSMajorSites.entries().some(entry=>entry.id===location.hash.slice(1).split('/')[0])){
+      const [id,view]=location.hash.slice(1).split('/');
+      await focusMajor(id,view);
+    }
     else setView('shore',true);
     if(state.errors.length)return;
     applyEnvironment(env.snapshot(),true);updateUI(env.snapshot());state.ready=true;renderFrame(performance.now(),true);$('loading').style.opacity='0';setTimeout(()=>$('loading').style.display='none',550);requestAnimationFrame(animate);window.dispatchEvent(new CustomEvent('xishan:ready'));

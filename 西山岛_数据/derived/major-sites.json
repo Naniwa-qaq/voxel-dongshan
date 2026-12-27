@@ -1,0 +1,1824 @@
+{
+  "originUTM": [
+    239872,
+    3445248
+  ],
+  "referenceDate": "2026-05-25",
+  "sites": [
+    {
+      "id": "luli",
+      "name": "甪里古村—禹王庙",
+      "category": "古村",
+      "caption": "甪里古村 · 老街、郑泾港与禹王庙",
+      "precision": "村落与庙址使用源位置。郑泾港展示段依据保护规划图对照地形推演，古桥位置采用文献关系示意。",
+      "anchorId": "node/10003728690",
+      "aliases": [
+        "node/10711226942"
+      ],
+      "bounds": [
+        -6208,
+        -1792,
+        -5520,
+        -608
+      ],
+      "cameras": {
+        "village": {
+          "label": "村落",
+          "point": [
+            -5848,
+            -1050
+          ],
+          "offset": 5,
+          "yaw": -0.84,
+          "pitch": 0.64,
+          "distance": 515
+        },
+        "street": {
+          "label": "老街",
+          "point": [
+            -5876,
+            -914
+          ],
+          "offset": 1.85,
+          "yaw": -0.28,
+          "pitch": 0.075,
+          "distance": 26
+        },
+        "canal": {
+          "label": "郑泾港",
+          "point": [
+            -5797,
+            -1390
+          ],
+          "offset": 1.55,
+          "yaw": -0.44,
+          "pitch": 0.31,
+          "distance": 134
+        },
+        "bridges": {
+          "label": "古桥形制",
+          "point": [
+            -5804,
+            -1280
+          ],
+          "offset": 1.5,
+          "yaw": 1.24,
+          "pitch": 0.27,
+          "distance": 30
+        },
+        "temple": {
+          "label": "禹王庙",
+          "point": [
+            -5809,
+            -1691
+          ],
+          "offset": 4.0,
+          "yaw": 0.68,
+          "pitch": 0.15,
+          "distance": 32
+        }
+      },
+      "pins": [
+        {
+          "id": "node/10003737650",
+          "name": "禹王庙",
+          "point": [
+            -5846,
+            -1615
+          ],
+          "view": "temple"
+        }
+      ],
+      "file": "data/major/luli.js",
+      "stats": {
+        "sourceFootprints": 463,
+        "houseDoors": 463,
+        "connectedEntrances": 463,
+        "accessPaths": 459,
+        "stoneLanes": 8,
+        "courts": 7,
+        "lamps": 48,
+        "trees": 1440,
+        "groundClumps": 322,
+        "designedObjects": 5,
+        "designedWaterCells": 489,
+        "waterPlants": 0
+      },
+      "sources": [
+        {
+          "title": "苏州地方志 · 甪里古村",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202106/9a761f7d3edc41d2ae8a9da8c1118769.shtml"
+        },
+        {
+          "title": "江苏省住建厅 · 甪里传统村落案例",
+          "url": "https://www.c-dwellings.com/case_detail.php?id=16"
+        },
+        {
+          "title": "苏州市文物保护单位名录",
+          "url": "https://wglj.suzhou.gov.cn/szwhgdhlyj/whbf/list_tt.shtml"
+        }
+      ],
+      "pending": [
+        "核对牌楼街的全线、永宁桥与南星桥的精确桥位，以及郑泾港展示段以外的现状水道。"
+      ],
+      "designedChannels": [
+        {
+          "id": "zhengjing",
+          "name": "郑泾港展示段",
+          "basis": "省住建厅刊载的传统村落保护发展规划图显示郑泾港沿村轴线。选村北段，河宽、水面标高及接续采用设计值。",
+          "width": 6,
+          "level": 2.05,
+          "points": [
+            [
+              -5799,
+              -1518
+            ],
+            [
+              -5795,
+              -1470
+            ],
+            [
+              -5786,
+              -1395
+            ],
+            [
+              -5800,
+              -1320
+            ],
+            [
+              -5805,
+              -1264
+            ],
+            [
+              -5816,
+              -1191
+            ]
+          ]
+        }
+      ],
+      "designedHalls": [
+        {
+          "id": "9fa594b9-dbc3-40d3-896d-d77494399a59",
+          "name": "禹王庙大殿形制",
+          "height": 10,
+          "turn": 3.14159265,
+          "basis": "禹王庙地块内的源建筑轮廓。三间单檐歇山、高约10米参考省住建厅记录，逐栋身份待核。"
+        }
+      ],
+      "objects": [
+        {
+          "type": "bridge",
+          "name": "永宁桥平桥形制",
+          "basis": "北部花岗石平桥的记载，展示段上的桥位为设计",
+          "points": [
+            [
+              -5802,
+              -1472
+            ],
+            [
+              -5788,
+              -1472
+            ]
+          ]
+        },
+        {
+          "type": "bridge",
+          "name": "南星桥单孔形制",
+          "basis": "单孔石拱及南北关系有文献依据，展示段上的桥位为设计",
+          "points": [
+            [
+              -5812,
+              -1280
+            ],
+            [
+              -5796,
+              -1280
+            ]
+          ]
+        },
+        {
+          "type": "gate",
+          "name": "禹王庙山门",
+          "basis": "省住建厅现场照片支持深灰瓦、石库门、黄墙与红灯笼。门位参考源游步道。",
+          "point": [
+            -5806,
+            -1685
+          ]
+        },
+        {
+          "type": "steps",
+          "name": "庙前石埠",
+          "basis": "根据岸运与庙前游线组织的场景细部",
+          "points": [
+            [
+              -5820,
+              -1671
+            ],
+            [
+              -5812,
+              -1676
+            ],
+            [
+              -5804,
+              -1678
+            ]
+          ]
+        },
+        {
+          "type": "stoneposts",
+          "name": "牌楼街石柱形制",
+          "basis": "现存花岗石柱作为形制参考，街内展示位置采用设计值",
+          "point": [
+            -5872,
+            -917
+          ]
+        }
+      ],
+      "footprintRoles": {
+        "home": 375,
+        "utility": 86,
+        "worship": 2
+      },
+      "laneSources": [
+        "way/160101911",
+        "way/180844263",
+        "way/160101925",
+        "way/1151370265",
+        "way/1151370268",
+        "way/1151370269",
+        "way/1151370270",
+        "way/1151370271"
+      ],
+      "sha256": "595114d93d2572ea2a82512d3994ca14d00d828c856cc2f5fd9f9f3e85ae4666",
+      "bytes": 792908
+    },
+    {
+      "id": "shigong",
+      "name": "石公山—石公山码头",
+      "category": "山水景区",
+      "caption": "石公山 · 半岛、石阶、岩壁与码头",
+      "precision": "半岛、道路及码头来自源几何；亭、岩壁洞口和山径采用地方资料支持的场景推演。",
+      "anchorId": "node/10032876505",
+      "aliases": [
+        "node/10019930730"
+      ],
+      "bounds": [
+        1024,
+        4744,
+        2048,
+        5624
+      ],
+      "cameras": {
+        "village": {
+          "label": "半岛",
+          "point": [
+            1640,
+            5290
+          ],
+          "offset": 8,
+          "yaw": -1.38,
+          "pitch": 0.54,
+          "distance": 395
+        },
+        "gate": {
+          "label": "入口",
+          "point": [
+            1518,
+            5258
+          ],
+          "offset": 2.9,
+          "yaw": -2.4,
+          "pitch": 0.22,
+          "distance": 52
+        },
+        "trail": {
+          "label": "岩壁石阶",
+          "point": [
+            1557,
+            5396
+          ],
+          "offset": 2,
+          "yaw": -0.8,
+          "pitch": 0.3,
+          "distance": 58
+        },
+        "pavilion": {
+          "label": "山脊亭",
+          "point": [
+            1609,
+            5312
+          ],
+          "offset": 4.8,
+          "yaw": -0.76,
+          "pitch": 0.27,
+          "distance": 55
+        },
+        "dock": {
+          "label": "码头",
+          "point": [
+            1638,
+            5018
+          ],
+          "offset": 2.1,
+          "yaw": 1.23,
+          "pitch": 0.34,
+          "distance": 76
+        }
+      },
+      "pins": [
+        {
+          "id": "node/8664026181",
+          "name": "石公山码头",
+          "point": [
+            1645.13,
+            5020.28
+          ],
+          "view": "dock"
+        }
+      ],
+      "file": "data/major/shigong.js",
+      "stats": {
+        "sourceFootprints": 140,
+        "houseDoors": 140,
+        "connectedEntrances": 140,
+        "accessPaths": 138,
+        "stoneLanes": 4,
+        "courts": 7,
+        "lamps": 22,
+        "trees": 1180,
+        "groundClumps": 252,
+        "designedObjects": 5,
+        "designedWaterCells": 0,
+        "waterPlants": 0
+      },
+      "sources": [
+        {
+          "title": "苏州地方志 · 西山岛与石公山",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202509/5b03421ea9314f88a8ca8216fa1bad71.shtml"
+        },
+        {
+          "title": "苏州市政府 · 石公山码头水上联系",
+          "url": "https://www.suzhou.gov.cn/szsrmzf/szyw/202510/ae66f954abfc4cf6aba2faf8d60b080e.shtml"
+        }
+      ],
+      "pending": [
+        "核对实地游步道、亭址和洞口高差，补码头泊位平面与水位资料。"
+      ],
+      "designedChannels": [],
+      "designedHalls": [],
+      "objects": [
+        {
+          "type": "gate",
+          "name": "景区门区",
+          "basis": "入口区位取源景区点与接入路，门区形制为场景设计",
+          "point": [
+            1518,
+            5258
+          ]
+        },
+        {
+          "type": "pavilion",
+          "name": "悬岩观景亭",
+          "basis": "地方志来鹤亭的悬岩观景关系作形制参考，亭的定位与尺寸为设计",
+          "point": [
+            1609,
+            5312
+          ]
+        },
+        {
+          "type": "rock",
+          "name": "归云洞石灰岩洞口示意",
+          "basis": "地方志记录石灰岩洞和岩壁景观，地形与洞口取景位置为设计",
+          "point": [
+            1557,
+            5396
+          ]
+        },
+        {
+          "type": "steps",
+          "name": "临湖石阶",
+          "basis": "连接源地形的场景路径",
+          "points": [
+            [
+              1570,
+              5390
+            ],
+            [
+              1550,
+              5421
+            ],
+            [
+              1579,
+              5458
+            ]
+          ]
+        },
+        {
+          "type": "dock",
+          "name": "石公山码头",
+          "basis": "OSM node/8664026181 与相连道路定位，平台、踏步和靠泊边的尺寸按岸线推演",
+          "points": [
+            [
+              1622.11,
+              5004.2
+            ],
+            [
+              1633.62,
+              5012.24
+            ],
+            [
+              1645.13,
+              5020.28
+            ],
+            [
+              1657,
+              5028.6
+            ],
+            [
+              1667.5,
+              5035.9
+            ]
+          ]
+        }
+      ],
+      "footprintRoles": {
+        "utility": 28,
+        "home": 112
+      },
+      "laneSources": [
+        "way/934929355",
+        "way/934929356"
+      ],
+      "sha256": "b94bebab5a57866f62985a2ddb11e0d88febc953344e8a7de59c6e37687b8fc7",
+      "bytes": 406916
+    },
+    {
+      "id": "caicun",
+      "name": "东西蔡古村",
+      "category": "古村",
+      "caption": "东西蔡古村 · 东蔡、秦家堡与西蔡的山前街巷",
+      "precision": "房屋使用源轮廓。三村的片区边界及宅园代表节点依据组团关系推演。",
+      "anchorId": "node/5939534016",
+      "aliases": [],
+      "bounds": [
+        -1752,
+        1072,
+        592,
+        1984
+      ],
+      "cameras": {
+        "village": {
+          "label": "三村连线",
+          "point": [
+            -513,
+            1548
+          ],
+          "offset": 10,
+          "yaw": -0.84,
+          "pitch": 0.62,
+          "distance": 1060
+        },
+        "east": {
+          "label": "东蔡",
+          "point": [
+            217,
+            1530
+          ],
+          "offset": 2.5,
+          "yaw": 0.63,
+          "pitch": 0.27,
+          "distance": 55
+        },
+        "qin": {
+          "label": "秦家堡",
+          "point": [
+            -664,
+            1450
+          ],
+          "offset": 2.3,
+          "yaw": 2.8,
+          "pitch": 0.26,
+          "distance": 60
+        },
+        "west": {
+          "label": "西蔡",
+          "point": [
+            -1317,
+            1649
+          ],
+          "offset": 2.3,
+          "yaw": -2.9,
+          "pitch": 0.22,
+          "distance": 54
+        }
+      },
+      "pins": [],
+      "file": "data/major/caicun.js",
+      "stats": {
+        "sourceFootprints": 1987,
+        "houseDoors": 1987,
+        "connectedEntrances": 1949,
+        "accessPaths": 1869,
+        "stoneLanes": 10,
+        "courts": 7,
+        "lamps": 63,
+        "trees": 3732,
+        "groundClumps": 776,
+        "designedObjects": 3,
+        "designedWaterCells": 0,
+        "waterPlants": 0
+      },
+      "sources": [
+        {
+          "title": "苏州地方志 · 金庭传统村落合志",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/xszl/202201/9d85dab41bb440c2a4ee13ef37cc937b.shtml"
+        },
+        {
+          "title": "东西蔡三村及宅园资料",
+          "url": "https://news.2500sz.com/doc/2022/08/25/890004.shtml"
+        },
+        {
+          "title": "苏州市持续推动村庄规划水平提升",
+          "url": "https://www.suzhou.gov.cn/szsrmzf/szyw/202403/0859434ab9c94fa3a873d5ad04e3369e.shtml"
+        }
+      ],
+      "pending": [
+        "补春熙堂、芥舟园、爱日堂的逐栋定位和保护平面。片区现保留代表门院的示意标记。"
+      ],
+      "designedChannels": [],
+      "designedHalls": [],
+      "objects": [
+        {
+          "type": "gate",
+          "name": "东蔡砖雕门楼示意",
+          "basis": "春熙堂和古村宅第形制参考，落位为片区示意",
+          "point": [
+            188,
+            1554
+          ]
+        },
+        {
+          "type": "gate",
+          "name": "秦家堡门院示意",
+          "basis": "秦家堡厅院和巷道关系的场景表达",
+          "point": [
+            -697,
+            1514
+          ]
+        },
+        {
+          "type": "terrace",
+          "name": "西蔡临巷前庭",
+          "basis": "爱日堂一带传统宅园的入口尺度参考，平台为设计",
+          "point": [
+            -1330,
+            1637
+          ]
+        }
+      ],
+      "footprintRoles": {
+        "utility": 484,
+        "home": 1503
+      },
+      "laneSources": [
+        "way/813124273",
+        "way/813130970",
+        "way/813130969",
+        "way/813130968",
+        "way/813578246",
+        "way/813756975",
+        "way/813756979"
+      ],
+      "sha256": "d4d6b4fae15aee60e8cb4e0dff629a492cf4fcd17476e5741571973d96fb5044",
+      "bytes": 2768632
+    },
+    {
+      "id": "zhili",
+      "name": "植里古村",
+      "category": "古村",
+      "caption": "植里古村 · 古道、桥头与相接的房院",
+      "precision": "村落使用源点、道路和房屋轮廓。桥、宅门形制及其场景位置待精确核对。",
+      "anchorId": "node/10019951424",
+      "aliases": [],
+      "bounds": [
+        -320,
+        -4344,
+        744,
+        -3504
+      ],
+      "cameras": {
+        "village": {
+          "label": "村落",
+          "point": [
+            192,
+            -3948
+          ],
+          "offset": 6,
+          "yaw": 0.72,
+          "pitch": 0.66,
+          "distance": 435
+        },
+        "street": {
+          "label": "植里古道",
+          "point": [
+            120,
+            -3979
+          ],
+          "offset": 1.8,
+          "yaw": -1.0,
+          "pitch": 0.105,
+          "distance": 32
+        },
+        "bridge": {
+          "label": "桥头形制",
+          "point": [
+            195,
+            -3946
+          ],
+          "offset": 2.2,
+          "yaw": 1.6,
+          "pitch": 0.35,
+          "distance": 46
+        },
+        "house": {
+          "label": "房院",
+          "point": [
+            430,
+            -3850
+          ],
+          "offset": 2.6,
+          "yaw": 1.07,
+          "pitch": 0.26,
+          "distance": 47
+        }
+      },
+      "pins": [],
+      "file": "data/major/zhili.js",
+      "stats": {
+        "sourceFootprints": 594,
+        "houseDoors": 594,
+        "connectedEntrances": 593,
+        "accessPaths": 567,
+        "stoneLanes": 6,
+        "courts": 7,
+        "lamps": 54,
+        "trees": 2435,
+        "groundClumps": 471,
+        "designedObjects": 3,
+        "designedWaterCells": 0,
+        "waterPlants": 0
+      },
+      "sources": [
+        {
+          "title": "苏州地方志 · 《东村村志》",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/xszl/202407/2cdf7b44fd7940fca0eccc25de953b2c.shtml"
+        },
+        {
+          "title": "植里古道及桥、仁寿堂文保记录",
+          "url": "https://wglj.suzhou.gov.cn/szwhgdhlyj/whbf/list_tt.shtml"
+        }
+      ],
+      "pending": [
+        "将永丰桥和仁寿堂对到源轮廓，并补桥下水流方向及桥孔实测。"
+      ],
+      "designedChannels": [],
+      "designedHalls": [],
+      "objects": [
+        {
+          "type": "bridge",
+          "name": "永丰桥形制",
+          "basis": "《东村村志》永丰桥图文，位置为古道节点示意",
+          "points": [
+            [
+              191,
+              -3956
+            ],
+            [
+              205,
+              -3952
+            ]
+          ]
+        },
+        {
+          "type": "terrace",
+          "name": "古道桥头平台",
+          "basis": "在源步道与沿街路相接处形成落脚面",
+          "point": [
+            208,
+            -3947
+          ]
+        },
+        {
+          "type": "gate",
+          "name": "仁寿堂所在古村的门院语汇",
+          "basis": "仁寿堂名录及植里民居形制，宅名尚未绑定具体源屋",
+          "point": [
+            420,
+            -3855
+          ]
+        }
+      ],
+      "footprintRoles": {
+        "home": 486,
+        "utility": 108
+      },
+      "laneSources": [
+        "way/817599402",
+        "way/813539392",
+        "way/817599401",
+        "way/817599403",
+        "way/817599404",
+        "way/817599405"
+      ],
+      "sha256": "01f4aab33ec8230c4ecf2bb4c40ae842d8540504095803fffb100ceb9c4be4b8",
+      "bytes": 1033897
+    },
+    {
+      "id": "linwu",
+      "name": "林屋洞—林屋梅海",
+      "category": "山水景区",
+      "caption": "林屋洞 · 梅林、题刻与石灰岩洞口",
+      "precision": "景区与梅林使用两个源点位。梅林边界、洞口与石刻场景位置为解释性表达。",
+      "anchorId": "node/10003761444",
+      "aliases": [
+        "node/10003748770"
+      ],
+      "bounds": [
+        2312,
+        128,
+        3064,
+        776
+      ],
+      "cameras": {
+        "village": {
+          "label": "景区",
+          "point": [
+            2647,
+            472
+          ],
+          "offset": 8,
+          "yaw": -0.6,
+          "pitch": 0.58,
+          "distance": 435
+        },
+        "grove": {
+          "label": "初夏梅林",
+          "point": [
+            2535,
+            298
+          ],
+          "offset": 2.1,
+          "yaw": 2.4,
+          "pitch": 0.2,
+          "distance": 57
+        },
+        "gate": {
+          "label": "洞口前庭",
+          "point": [
+            2707,
+            580
+          ],
+          "offset": 2.5,
+          "yaw": 2.58,
+          "pitch": 0.23,
+          "distance": 58
+        },
+        "cave": {
+          "label": "林屋山岩壁",
+          "point": [
+            2764,
+            555
+          ],
+          "offset": 3,
+          "yaw": 1.1,
+          "pitch": 0.2,
+          "distance": 49
+        }
+      },
+      "pins": [],
+      "file": "data/major/linwu.js",
+      "stats": {
+        "sourceFootprints": 54,
+        "houseDoors": 54,
+        "connectedEntrances": 54,
+        "accessPaths": 52,
+        "stoneLanes": 3,
+        "courts": 7,
+        "lamps": 33,
+        "trees": 988,
+        "groundClumps": 242,
+        "designedObjects": 4,
+        "designedWaterCells": 0,
+        "waterPlants": 0
+      },
+      "sources": [
+        {
+          "title": "苏州地方志 · 林屋洞与梅林园",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202605/13a0ef4489e1446ba7276160b81e7fa0.shtml"
+        },
+        {
+          "title": "苏州园林局 · 西山国家地质公园",
+          "url": "https://ylj.suzhou.gov.cn/szsylj/dzgy2/201912/5cca5e8a3c8746b78c1f771b384c80e0.shtml"
+        }
+      ],
+      "pending": [
+        "洞内游线等待洞道平面和标高。摩崖各题刻的位置和字样待核。"
+      ],
+      "designedChannels": [],
+      "designedHalls": [],
+      "objects": [
+        {
+          "type": "plum-grove",
+          "name": "初夏梅林",
+          "basis": "地方志记录林屋梅海；选定梅林样段的行列与树龄为场景设计",
+          "bounds": [
+            2482,
+            248,
+            2584,
+            332
+          ]
+        },
+        {
+          "type": "gate",
+          "name": "林屋洞入口",
+          "basis": "景区点与道路作定位参考，门区由石、木和瓦顶作类型表达",
+          "point": [
+            2695,
+            580
+          ]
+        },
+        {
+          "type": "rock",
+          "name": "溶洞洞口与岩壁",
+          "basis": "地质资料支持石灰岩溶洞，入口位置和洞门尺度采用场景推演",
+          "point": [
+            2764,
+            555
+          ]
+        },
+        {
+          "type": "terrace",
+          "name": "林屋山题刻说明点",
+          "basis": "林屋山摩崖题刻名录，说明台属场景表达",
+          "point": [
+            2741,
+            558
+          ]
+        }
+      ],
+      "footprintRoles": {
+        "home": 49,
+        "utility": 5
+      },
+      "laneSources": [
+        "way/316433995"
+      ],
+      "sha256": "754925176566308e074f7b5115557c2a7d55f3578f730b1adaed97dd46c3bd86",
+      "bytes": 197427
+    },
+    {
+      "id": "piaomiao",
+      "name": "缥缈峰—水月坞",
+      "category": "山水景区",
+      "caption": "缥缈峰 · 水月坞寺馆、登山道与山巅",
+      "precision": "登山路径和寺馆落位使用源轮廓。台坪、铺面、栏杆及建筑外观采用设计值。",
+      "anchorId": "node/10003746932",
+      "aliases": [],
+      "bounds": [
+        -2912,
+        -1048,
+        -1184,
+        80
+      ],
+      "cameras": {
+        "village": {
+          "label": "山势",
+          "point": [
+            -2053,
+            -490
+          ],
+          "offset": 37,
+          "yaw": -0.72,
+          "pitch": 0.65,
+          "distance": 1260
+        },
+        "valley": {
+          "label": "水月禅寺",
+          "point": [
+            -2661,
+            -712
+          ],
+          "offset": 3.6,
+          "yaw": 2.67,
+          "pitch": 0.31,
+          "distance": 86
+        },
+        "museum": {
+          "label": "地质博物馆",
+          "point": [
+            -2368,
+            -734
+          ],
+          "offset": 4.7,
+          "yaw": 1.8,
+          "pitch": 0.35,
+          "distance": 87
+        },
+        "trail": {
+          "label": "登山石阶",
+          "point": [
+            -1687,
+            -422
+          ],
+          "offset": 2.8,
+          "yaw": 2.1,
+          "pitch": 0.31,
+          "distance": 56
+        },
+        "summit": {
+          "label": "峰顶",
+          "point": [
+            -1575,
+            -176
+          ],
+          "offset": 3.9,
+          "yaw": 1.13,
+          "pitch": 0.36,
+          "distance": 98
+        }
+      },
+      "pins": [],
+      "file": "data/major/piaomiao.js",
+      "stats": {
+        "sourceFootprints": 56,
+        "houseDoors": 56,
+        "connectedEntrances": 55,
+        "accessPaths": 53,
+        "stoneLanes": 4,
+        "courts": 7,
+        "lamps": 73,
+        "trees": 4423,
+        "groundClumps": 691,
+        "designedObjects": 4,
+        "designedWaterCells": 0,
+        "waterPlants": 0
+      },
+      "sources": [
+        {
+          "title": "苏州市博物馆名录 · 西山地质博物馆",
+          "url": "https://wglj.suzhou.gov.cn/szwhgdhlyj/bwg/list_tt.shtml"
+        },
+        {
+          "title": "苏州市政府 · 水月坞路和登山步行道",
+          "url": "https://www.suzhou.gov.cn/szsrmzf/szfqt/201912/b7e51977b09c4b11aea6bf7a7586e9a4/files/cf0fff7351d64cc39ada3d5428be5632.pdf#page=3"
+        }
+      ],
+      "pending": [
+        "补主登山路逐段踏步、峰顶设施及寺馆立面尺寸。"
+      ],
+      "designedChannels": [],
+      "designedHalls": [],
+      "objects": [
+        {
+          "type": "terrace",
+          "name": "水月坞寺前小院",
+          "basis": "寺院源轮廓和现有登山道，前院采用设计整理",
+          "point": [
+            -2649,
+            -702
+          ]
+        },
+        {
+          "type": "terrace",
+          "name": "地质科普前庭",
+          "basis": "博物馆与碑廊的源平面关系，前庭为设计",
+          "point": [
+            -2353,
+            -773
+          ]
+        },
+        {
+          "type": "steps",
+          "name": "坡地登山道",
+          "basis": "OSM 登山石阶局部；踏步尺度以显示地形推演",
+          "points": [
+            [
+              -1675.88,
+              -391.02
+            ],
+            [
+              -1682.23,
+              -395.27
+            ],
+            [
+              -1685.16,
+              -400.56
+            ],
+            [
+              -1682.44,
+              -412.48
+            ],
+            [
+              -1688.22,
+              -416.57
+            ],
+            [
+              -1694.01,
+              -415.69
+            ],
+            [
+              -1706.12,
+              -422.87
+            ],
+            [
+              -1710.57,
+              -434.7
+            ],
+            [
+              -1710.95,
+              -434.88
+            ]
+          ]
+        },
+        {
+          "type": "terrace",
+          "name": "峰顶观景台坪",
+          "basis": "峰顶位置和登山路，栏杆与台坪为场景组织",
+          "point": [
+            -1563,
+            -170
+          ]
+        }
+      ],
+      "footprintRoles": {
+        "utility": 9,
+        "home": 46,
+        "worship": 1
+      },
+      "laneSources": [
+        "way/160107905",
+        "way/813578250",
+        "way/160107904",
+        "way/803786126"
+      ],
+      "sha256": "ec91983c7f8625d48edf2e73d1faa8bbd22466b4f549e949c619f229af8c9b18",
+      "bytes": 500875
+    },
+    {
+      "id": "baoshan",
+      "name": "包山禅寺",
+      "category": "寺院",
+      "caption": "包山禅寺 · 山门、前院、殿宇与阶地",
+      "precision": "采用源寺院边界、建筑轮廓和步道。殿宇用途、前院设施和外观采用类型设计。",
+      "anchorId": "way/198418921",
+      "aliases": [
+        "node/10711187078"
+      ],
+      "bounds": [
+        1080,
+        -424,
+        1584,
+        176
+      ],
+      "cameras": {
+        "village": {
+          "label": "寺院",
+          "point": [
+            1275,
+            -110
+          ],
+          "offset": 8,
+          "yaw": 1.39,
+          "pitch": 0.63,
+          "distance": 282
+        },
+        "gate": {
+          "label": "山门",
+          "point": [
+            1381,
+            -91
+          ],
+          "offset": 2.6,
+          "yaw": 1.7,
+          "pitch": 0.18,
+          "distance": 43
+        },
+        "court": {
+          "label": "前院",
+          "point": [
+            1322,
+            -119
+          ],
+          "offset": 5.4,
+          "yaw": 2.1,
+          "pitch": 0.43,
+          "distance": 72
+        },
+        "stairs": {
+          "label": "山坡阶地",
+          "point": [
+            1274,
+            -155
+          ],
+          "offset": 3.2,
+          "yaw": 0.8,
+          "pitch": 0.41,
+          "distance": 61
+        }
+      },
+      "pins": [],
+      "file": "data/major/baoshan.js",
+      "stats": {
+        "sourceFootprints": 54,
+        "houseDoors": 54,
+        "connectedEntrances": 54,
+        "accessPaths": 48,
+        "stoneLanes": 2,
+        "courts": 7,
+        "lamps": 6,
+        "trees": 1000,
+        "groundClumps": 161,
+        "designedObjects": 3,
+        "designedWaterCells": 0,
+        "waterPlants": 0
+      },
+      "sources": [
+        {
+          "title": "西山景区详细规划公示",
+          "url": "https://www.taihufengjing.com/Scenic/ScenicPlan?Id=920d7b03-49ad-4265-9d8b-2aaa210b103b"
+        },
+        {
+          "title": "苏州园林局 · 西山国家森林公园",
+          "url": "https://ylj.suzhou.gov.cn/szsylj/slgy/202001/74cc65034c874364bff77da515865379.shtml"
+        }
+      ],
+      "pending": [
+        "核对山门、大殿、侧院的实地名称和实测立面。"
+      ],
+      "designedChannels": [],
+      "designedHalls": [],
+      "objects": [
+        {
+          "type": "gate",
+          "name": "包山禅寺前门",
+          "basis": "步道入口与寺院地块，形制按寺院门楼语汇推演",
+          "point": [
+            1381,
+            -91
+          ]
+        },
+        {
+          "type": "terrace",
+          "name": "中央前院",
+          "basis": "源殿宇间的开放空间，铺装和踏步为场景设计",
+          "point": [
+            1318,
+            -121
+          ]
+        },
+        {
+          "type": "steps",
+          "name": "院落台阶",
+          "basis": "源步道近院落段，台阶标高取局部地形",
+          "points": [
+            [
+              1327.49,
+              -126.93
+            ],
+            [
+              1309.85,
+              -133.75
+            ],
+            [
+              1301.84,
+              -113.17
+            ]
+          ]
+        }
+      ],
+      "footprintRoles": {
+        "worship": 44,
+        "utility": 4,
+        "home": 6
+      },
+      "laneSources": [
+        "way/1151370664",
+        "way/1151370663"
+      ],
+      "sha256": "48e56141d30ce9257ca8dd846cffacd5f9e89a7a2212bddf90f35c4a7fa3007e",
+      "bytes": 199729
+    },
+    {
+      "id": "taihu-bridgehead",
+      "name": "太湖大桥—西山侧入口",
+      "category": "交通地标",
+      "caption": "太湖大桥 · 三号桥双幅与西山岛桥头",
+      "precision": "沿两幅三号桥的源中心线建模。桥面高度、桥墩间距、栏杆和桥头设施采用设计值。",
+      "anchorId": "taihu-bridgehead",
+      "aliases": [],
+      "bounds": [
+        4960,
+        -6272,
+        6192,
+        -4688
+      ],
+      "cameras": {
+        "village": {
+          "label": "进岛全景",
+          "point": [
+            5630,
+            -5480
+          ],
+          "offset": 12,
+          "yaw": -1.55,
+          "pitch": 0.56,
+          "distance": 718
+        },
+        "approach": {
+          "label": "本岛桥头",
+          "point": [
+            5456,
+            -5210
+          ],
+          "offset": 2.4,
+          "yaw": 0.66,
+          "pitch": 0.23,
+          "distance": 89
+        },
+        "span": {
+          "label": "桥下与双幅",
+          "point": [
+            5580,
+            -5433
+          ],
+          "offset": 6.5,
+          "yaw": 1.82,
+          "pitch": 0.14,
+          "distance": 96
+        },
+        "road": {
+          "label": "进岛桥面",
+          "point": [
+            5485,
+            -5264
+          ],
+          "offset": 7.7,
+          "yaw": 2.63,
+          "pitch": 0.17,
+          "distance": 62
+        }
+      },
+      "pins": [],
+      "file": "data/major/taihu-bridgehead.js",
+      "stats": {
+        "sourceFootprints": 7,
+        "houseDoors": 7,
+        "connectedEntrances": 7,
+        "accessPaths": 7,
+        "stoneLanes": 0,
+        "courts": 5,
+        "lamps": 0,
+        "trees": 429,
+        "groundClumps": 97,
+        "designedObjects": 2,
+        "designedWaterCells": 0,
+        "waterPlants": 0
+      },
+      "sources": [
+        {
+          "title": "苏州地方志 · 西山太湖大桥",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/fzxh/200912/582231ff89a64ddcbd8d434021305d70.shtml"
+        },
+        {
+          "title": "苏州市交通运输局 · 太湖大桥三座桥",
+          "url": "https://jtj.suzhou.gov.cn/szjt/tzhs/202610/92fd1de5121b40068eafd6dc5e1389af.shtml"
+        }
+      ],
+      "pending": [
+        "补双幅桥实测标高、桥墩形式和西山侧展示馆落成状态。"
+      ],
+      "designedChannels": [],
+      "designedHalls": [],
+      "objects": [
+        {
+          "type": "road-bridge",
+          "name": "三号桥桥墩和双幅栏杆",
+          "basis": "以两个 OSM 桥面中心线为骨架，跨距及栏杆为设计值"
+        },
+        {
+          "type": "terrace",
+          "name": "西山进岛岸边平台",
+          "basis": "三号桥南堍与临湖地形，代表性的观察点采用设计值",
+          "point": [
+            5438,
+            -5182
+          ]
+        }
+      ],
+      "footprintRoles": {
+        "utility": 1,
+        "home": 6
+      },
+      "laneSources": [],
+      "sha256": "d30f197cced11620394fd01f26f4ef9a533cba8e537e6db86f53693290bf2d64",
+      "bytes": 91140
+    },
+    {
+      "id": "xiaoxia",
+      "name": "消夏湾湿地",
+      "category": "山水景区",
+      "caption": "消夏湾 · 消夏江、栈道、挺水植物与稻田",
+      "precision": "水道、水面与南侧通湖口沿用全岛源几何。栈道精修段、湿地植物及初夏稻田采用代表性布置。",
+      "anchorId": "node/10003710939",
+      "aliases": [],
+      "bounds": [
+        -240,
+        2392,
+        840,
+        3336
+      ],
+      "cameras": {
+        "village": {
+          "label": "湿地",
+          "point": [
+            242,
+            2822
+          ],
+          "offset": 8,
+          "yaw": 0.69,
+          "pitch": 0.59,
+          "distance": 548
+        },
+        "boardwalk": {
+          "label": "东岸栈道",
+          "point": [
+            223,
+            2833
+          ],
+          "offset": 2,
+          "yaw": 0.68,
+          "pitch": 0.19,
+          "distance": 55
+        },
+        "reeds": {
+          "label": "湿地水面",
+          "point": [
+            191,
+            2799
+          ],
+          "offset": 1.9,
+          "yaw": 1.14,
+          "pitch": 0.33,
+          "distance": 61
+        },
+        "fields": {
+          "label": "塘埂与稻田",
+          "point": [
+            1,
+            2808
+          ],
+          "offset": 2,
+          "yaw": -0.7,
+          "pitch": 0.3,
+          "distance": 86
+        },
+        "outlet": {
+          "label": "南侧入湖口",
+          "point": [
+            -837,
+            4629
+          ],
+          "offset": 1.4,
+          "yaw": 1.89,
+          "pitch": 0.49,
+          "distance": 183,
+          "linked": true
+        }
+      },
+      "pins": [],
+      "file": "data/major/xiaoxia.js",
+      "stats": {
+        "sourceFootprints": 0,
+        "houseDoors": 0,
+        "connectedEntrances": 0,
+        "accessPaths": 0,
+        "stoneLanes": 0,
+        "courts": 0,
+        "lamps": 0,
+        "trees": 1400,
+        "groundClumps": 324,
+        "designedObjects": 3,
+        "designedWaterCells": 0,
+        "waterPlants": 18
+      },
+      "sources": [
+        {
+          "title": "苏州市水务局 · 消夏江东侧栈道与两处通湖口",
+          "url": "https://water.suzhou.gov.cn/slj/tfzmjchz/202310/080e1c9762904cfca2ff0889047a5723.shtml"
+        },
+        {
+          "title": "苏州市政府 · 消夏湾湿地与稻田",
+          "url": "https://www.suzhou.gov.cn/szsrmzf/szyw/202510/b46b122f1ec84c8d92834136775a63c1.shtml"
+        },
+        {
+          "title": "OpenStreetMap · 消夏湾南侧通湖水道源线",
+          "url": "https://www.openstreetmap.org/way/198769424"
+        }
+      ],
+      "pending": [
+        "逐段核对栈道、净化塘和农地的现状范围，补通湖口驳岸及标高。"
+      ],
+      "designedChannels": [],
+      "designedHalls": [],
+      "objects": [
+        {
+          "type": "boardwalk",
+          "name": "消夏江东侧栈道",
+          "basis": "市水务局现场资料确认东岸有栈道，所选展示段靠现有源水道东岸推演",
+          "points": [
+            [
+              213,
+              2870
+            ],
+            [
+              230,
+              2847
+            ],
+            [
+              239,
+              2830
+            ],
+            [
+              247,
+              2809
+            ],
+            [
+              261,
+              2789
+            ],
+            [
+              273,
+              2770
+            ],
+            [
+              290,
+              2756
+            ]
+          ]
+        },
+        {
+          "type": "terrace",
+          "name": "湿地观察平台",
+          "basis": "栈道旁的场景观察点，参考湿地科普空间",
+          "point": [
+            239,
+            2830
+          ]
+        },
+        {
+          "type": "rice",
+          "name": "消夏湾初夏稻畦",
+          "basis": "政府报道记录稻田恢复；近景选取当前水道以西的农地作代表田块",
+          "bounds": [
+            -33,
+            2775,
+            29,
+            2834
+          ]
+        }
+      ],
+      "footprintRoles": {},
+      "laneSources": [],
+      "sha256": "10cece2ebe78eac4e8d443622182f7d34c37bb0ba3032a6a759256a684c6b311",
+      "bytes": 203772
+    },
+    {
+      "id": "houpu",
+      "name": "后埠古村",
+      "category": "古村",
+      "caption": "后埠古村 · 双井亭、承志堂门前、石巷与湖湾船埠",
+      "precision": "以公开村内地址和湖湾对照落实片区，房屋使用源轮廓。井亭、承志堂门前与船埠采用相对关系示意。",
+      "anchorId": "houpu",
+      "aliases": [],
+      "bounds": [
+        4856,
+        -3928,
+        5520,
+        -3256
+      ],
+      "cameras": {
+        "village": {
+          "label": "村落",
+          "point": [
+            5225,
+            -3540
+          ],
+          "offset": 7,
+          "yaw": 0.72,
+          "pitch": 0.61,
+          "distance": 395
+        },
+        "street": {
+          "label": "后埠街",
+          "point": [
+            5199,
+            -3619
+          ],
+          "offset": 2.05,
+          "yaw": 0.44,
+          "pitch": 0.11,
+          "distance": 32
+        },
+        "well": {
+          "label": "双井亭",
+          "point": [
+            5170,
+            -3644
+          ],
+          "offset": 2.7,
+          "yaw": -0.82,
+          "pitch": 0.29,
+          "distance": 28
+        },
+        "hall": {
+          "label": "承志堂门前形制",
+          "point": [
+            5168,
+            -3623
+          ],
+          "offset": 1.7,
+          "yaw": 2.78,
+          "pitch": 0.2,
+          "distance": 11.8
+        },
+        "pier": {
+          "label": "湖湾旧埠",
+          "point": [
+            5425,
+            -3821
+          ],
+          "offset": 2.2,
+          "yaw": 1.38,
+          "pitch": 0.26,
+          "distance": 68
+        }
+      },
+      "pins": [],
+      "file": "data/major/houpu.js",
+      "stats": {
+        "sourceFootprints": 201,
+        "houseDoors": 201,
+        "connectedEntrances": 195,
+        "accessPaths": 187,
+        "stoneLanes": 3,
+        "courts": 7,
+        "lamps": 13,
+        "trees": 877,
+        "groundClumps": 187,
+        "designedObjects": 4,
+        "designedWaterCells": 0,
+        "waterPlants": 0
+      },
+      "sources": [
+        {
+          "title": "苏州市政府 · 后埠古村街巷和双井亭",
+          "url": "https://www.suzhou.gov.cn/tetyxcjs/sdfc/202302/e9378fcd40214dc5bf40121c6ce1971d.shtml"
+        },
+        {
+          "title": "苏州市文保名录 · 承志堂在后埠井亭南",
+          "url": "https://wglj.suzhou.gov.cn/szwhgdhlyj/whbf/list_tt.shtml"
+        },
+        {
+          "title": "苏州大学吴文化网站 · 承志堂门前现场记录",
+          "url": "https://wwh.library.suda.edu.cn/Filedisp.aspx?ID=18574"
+        },
+        {
+          "title": "后埠古村和船埠现场采访",
+          "url": "https://news.2500sz.com/doc/2025/04/15/1145532.shtml"
+        },
+        {
+          "title": "公开村内地址定位参考",
+          "url": "https://hotels.ctrip.com/hotels/83053137.html"
+        }
+      ],
+      "pending": [
+        "核双井亭、承志堂、蒋家弄及后埠船埠现状位置，并将承志堂门面对应到源宅院。"
+      ],
+      "designedChannels": [],
+      "designedHalls": [],
+      "objects": [
+        {
+          "type": "well",
+          "name": "后埠双井亭形制",
+          "basis": "市文保及两街三岔口关系，采用形制示意",
+          "point": [
+            5170,
+            -3644
+          ]
+        },
+        {
+          "type": "gate",
+          "name": "后埠老巷院门",
+          "basis": "以蒋氏里门与临街宅门资料作形制参考",
+          "point": [
+            5203,
+            -3629
+          ]
+        },
+        {
+          "type": "stone-portal",
+          "name": "承志堂门前形制",
+          "basis": "市保地址在井亭南，现场记录有石库门、石台阶和文保碑；门面尺寸及对应源建筑待核",
+          "point": [
+            5168,
+            -3623
+          ]
+        },
+        {
+          "type": "dock",
+          "name": "后埠旧船埠形制",
+          "basis": "地方专题与现场报道确认船埠，与源湖湾叠合后选取示意位置",
+          "points": [
+            [
+              5408,
+              -3798
+            ],
+            [
+              5417,
+              -3810
+            ],
+            [
+              5425,
+              -3821
+            ],
+            [
+              5441,
+              -3833
+            ]
+          ]
+        }
+      ],
+      "footprintRoles": {
+        "home": 172,
+        "utility": 29
+      },
+      "laneSources": [],
+      "sha256": "422a86713f6499ce0bc60b6528b0721a1adee1179617726cf01006a71b7684d7",
+      "bytes": 384046
+    },
+    {
+      "id": "hancun",
+      "name": "涵村古村",
+      "category": "古村",
+      "caption": "涵村古村 · 山坞老街与前铺后院",
+      "precision": "涵村坞道路关系和源建筑确定街景范围，涵村店铺按图文形制示意，具体屋址待核。",
+      "anchorId": "hancun",
+      "aliases": [],
+      "bounds": [
+        -1784,
+        -2704,
+        -1184,
+        -1880
+      ],
+      "cameras": {
+        "village": {
+          "label": "山坞",
+          "point": [
+            -1458,
+            -2340
+          ],
+          "offset": 7,
+          "yaw": -0.57,
+          "pitch": 0.63,
+          "distance": 336
+        },
+        "street": {
+          "label": "老街",
+          "point": [
+            -1473,
+            -2323
+          ],
+          "offset": 1.9,
+          "yaw": 1.34,
+          "pitch": 0.124,
+          "distance": 27
+        },
+        "shop": {
+          "label": "店铺形制",
+          "point": [
+            -1485,
+            -2343
+          ],
+          "offset": 2.45,
+          "yaw": 1.42,
+          "pitch": 0.13,
+          "distance": 11.7
+        }
+      },
+      "pins": [],
+      "file": "data/major/hancun.js",
+      "stats": {
+        "sourceFootprints": 369,
+        "houseDoors": 369,
+        "connectedEntrances": 360,
+        "accessPaths": 355,
+        "stoneLanes": 3,
+        "courts": 7,
+        "lamps": 14,
+        "trees": 1362,
+        "groundClumps": 230,
+        "designedObjects": 2,
+        "designedWaterCells": 0,
+        "waterPlants": 0
+      },
+      "sources": [
+        {
+          "title": "苏州市政府 · 涵村巷命名与道路关系",
+          "url": "https://www.suzhou.gov.cn/szsrmzf/szfqt/202407/e25371c2220c4263b966b1ac3e770ec2.shtml"
+        },
+        {
+          "title": "苏州市文保单位名录 · 涵村店铺",
+          "url": "https://wglj.suzhou.gov.cn/szwhgdhlyj/whbf/list_tt.shtml"
+        },
+        {
+          "title": "涵村坞路公开地址位置参考",
+          "url": "https://m.city8.com/suzhou/hotel/8c5qkj792xu8ba7dfa_hotel"
+        },
+        {
+          "title": "涵村店铺现场图文",
+          "url": "https://k.sina.cn/article_7469208462_1bd33138e001016c3d.html?from=travel"
+        }
+      ],
+      "pending": [
+        "核涵村店铺对应源足迹、老街两端和沿街开口尺寸。"
+      ],
+      "designedChannels": [],
+      "designedHalls": [],
+      "objects": [
+        {
+          "type": "shop",
+          "name": "涵村店铺形制",
+          "basis": "省保名录及现场图文的面阔三间、临街木板门面和前铺后院，屋址为示意",
+          "point": [
+            -1486,
+            -2343
+          ]
+        },
+        {
+          "type": "terrace",
+          "name": "老街过渡小院",
+          "basis": "源屋之间取开放面布置；铺面和矮栏为设计",
+          "point": [
+            -1468,
+            -2312
+          ]
+        }
+      ],
+      "footprintRoles": {
+        "home": 272,
+        "utility": 97
+      },
+      "laneSources": [
+        "way/1203119151"
+      ],
+      "sha256": "887e791c74531fe40d41eec4d20a7b3f0bd91221a5dc9ea2a5149b79d49e334e",
+      "bytes": 657417
+    }
+  ],
+  "reserve": [
+    {
+      "name": "大如意圣境、罗汉寺—罗汉坞、古樟园",
+      "next": "核实院落、台阶和出入口的独立范围"
+    },
+    {
+      "name": "风铃溪谷·金铎岭、开心农场、太湖牛仔风情度假村",
+      "next": "核实当前设施和近景主线"
+    },
+    {
+      "name": "金庭东河镇区、西山实验学校、金庭换乘枢纽站",
+      "next": "核对现用校区、场站和代表街坊轮廓"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "西山岛_数据/major-sites.json",
+      "sha256": "efbb2fa02ff8be18780830ee327bebf754718f32adcb0c196dc99804ed7d2320"
+    },
+    {
+      "path": "西山岛_数据/working/xishan_sources_utm51n.gpkg",
+      "sha256": "f84ca67fb406c82cd7d5dfe5748a71687dc2e6e8f1ff2cc15f2c45b37009f939"
+    },
+    {
+      "path": "西山岛_数据/derived/cover_candidates_20m.tif",
+      "sha256": "060dd37b3e08234bb7607ceba1f534ad919fffdc3e93c53ac760b7003f15ec87"
+    },
+    {
+      "path": "西山岛_场景/data/geography.js",
+      "sha256": "cc2dcb5debd2c5a1914d10e69a7b7cebc75924af2447137b57a35de1687405bd"
+    },
+    {
+      "path": "西山岛_场景/data/hydrography.js",
+      "sha256": "48018057966b119b5374a30c186e516a1fae351b11f12fa10eec618207a0be94"
+    }
+  ]
+}

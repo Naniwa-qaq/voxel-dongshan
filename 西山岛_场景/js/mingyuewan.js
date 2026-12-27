@@ -30,7 +30,7 @@
   }
 
   function create(data){
-    const cover=grid(data.cover),refinements=new Map(),pads=new Map(),grades=new Map(),buildings=[null,...data.buildings],buildingBuckets=new Map();
+    const cover=grid(data.cover),refinements=new Map(),pads=new Map(),grades=new Map(),restoredBanks=new Map(),buildings=[null,...data.buildings],buildingBuckets=new Map();
     function refinement(x,z){
       const key=chunkKey(x,z);
       if(!refinements.has(key))refinements.set(key,{x:Math.floor(x/256)*256,z:Math.floor(z/256)*256,mask:new Uint8Array(chunkCells**2)});
@@ -48,6 +48,7 @@
       }
     }
     readTiles(data.pads,pads);readTiles(data.grading||[],grades);
+    readTiles(data.restoredBanks||[],restoredBanks);
     for(const house of data.buildings){
       const coords=house.rings[0],limits=coords.reduce((out,[x,z])=>[Math.min(x,out[0]),Math.min(z,out[1]),Math.max(x,out[2]),Math.max(z,out[3])],[Infinity,Infinity,-Infinity,-Infinity]);
       for(let z=Math.floor(limits[1]/16);z<=Math.floor(limits[3]/16);z++)for(let x=Math.floor(limits[0]/16);x<=Math.floor(limits[2]/16);x++){
@@ -72,7 +73,7 @@
       if(!pad&&!grade)return source;
       return {...source,h:pad?pad.base:grade?((grade>>2)-1)/5:source.h,pad:pad?.index,bank:grade?grade&3:0};
     }
-    return {data,cover,padAt,refinements,adjustSource,buildingAt,waterLevel:id=>data.waterLevels?.[id]};
+    return {data,cover,padAt,refinements,restoredBanks,adjustSource,buildingAt,waterLevel:id=>data.waterLevels?.[id]};
   }
 
   function emitHouse(house,quad,level='mid',glow){
@@ -91,7 +92,10 @@
       if(!insideFootprint(x,z,house.localRings))continue;
       const axis=gable?x*2/house.width:z*2/house.depth;
       const profile=compact&&house.index%3===0?0:compact?Math.max(.12,.52-axis*.36):Math.max(.1,1-Math.abs(axis));
-      levels[iz*cols+ix]=snap(eaves+profile*rise)+.0001;
+      // Only the opt-in lab kit shortens the ridge over the two ends.
+      const endRun=house.width/2-Math.abs(x);
+      const endProfile=house.nearviewKit?.cap==='short' ? Math.max(.14,endRun/(.32*house.depth)) : profile;
+      levels[iz*cols+ix]=snap(eaves+Math.min(profile,endProfile)*rise)+.0001;
       cells++;
     }
     if(!cells)return {cells:0,doors:0,windows:0};

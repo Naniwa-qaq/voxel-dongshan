@@ -225,3 +225,5 @@ if (ROOT/'西山岛_资料储备/2026-12-01_明月湾/sources.json').exists():
     runpy.run_path(str(ROOT/'scripts/build_mingyuewan.py'),run_name='__main__')
 if (ROOT/'西山岛_资料储备/2026-12-01_东村/sources.json').exists():
     runpy.run_path(str(ROOT/'scripts/build_dongcun.py'),run_name='__main__')
+if (ROOT/'西山岛_资料储备/2026-12-01_堂里/sources.json').exists():
+    runpy.run_path(str(ROOT/'scripts/build_tangli.py'),run_name='__main__')

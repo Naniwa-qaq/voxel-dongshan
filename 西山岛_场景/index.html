@@ -30,6 +30,7 @@
       <div class="control-row"><label for="quality">画面效果</label><select id="quality"><option value="balanced">均衡</option><option value="fine">细致</option></select></div>
       <button id="animationToggle" class="animation-button" aria-pressed="false"><span class="live-dot"></span><span id="animationLabel">湖面正在流动</span><span id="animationAction">暂停 Ⅱ</span></button>
       <p class="panel-note">固定晨昏时刻，仍可看风过湖面。</p>
+      <a class="nearview-link" id="nearviewLink" href="lab/nearview.html">打开近景对照试验 ↗</a>
       <div class="layer-controls" id="islandLayers" hidden><div class="panel-divider"></div><div class="control-row"><label for="placeFocus">走近场所</label><select id="placeFocus"><option value="">选择一处</option></select></div><p class="eyebrow">地理图层</p><label><input type="checkbox" id="showCover">地表覆盖候选分区</label><label><input type="checkbox" id="showRoads" checked>道路与场所</label><div class="control-row"><label for="waterFocus">查看水体</label><select id="waterFocus"><option value="">选择一处</option></select></div><p id="hydroNote"></p><p id="coverageNote"></p></div>
     </div>
   </aside>
@@ -38,6 +39,8 @@
     <div id="viewButtons"><button data-view="shore" class="selected" aria-pressed="true"><span>01</span> 湖岸</button><button data-view="house" aria-pressed="false"><span>02</span> 屋舍</button><button data-view="bridge" aria-pressed="false"><span>03</span> 临水桥</button><button data-view="overview" aria-pressed="false"><span>04</span> 总览</button></div>
     <div id="villageViews" role="group" aria-label="明月湾机位" hidden><button data-village-view="village" aria-pressed="false">村落</button><button data-village-view="street" aria-pressed="false">石板街</button><button data-village-view="court" aria-pressed="false">房院</button><button data-village-view="water" aria-pressed="false">水岸</button><button data-village-view="shore" aria-pressed="false">古码头</button></div>
     <div id="dongcunViews" role="group" aria-label="东村古村机位" hidden><button data-dongcun-view="village" aria-pressed="false">村落</button><button data-dongcun-view="street" aria-pressed="false">老街</button><button data-dongcun-view="gate" aria-pressed="false">巷门</button><button data-dongcun-view="hall" aria-pressed="false">祠堂</button><button data-dongcun-view="court" aria-pressed="false">天井</button></div>
+    <div id="tangliViews" role="group" aria-label="堂里古村机位" hidden><button data-tangli-view="village" aria-pressed="false">村落</button><button data-tangli-view="street" aria-pressed="false">河西巷</button><button data-tangli-view="gate" aria-pressed="false">砖雕门楼</button><button data-tangli-view="court" aria-pressed="false">天井</button><button data-tangli-view="garden" aria-pressed="false">山池</button></div>
+    <div id="majorViews" role="group" aria-label="场所机位" hidden></div>
   </section>
   <footer class="timeline ui">
     <div class="time-heading"><div class="time-display"><output id="timeValue">15:30</output><span id="timeLabel">午后</span></div><div class="time-actions"><span class="season-label">晚春至初夏 · 北京时间</span><button id="timePlay" aria-pressed="false" aria-label="播放昼夜变化">▶ 时光流逝</button></div></div>
@@ -47,8 +50,16 @@
   <div class="scene-caption ui"><span class="caption-rule"></span><span id="sceneCaption">环境样件 · 用一段岸线校准一座岛的光</span></div>
   <div class="navigation-hint ui">拖动环视 · 右键平移 · 滚轮走近 <span>H 隐藏界面</span></div>
   <div id="toast" role="status" hidden></div>
-  <dialog id="infoDialog" aria-labelledby="infoTitle"><button class="close-button" id="closeInfo" aria-label="关闭说明">×</button><p class="eyebrow">XISHAN · MAKING AN ISLAND</p><h2 id="infoTitle">从湖光开始，逐层走近西山</h2><p>环境试验场使用完整的民房、树木与桥梁样件，研究昼夜、湖水和雾的共同变化。样件的布置是环境测试设计。</p><p>全岛模式读取真实岛界、Copernicus 地形与 OSM 岛内水系。“走近场所”可前往明月湾的石板街、水岸和古码头，也可前往东村的老街、栖贤巷门与徐家祠堂。“查看水体”可定位水库、塘群、河渠和明月湾的水生植物样区。入夜后，部分窗户与路灯会亮起。</p><ol class="stage-list"><li><span>01</span> 环境基底：天光、湖水、雾与灯火</li><li><span>02</span> 整岛地形：真实岛形、山势与湖岸</li><li><span>03</span> 覆盖分区：影像与道路、建筑、场地叠合</li><li><span>04</span> 地方场所：村落、园区、港口与特色建筑</li><li><span>05</span> 小地物：古树、石碑、井与埠头</li></ol><div class="info-links"><a href="../西山岛_数据/index.html" target="_blank" rel="noopener">资料与数据依据 ↗</a><a href="README.md" target="_blank" rel="noopener">制作说明 ↗</a><a href="data/asset-provenance.json" target="_blank" rel="noopener">构件复用记录 ↗</a></div><p class="attribution">地理：© OpenStreetMap contributors · Copernicus DEM · Sentinel-2 / ESA WorldCover（实际使用见清单）。渲染：Three.js / MIT。地方资料保留原始出处。</p></dialog>
+  <dialog id="infoDialog" aria-labelledby="infoTitle">
+    <button class="close-button" id="closeInfo" aria-label="关闭说明">×</button>
+    <h2 id="infoTitle">从湖光开始，逐层走近西山</h2>
+    <p>全岛模式读取真实岛界、Copernicus 地形和 OSM 水系。“走近场所”可进入古村、山水景区、寺院及交通地标，底部机位可走近街巷、院门、步道与码头。入夜后，部分窗户和路灯会亮起。</p>
+    <p id="siteBasis" hidden></p>
+    <p>环境试验场使用完整的民房、树木与桥梁样件，研究昼夜、湖水和雾的共同变化。</p>
+    <div class="info-links"><a href="../西山岛_数据/index.html#major-sites" target="_blank" rel="noopener">资料与数据依据 ↗</a><a href="README.md" target="_blank" rel="noopener">制作说明 ↗</a><a href="data/asset-provenance.json" target="_blank" rel="noopener">构件复用记录 ↗</a></div>
+    <p class="attribution">地理：© OpenStreetMap contributors · Copernicus DEM · Sentinel-2 / ESA WorldCover（实际使用见清单）。渲染：Three.js / MIT。地方资料保留原始出处。</p>
+  </dialog>
   <div id="error" role="alert" hidden></div>
-  <script src="vendor/three.min.js"></script><script src="vendor/day-night.js"></script><script src="data/assets.js"></script><script src="js/environment.js"></script><script src="js/island-terrain.js"></script><script src="js/voxel-roads.js"></script><script src="js/hydrography.js"></script><script src="js/mingyuewan-facades.js"></script><script src="js/mingyuewan.js"></script><script src="js/mingyuewan-waterfront.js"></script><script src="js/mingyuewan-scene.js"></script><script src="js/dongcun-landmarks.js"></script><script src="js/scene.js"></script>
+  <script src="vendor/three.min.js"></script><script src="vendor/day-night.js"></script><script src="data/assets.js"></script><script src="js/environment.js"></script><script src="js/island-terrain.js"></script><script src="js/voxel-roads.js"></script><script src="js/hydrography.js"></script><script src="js/mingyuewan-facades.js"></script><script src="js/mingyuewan.js"></script><script src="js/mingyuewan-waterfront.js"></script><script src="js/mingyuewan-scene.js"></script><script src="js/dongcun-landmarks.js"></script><script src="js/tangli-landmarks.js"></script><script src="js/major-sites.js"></script><script src="data/major-sites.js"></script><script src="js/scene.js"></script>
 </body>
 </html>

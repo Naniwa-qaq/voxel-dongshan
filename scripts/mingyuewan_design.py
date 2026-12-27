@@ -85,7 +85,7 @@ def bank_grade(wet, land, natural, channel_ids, lane_mask):
     return surface, finish
 
 
-def route_field(raster, island, wet, graded, roads, paths, bodies, bounds=WORK):
+def route_field(raster, island, wet, graded, roads, paths, bodies, bounds=WORK, *, cost_limit=120):
     nbrs = ((0,1),(1,0),(1,1),(1,-1))
     passable = raster([island],bounds,WALK)&~raster([body.Buffer(.30) for body in bodies],bounds,WALK)
     rows,cols = passable.shape
@@ -111,7 +111,7 @@ def route_field(raster, island, wet, graded, roads, paths, bodies, bounds=WORK):
     if not len(seeds):
         raise ValueError("The village road raster has no dry entrance targets")
     graph = csr_matrix((np.concatenate(cost),(np.concatenate(src),np.concatenate(dst))),shape=(rows*cols,rows*cols))
-    scores,previous,_ = dijkstra(graph,directed=False,indices=seeds,min_only=True,return_predecessors=True,limit=120)
+    scores,previous,_ = dijkstra(graph,directed=False,indices=seeds,min_only=True,return_predecessors=True,limit=cost_limit)
     return passable,scores.reshape(rows,cols),previous
 
 
@@ -170,7 +170,7 @@ def footprint_model(geometry, rings, origin):
 
 def door_form(house):
     if house["role"]=="worship": return 2.2
-    if house["role"]=="food": return 1.8
+    if house["role"] in {"food", "school"}: return 1.8
     if house["role"]=="utility": return 1.0
     return [1.0,1.2,1.4,1.6][house["index"]%4]
 

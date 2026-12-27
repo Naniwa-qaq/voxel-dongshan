@@ -1,0 +1,37 @@
+{
+  "site": "西山岛堂里古村与仁本堂",
+  "sources": [
+    {
+      "title": "108雕花楼（仁本堂）",
+      "publisher": "苏州市园林和绿化管理局",
+      "url": "https://ylj.suzhou.gov.cn/szsylj/ylml/201912/e018c07eeebe4f1bbe13ff692db2df32.shtml",
+      "basis": "确认场所身份、旧宅和新屋的关系，以及园内水面、假山、亭楼的存在。庭院照片用于比较体量和材料。"
+    },
+    {
+      "title": "西山雕花楼现场报道",
+      "publisher": "我苏网",
+      "url": "https://www.ourjiangsu.com/a/20190306/1551858967225.shtml",
+      "basis": "现场图文展示砖雕门楼、照壁、木雕梁枋与长窗、楼厅及天井。模型提取构件关系，纹样用原创体素几何概括。"
+    },
+    {
+      "title": "东村与堂里，太湖西山岛上的村落与古民居",
+      "publisher": "Kaero Zhi",
+      "url": "https://kaerozhi.com/blog/dongcun-and-tangli",
+      "basis": "作者现场记录了进门后的池塘、假山、踏步和吟月亭，并拍摄厅内长窗和天井。用于观察池岸和院内路径关系。"
+    },
+    {
+      "title": "关于公布首批苏州市古镇、古村、老街名录的通知",
+      "publisher": "苏州市人民政府",
+      "url": "https://www.suzhou.gov.cn/szsrmzf/zfwj/202212/4ed108a9298f4dd8b75a4b01d0bafb6a.shtml",
+      "basis": "确认堂里归入苏州市古村名录。"
+    }
+  ],
+  "mapObjects": {
+    "village": "OSM node/5939534013, way/813539421",
+    "museum": "OSM way/991720078 and matching Overture 7344026e-3ea4-4fad-9eb3-7fc38a44ed4c",
+    "approach": "OSM way/991720077 and way/160098948",
+    "school": "OSM node/2071132845, approximate nearest Overture outline",
+    "stream": "OSM way/983131001"
+  },
+  "scope": "资料支持外观、功能和院落关系。院内分栋、精确门位、高程、池岸轮廓、岸边设施及普通民房立面为场景设计。参考图文通过原发布站点查阅。"
+}

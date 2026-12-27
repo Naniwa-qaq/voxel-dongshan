@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f8f8ee">
+<title>明月湾 · 西山岛体素漫游</title>
+<link rel="icon" href="data:,">
+<style>
+@@STYLE@@
+[hidden]{display:none!important}
+body{padding:0;max-width:none;display:grid;grid-template-rows:auto minmax(0,1fr) auto;height:100vh;height:100dvh;overflow:hidden}
+header,.actions,.brand,.dock,footer{display:flex;align-items:center}
+header,footer{justify-content:space-between;margin:0;padding:0 clamp(12px,2.5vw,42px)}
+header{height:70px;background:var(--panel);gap:6px}
+.brand{gap:13px}
+h1{font-size:30px;font-weight:650;letter-spacing:.09em;white-space:nowrap}
+.region{padding-left:14px;border-left:1px solid #cccfc0;color:var(--muted);letter-spacing:.14em;font-size:13px}
+.mark{width:44px;height:44px}
+.actions{gap:7px}
+button{display:inline-flex;gap:7px;align-items:center;justify-content:center;border-radius:8px;padding:6px 12px;font-size:14px}
+button:hover,select:hover{background:#edf1e6}
+button[aria-pressed=true]{background:#234e41}
+button svg{width:18px;height:18px;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.icon{width:38px;padding:0}
+main{position:relative;min-height:0;overflow:hidden;background:#8e9e80}
+#view,.poster{width:100%;height:100%;position:absolute;inset:0}
+.poster{object-fit:cover;display:none}
+.loading .poster,main:has(#error:not([hidden])) .poster{display:block}
+.loading .view-tools,main:has(#error:not([hidden])) .view-tools{visibility:hidden}
+#loading,#error{position:absolute;inset:auto 50% 12% auto;transform:translateX(50%);padding:12px 20px;border-radius:10px;text-align:center;max-width:90%;width:max-content}
+#loading{display:none;background:#163a32ee;color:white;letter-spacing:.06em}
+.loading #loading{display:block}
+.view-tools{inset:auto auto 18px 50%;transform:translateX(-50%);width:max-content;background:#fbfbf4f5;border:1px solid #fffe;border-radius:14px;padding:6px;box-shadow:0 4px 20px #10251a38;justify-content:center;gap:3px}
+.view-tools button{border:0;background:transparent;white-space:nowrap;padding:6px 13px;min-height:38px}
+.view-tools button:hover{background:#e3eadc}
+.view-tools button[aria-pressed=true]{background:#254e42}
+#zoomIn,#zoomOut{font:20px/1 system-ui;padding:3px}
+#zoomIn{margin-left:6px;box-shadow:-5px 0 0 -4px #9ba89c}
+footer{min-height:33px;background:var(--panel);gap:8px;flex-wrap:wrap}
+footer button{font-size:inherit;background:none;border:0;min-height:28px;padding:0;text-decoration:underline;text-underline-offset:3px}
+dialog{background:var(--panel);color:inherit;width:min(92vw,440px);max-height:86dvh;padding:20px;border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 36px #163a3220}
+dialog::backdrop{background:#142c2447}
+dialog h2{font-size:19px;display:flex;align-items:center;justify-content:space-between;margin:0 0 10px}
+dialog h2 button{font-size:22px;border:none}
+#settings{margin:12px 12px auto auto;width:min(92vw,335px)}
+.controls{border:none;background:none;padding:0}
+.sample-fact{min-height:0}
+#about{font-size:14px;line-height:1.75}
+#about p{margin:10px 0}
+#about details{border-top:1px solid var(--line);padding:10px 0 0;margin-top:14px}
+#about summary{cursor:pointer;font-weight:600}
+#about pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
+.credits{font-size:13px;color:var(--muted)}
+@media(max-width:740px){
+ header{height:55px}.brand{gap:7px}.mark{width:32px;height:32px}h1{font-size:23px}
+ .region,.actions span,footer>span{display:none}
+ .actions{gap:4px}.actions button{width:34px;min-height:34px;padding:0}
+ .view-tools{bottom:10px;max-width:calc(100% - 16px);gap:2px;padding:4px}
+ .view-tools button{font-size:13px;min-width:30px;min-height:34px;padding:3px 8px}
+ footer{min-height:26px;justify-content:center;font-size:11px}
+}
+@media(max-width:470px){.view-tools{width:292px}.view-tools button{min-width:46px}}
+@media(max-height:480px){header{height:45px}.mark{height:32px;width:32px}h1{font-size:22px}.view-tools{bottom:5px}footer{min-height:22px}}
+</style>
+</head>
+<body class="loading">
+<header>
+  <div class="brand">
+    <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" shape-rendering="crispEdges">
+      <rect width="32" height="32" rx="6" fill="#204c40"/>
+      <path fill="#f5b86a" d="M20 4h5v1h1v5h-1v1h-5v-1h-1V5h1Z"/>
+      <path fill="#fff7df" d="M4 16h3v-2h3v-2h3v-2h4v2h3v2h3v2h4v1H4zm3 3h17v4H7Z"/>
+      <path fill="#204c40" d="M10 20h3v2h-3zm6 0h3v3h-3Z"/>
+      <path fill="#90cbb2" d="M4 25h15v1H4zm17 0h7v1h-7zM9 28h15v1H9z"/>
+    </svg>
+    <h1>明月湾</h1><span class="region">太湖 · 西山岛</span>
+  </div>
+  <div class="actions">
+    <button id="evening" type="button" title="切换暮色" aria-label="切换暮色" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/></svg><span>暮色</span></button>
+    <button data-open="settings" title="画面设置" aria-label="画面设置"><svg viewBox="0 0 24 24"><path d="M3 6h3m5 0h10M3 12h11m5 0h2M3 18h5m5 0h8"/><circle cx="8.5" cy="6" r="2.5"/><circle cx="16.5" cy="12" r="2.5"/><circle cx="10.5" cy="18" r="2.5"/></svg><span>画面设置</span></button>
+    <button class="icon" data-open="about" aria-label="关于明月湾" title="操作与来源"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></svg></button>
+    <button class="icon" id="full" aria-label="全屏" title="全屏"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+  </div>
+</header>
+<main>
+  <canvas id="view" tabindex="0" aria-label="明月湾三维场景，拖动环视，滚轮缩放，方向键平移。"></canvas>
+  <img class="poster" src="data:image/png;base64,@@POSTER@@" alt="明月湾石板街预览">
+  <div hidden><span id="sampleTitle"></span><span id="modeTitle"></span></div>
+  @@NAV@@
+  <div id="loading" role="status">正在搭建明月湾…</div>
+  <p id="error" role="alert" hidden></p>
+</main>
+<footer>
+  <span>拖动环视　·　右键或方向键平移　·　滚轮缩放</span>
+  <button data-open="about">© OpenStreetMap contributors · Overture · 更多来源</button>
+</footer>
+<dialog id="settings" aria-label="画面设置">
+  <h2>画面设置<button class="icon" data-close aria-label="关闭设置">×</button></h2>
+  @@CONTROLS@@
+</dialog>
+<dialog id="about" aria-label="关于明月湾">
+  <h2>明月湾 · 体素漫游<button class="icon" data-close aria-label="关闭说明">×</button></h2>
+  <p>沿着石板街走近白墙黛瓦，换到石桥看水面，或从庭院俯看树下的草地。切换到暮色，可以看到沿街灯火。</p>
+  <p>拖动环视，滚轮或 ＋ / − 缩放。按住右键拖动可平移，也可点一下画面再用方向键。点底部任一机位即可复位。</p>
+  <p>演示范围约 256 × 256 米，位于苏州太湖西山岛明月湾。模型使用公开地理数据，建筑高度、立面构件、入户关系和植被分布含推演细节，仅供风貌展示。</p>
+  <details class="credits">
+    <summary>数据来源及改编</summary>
+    <p>道路、水系与建筑属性经筛选、裁切和投影。© OpenStreetMap contributors，<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">ODbL 1.0</a>。样区地理数据内嵌于本文件的 XSNearviewSample 中。</p>
+    <p>建筑轮廓来自 <a href="https://docs.overturemaps.org/attribution/" target="_blank" rel="noopener noreferrer">Overture Maps Foundation</a> 2026-11-18.0，相关上游包括 OpenStreetMap 与 Qian Shi、Jiajun Zhu、Zhengyu Liu、Haonan Guo、Mengxi Liu、Zihong Liu、Xiaoping Liu 的<a href="https://doi.org/10.5281/zenodo.8174931" target="_blank" rel="noopener noreferrer">东亚建筑矢量数据集</a>（2023，<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>）。轮廓已裁切、匹配并进行体素化表达。</p>
+    <p>地表颜色由 ESA WorldCover 2021（© ESA WorldCover project 2021 / CC BY 4.0）与 Sentinel-2 数据重分类并着色。Contains modified Copernicus Sentinel data (2026).</p>
+    <p><a href="https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM" target="_blank" rel="noopener noreferrer">地形高程</a>经过重采样和局部整形。produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
+    <p>依法或受委托负责哥白尼计划的组织不对 Copernicus WorldDEM-30 的任何使用承担责任。</p>
+  </details>
+  <details><summary>Three.js · MIT 许可</summary><pre>@@LICENSE@@</pre></details>
+</dialog>
+@@SCRIPTS@@
+<script>
+(() => {
+  const byId = id => document.getElementById(id);
+  for(const button of document.querySelectorAll('[data-open]')) {
+    button.onclick=()=>byId(button.dataset.open).showModal();
+  }
+  for(const dialog of document.querySelectorAll('dialog')) {
+    dialog.querySelector('[data-close]').onclick=()=>dialog.close();
+    dialog.addEventListener('click',e=>{
+      const r=dialog.getBoundingClientRect();
+      if(e.target===dialog && (e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)) dialog.close();
+    });
+  }
+  const full=byId('full'), light=byId('light'), evening=byId('evening');
+  full.hidden=!document.fullscreenEnabled;
+  full.onclick=async()=>{
+    try {
+      if(document.fullscreenElement) await document.exitFullscreen();
+      else await document.documentElement.requestFullscreen();
+    } catch { full.hidden=true; }
+  };
+  document.addEventListener('fullscreenchange',()=>{
+    full.title=document.fullscreenElement?'退出全屏':'全屏';
+    full.setAttribute('aria-label',full.title);
+  });
+  const sync=()=>{
+    evening.disabled=byId('surface').value==='white';
+    evening.setAttribute('aria-pressed',String(!evening.disabled && light.value==='dusk'));
+    evening.title=evening.disabled?'白模下不显示暮色':light.value==='dusk'?'切换日照':'切换暮色';
+    evening.setAttribute('aria-label',evening.title);
+  };
+  byId('options').addEventListener('change',sync);
+  evening.onclick=()=>{
+    light.value=light.value==='dusk'?'sun':'dusk';
+    light.dispatchEvent(new Event('change',{bubbles:true}));
+  };
+})();
+</script>
+</body>
+</html>

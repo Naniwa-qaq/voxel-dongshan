@@ -6,6 +6,17 @@
   function create(data,sourceAt,detail,coastline){
     const step=data.step,chunkSize=data.chunkSize,n=chunkSize/step,features=[null,...data.features],chunks=new Map();
     const entries=new Map(data.chunks.map(item=>[item.x+','+item.z,item]));
+    const overlays=new Map();
+    for(const channel of detail?.waterChannels||[]){
+      const offset=features.length-1;
+      features.push(...channel.features);
+      for(const tile of channel.tiles){
+        const key=tile.x+','+tile.z;
+        if(!entries.has(key))entries.set(key,{x:tile.x,z:tile.z});
+        if(!overlays.has(key))overlays.set(key,[]);
+        overlays.get(key).push({offset,runs:tile.runs});
+      }
+    }
     for(const [key,item] of detail?.refinements||[])if(!entries.has(key))entries.set(key,item);
     for(const [key,item] of coastline?.tiles||[])if(!entries.has(key))entries.set(key,item);
     for(const [key,item] of entries){
@@ -13,9 +24,21 @@
       if(item.ids)ids.set(item.ids);
       else if(item.runs){const bytes=Uint8Array.from(atob(item.runs),c=>c.charCodeAt(0)),runs=new DataView(bytes.buffer);for(let i=0;i<bytes.length;i+=6){const start=runs.getUint16(i,true),count=runs.getUint16(i+2,true),id=runs.getUint16(i+4,true);ids.fill(id,start,start+count);}}
       const refinement=detail?.refinements.get(key)?.mask,coast=coastline?.tiles.get(key)?.land;
+      const restored=detail?.restoredBanks?.get(key);
+      const designs=overlays.get(key);
+      for(const {offset,runs} of designs||[]){
+        const bytes=Uint8Array.from(atob(runs),c=>c.charCodeAt(0)),values=new DataView(bytes.buffer);
+        for(let i=0;i<bytes.length;i+=6){
+          const start=values.getUint16(i,true),end=start+values.getUint16(i+2,true),id=offset+values.getUint16(i+4,true);
+          for(let cell=start;cell<end;cell++)if(!ids[cell])ids[cell]=id;
+        }
+      }
       const levels=new Map(),finest=new Uint8Array(n*n);
       // Low bits describe wet coverage. Bit 2 requests additional dry-cell refinement.
-      for(let i=0;i<ids.length;i++)finest[i]=(ids[i]?2:0)|(refinement?.[i]?4:0)|(coast?(coast[i]?16:8):0);
+      for(let i=0;i<ids.length;i++){
+        if(restored?.[i]===ids[i])ids[i]=0;
+        finest[i]=(ids[i]?2:0)|(refinement?.[i]?4:0)|(coast?(coast[i]?16:8):0);
+      }
       levels.set(step,finest);
       for(let cell=step*2;cell<=chunkSize;cell*=2){
         const cols=chunkSize/cell,previous=levels.get(cell/2),current=new Uint8Array(cols*cols),stride=cols*2;
@@ -26,7 +49,7 @@
         }
         levels.set(cell,current);
       }
-      chunks.set(key,{x:item.x,z:item.z,ids,levels,coast,hasWater:!!(item.ids||item.runs)});
+      chunks.set(key,{x:item.x,z:item.z,ids,levels,coast,hasWater:!!(item.ids||item.runs||designs)});
     }
     function chunkAt(x,z){return chunks.get(Math.floor(x/chunkSize)*chunkSize+','+Math.floor(z/chunkSize)*chunkSize);}
     function stateAt(chunk,x,z,size){if(!chunk)return 0;const cols=chunkSize/size;return chunk.levels.get(size)[Math.floor((z-chunk.z)/size)*cols+Math.floor((x-chunk.x)/size)];}
